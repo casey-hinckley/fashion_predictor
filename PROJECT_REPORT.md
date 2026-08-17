@@ -349,14 +349,53 @@ rise, +27) and thesis-hostile ones (womens low rise, -19; mens baggy, -5).
 
 ### 7.3 Null models
 
-**Co-occurrence** (`analysis/pair_null.py`): are 23 term-matched pairs more than
-coincidence? Depop episodes stay fixed; whole retail episode-sets, with their
-real dates, durations and directions attached (including empty sets), are
-reassigned across retail term keys **within gender**, then the identical pairing
-rule runs. 1,000 permutations. The pre-specified primary statistic is the sum
-over pairs of `min(cumulative area of the two sides)`, since a real shared trend
-is substantial on both venues while a coincidence is usually a real episode
-grazing a noise-grade one.
+**What the co-occurrence statistic is.** A Depop episode and a retail episode
+become candidate partners only when they share category, term, gender and
+direction, and their spans overlap or sit within 12 months of each other: that
+timing-and-label rule is what creates a pair at all. Each side of a pair has its
+own area (Section 6), measured independently on its own venue. A pair's score
+is the **smaller of the two areas**, and the statistic is that score **summed
+across every matched pair**. Two real pairs show the range: corduroy, mens, up
+(Depop area 163.2, retail area 140.4, score 140.4) has both venues independently
+registering something substantial; wool, mens, up (Depop area 15.3, retail area
+14.7, score 14.7) has both venues registering something marginal.
+
+**Why the minimum, not the count or the sum.** The timing-and-label rule alone
+is not selective enough to trust on its own: episodes cluster in real calendar
+time on both venues, so two episodes that have nothing to do with each other can
+still land inside a 12-month window by coincidence, and counting matched pairs
+cannot tell that apart from a genuine correspondence. Taking the minimum of the
+two areas adds a second, independent requirement on top of the timing rule: a
+pair only scores high when **both** venues, measured separately, register
+something substantial on the same attribute at the same time, which is the
+shape a shared underlying trend produces. A coincidental match is typically one
+real episode on one side grazing a small, floor-grazing episode on the other
+(wool's shape); the minimum caps that pair's contribution near zero even though
+a plain sum would still count it.
+
+**What the null isolates** (`analysis/pair_null.py`). The baseline for "how much
+of this would happen by coincidence" is built by reassigning retail's entire
+episode histories, real dates, durations, directions and areas untouched, to
+random term keys within gender. Depop stays fixed. The identical
+timing-and-label rule and identical min-area scoring then run on the relabeled
+data, 1,000 times. Because retail's real episodes and their real timing never
+change, only which attribute name they are filed under, this isolates one
+question: does matching the correct attribute on both venues produce more, and
+more substantial, pairs than matching some attribute would by timing
+coincidence alone?
+
+**What it shows.** Chance timing clustering alone, with attribute labels
+scrambled, already produces about 16 look-alike pairs on average (null mean
+15.7) and a min-area sum around 1,584: that is the honest baseline this design
+is up against, not zero. The real, correctly-labeled data produces more matches
+than that (23 vs 15.7, p = 0.013) and the matches it produces are also more
+substantial on both sides than the coincidental ones (2,491 vs 1,584, p =
+0.038). Together, that is the evidence that Depop and retail attribute
+histories are not independent: the same attribute tends to move substantially
+on both venues at the same time, more than timing coincidence explains on its
+own. It does not say which venue moves first (the ordering test below answers
+that) or validate any single pair on its own, which is why every survivor is
+also re-checked by hand against raw levels in Section 7.2.
 
 **Ordering**: the same permutation cannot test ordering on the extended frame,
 because the null itself comes out depop-first (median +18, 76%). That is a pure
