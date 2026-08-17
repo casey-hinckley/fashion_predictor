@@ -1,0 +1,2 @@
+aero_root	com,aeropostale)/* 20120501032408 http://www.aeropostale.com/*
+aero_root	com,aeropostale)/*https:/www.travelwisconsin.com/shopping/amaze-grace-312969 20190201065849 https://www.aeropostale.com/*https://www.travelwisconsin.com/shopping/amaze-grace-312969

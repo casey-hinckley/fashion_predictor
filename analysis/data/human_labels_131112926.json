@@ -1,0 +1,7082 @@
+{
+ "seed": 131112926,
+ "exported": "2026-08-04T15:08:29.318Z",
+ "judgments": {
+  "depop_depop_87416499": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "silhouette": "c",
+   "rise": "c"
+  },
+  "revolve_revolve_dp-FREE-WS1872": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "adidas_adidas_ultraboost-19-shoes-G27508.html": {
+   "color": "c",
+   "pattern": "c",
+   "garment_type": "i",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "i",
+   "rise": "i",
+   "silhouette": "i"
+  },
+  "depop_depop_131301713": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_153531992": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c"
+  },
+  "depop_depop_135660026": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_402168949": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "i"
+  },
+  "adidas_adidas_samba-og-shoes-HP7905.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "adidas_adidas_tiro-21-track-pants-GJ9866.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "depop_depop_231431920": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "i",
+   "collar": "c"
+  },
+  "depop_depop_177852884": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "nike_nike_element-womens-1-2-zip-running-top-JGvKfj-CU3220-610": {
+   "pattern": "c",
+   "color": "c",
+   "era_style": "c",
+   "fabric": "i"
+  },
+  "revolve_revolve_dp-FORL-WI364": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_698280729": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_320682177": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "revolve_revolve_dp-BLD-WR25": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "nike_nike_sportswear-club-fleece-womens-logo-pullover-hoodie-WKJFlN-DQ5775-063": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_399224619": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "amazon_amazon_B071GCRXN9-ref-zg_bs_fashion_5": {
+   "garment_type": "i",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c"
+  },
+  "depop_depop_264466590": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "i",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "gymshark_gymshark_products-gymshark-double-up-sports-bra-sports-bras-blue-aw25": {
+   "garment_type": "i",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_118544005": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "levis_levis_p-196310302": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "i",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c",
+   "wash_texture": "c"
+  },
+  "depop_depop_285767295": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "revolve_revolve_dp-MAAJ-WX448": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_80002063": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "depop_depop_612342618": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_325050426": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "i",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "revolve_revolve_dp-CAME-WD260": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "i",
+   "hem_length": "c"
+  },
+  "depop_depop_342807270": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "depop_depop_519337595": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_701603809": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_584256234": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "adidas_adidas_big-logo-track-pants-FM2620.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "rise": "c",
+   "detail": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_308173269": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "adidas_adidas_balaclava-EY0754.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_682987886": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_261339106": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "depop_depop_674201686": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "depop_depop_771052146": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "revolve_revolve_dp-AGOL-WQ12": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "hem_length": "c"
+  },
+  "edikted_edikted_products-s23214_navy": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "adidas_adidas_pride-trefoil-outline-hoodie-FI0883.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "revolve_revolve_dp-BLD-WQ16": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "hem_length": "c"
+  },
+  "reformation_reformation_trish-knit-top-1317435NPL.html": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "princesspolly_princesspolly_products-emily-maxi-dress-pink-floral": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "edikted_edikted_products-acc1458_gold": {
+   "garment_type": "c",
+   "color": "c",
+   "pattern": "i",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "edikted_edikted_products-s21773_yellow": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "depop_depop_122824646": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "revolve_revolve_dp-MINK-WO127": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "levis_levis_p-177830138": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "revolve_revolve_dp-JCAM-WZ919": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_104760913": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "nike_nike_air-max-270-womens-shoes-Pgb94t-FQ8783-072": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "adidas_adidas_adilette-comfort-slides-FZ1701.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_406681247": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "depop_depop_487742976": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "nike_nike_dunk-low-womens-shoes-2jM1vt-DD1503-103": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "levis_levis_p-188830238": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c",
+   "wash_texture": "c"
+  },
+  "adidas_adidas_busenitz-vintage-shoes-GW3188.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_640241577": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_205429426": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "revolve_revolve_dp-LEIV-WJ115": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c",
+   "wash_texture": "c"
+  },
+  "depop_depop_472232406": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_314045061": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_157569262": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_118307627": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "i",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "amazon_amazon_dp-B00ZDB6HCQ": {
+   "garment_type": "i",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "i"
+  },
+  "depop_depop_603952169": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "nike_nike_air-max-270-mens-shoes-KkLcGR-AH8050-031": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "reformation_reformation_miller-knit-top-1314457SPR.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "i"
+  },
+  "nike_nike_air-force-1-07-se-womens-shoe-ZmvzM1-CZ0269-100": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c"
+  },
+  "gymshark_gymshark_products-gymshark-adapt-explore-long-sleeve-crop-top-dolly-pink-light-pink-aw24": {
+   "garment_type": "i",
+   "pattern": "i",
+   "color": "i",
+   "fabric": "i",
+   "era_style": "c",
+   "detail": "i",
+   "rise": "i",
+   "silhouette": "i"
+  },
+  "adidas_adidas_dani-lle-cathari-firebird-track-pants-FN2781.html": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_79153566": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_416300262": {
+   "garment_type": "i"
+  },
+  "depop_depop_212744012": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "i",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "depop_depop_747345855": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_288265184": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "amazon_amazon_ref-zg_bs_fashion_5-143-7336213-8819535": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "nike_nike_air-jordan-11-retro-womens-shoes-rHKMNx-AR0715-010": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_255816105": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_88530729": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "depop_depop_629344072": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "i",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "depop_depop_186988894": {
+   "garment_type": "i"
+  },
+  "depop_depop_399591121": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "i",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_61019319": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "depop_depop_703017149": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "i",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_382189787": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "nike_nike_pegasus-trail-2-gore-tex-womens-trail-running-shoe-lhj8Xd-CU2018-002": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_360851963": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "hem_length": "c"
+  },
+  "amazon_amazon_ref-zg_bs_fashion_7-134-6685785-5034933": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_700257695": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "revolve_revolve_dp-JBRA-WJ1073": {
+   "garment_type": "i",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c",
+   "wash_texture": "c"
+  },
+  "revolve_revolve_dp-MINK-WD631": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "nike_nike_air-zoom-pegasus-38-mens-road-running-shoes-lq7PZZ-CW7356-700": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "amazon_amazon_ref-zg_bs_fashion_8-137-5255775-7559752": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_377485834": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "i",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "i",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "nike_nike_air-zoom-pegasus-37-womens-running-shoe-Jl0bDf-BQ9647-102": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_299983070": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_327944086": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "i"
+  },
+  "nike_nike_pro-mens-dri-fit-fitness-tights-5sfVn9-FB7952-360": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "silhouette": "c"
+  },
+  "hollister_hollister_p-boxy-short-sleeve-wing-graphic-shirt-62803819": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "i"
+  },
+  "reformation_reformation_adriel-linen-dress-1310195WHT.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "revolve_revolve_dp-BTWR-WS233": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_406692042": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "i",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_54777594": {
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_451980231": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_322001295": {
+   "pattern": "c"
+  },
+  "edikted_edikted_products-s23425_pink-and-white": {
+   "garment_type": "i",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "madewell_madewell_-brushed-twill-shirt-in-braybrook-plaid-AE506.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "gymshark_gymshark_products-gymshark-training-loose-fit-shorts-black-ss22": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "edikted_edikted_products-s17459_cream": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_128031169": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "reformation_reformation_wilda-kitten-mule-1311228BSU.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c",
+   "wash_texture": "c"
+  },
+  "revolve_revolve_dp-GETR-WS25": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "princesspolly_princesspolly_products-morley-off-shoulder-sweater-jumper-black": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "tnf_tnf_womens-plus-sizing-290144-womens-plus-hydrenalite-down-hoodie-NF0A831C": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "i",
+   "top_length": "c"
+  },
+  "amazon_amazon_ref-zg_bs_fashion_49-134-6685785-5034933": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_574604691": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "i",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_411037068": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "revolve_revolve_dp-BTWR-WD30": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "revolve_revolve_dp-FAIB-WD128": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "nike_nike_team-usa-windrunner-mens-medal-stand-jacket-j6LB1h-CK4552-100": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "princesspolly_princesspolly_products-layla-high-cut-cheeky-bikini-bottoms-navy": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c"
+  },
+  "revolve_revolve_dp-BLAQ-WS93": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c"
+  },
+  "depop_depop_63021690": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "levis_levis_p-866270000": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "i",
+   "collar": "c"
+  },
+  "depop_depop_387419568": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "nike_nike_air-max-95-mens-shoes-TcQwd8-DR0146-001": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_386102871": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_496584695": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "forever21_forever21_products-chase-the-unknown-muscle-tee-black": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "i",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "i",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_212076666": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "depop_depop_624466737": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "nike_nike_zoom-mercurial-superfly-9-elite-cr7-fg-firm-ground-soccer-cleats-sb8gJK-DQ5293-182": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "nike_nike_sportswear-phoenix-fleece-womens-over-oversized-pullover-hoodie-Kqx9H3-DQ5858-518": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_481515477": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "depop_depop_393125479": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_562414368": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "depop_depop_425329661": {
+   "fabric": "i",
+   "era_style": "c",
+   "color": "c",
+   "pattern": "c"
+  },
+  "puma_puma_formstrip-mens-knit-pants-530724.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "detail": "i",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "gymshark_gymshark_products-gymshark-arrival-tank-navy-gsaw21": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "revolve_revolve_dp-PSTL-WJ3": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c",
+   "wash_texture": "c"
+  },
+  "revolve_revolve_dp-FREE-WD1663": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "nike_nike_free-metcon-4-womens-training-shoes-pxHVt9-CZ0596-002": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "princesspolly_princesspolly_products-lilitina-top-white": {
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_425980119": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_72719958": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "detail": "i",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "nike_nike_air-max-90-mens-shoe-lmKwW1-CT1028-103": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_179317118": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "i",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "i"
+  },
+  "nike_nike_p-6000-shoes-XkgpKW-CD6404-026": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "revolve_revolve_dp-OYER-WX22": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "revolve_revolve_dp-BTWR-WR23": {
+   "garment_type": "i"
+  },
+  "revolve_revolve_dp-BCB-WS464": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "collar": "c"
+  },
+  "depop_depop_55422066": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_622326964": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "hollister_hollister_p-faux-fur-lined-bomber-jacket-61708348": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c",
+   "closure": "c",
+   "collar": "c"
+  },
+  "depop_depop_427979787": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "nike_nike_killshot-2-leather-mens-shoe-zrq1wk-432997-107": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_240384601": {
+   "garment_type": "i"
+  },
+  "forever21_forever21_products-01408524": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "princesspolly_princesspolly_products-ramie-strapless-mini-dress-blue-low-impact": {
+   "garment_type": "c",
+   "pattern": "i",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "depop_depop_47640190": {
+   "garment_type": "i"
+  },
+  "ae_ae_ae-on-a-roll-off-the-shoulder-sweatshirt-1455_3104_315": {
+   "garment_type": "i",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "reformation_reformation_baxley-dress-1310517MUE.html": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "hem_length": "c"
+  },
+  "nike_nike_free-metcon-4-womens-training-shoes-pxHVt9-CZ0596-100": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_751693406": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_53247435": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "neckline": "c",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_196374872": {
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_285437552": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "i",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c"
+  },
+  "depop_depop_61780022": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "neckline": "i",
+   "sleeve_length": "c",
+   "fit": "c",
+   "top_length": "c"
+  },
+  "depop_depop_363082656": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c"
+  },
+  "depop_depop_672672688": {
+   "garment_type": "c",
+   "pattern": "c",
+   "color": "c",
+   "fabric": "c",
+   "era_style": "c",
+   "detail": "c",
+   "rise": "c",
+   "silhouette": "c",
+   "wash_texture": "c"
+  }
+ },
+ "entries": [
+  {
+   "id": "depop_depop_416300262",
+   "source": "depop",
+   "gtype": "jeans",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jeans",
+     "prob": 0.8235761523246765,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.6950615644454956,
+     "judgment": null
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.8774617314338684,
+     "judgment": null
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.986264169216156,
+     "judgment": null
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.8905025720596313,
+     "judgment": null
+    },
+    {
+     "cat": "detail",
+     "val": "plain",
+     "prob": 0.7087771892547607,
+     "judgment": null
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.4289044737815857,
+     "judgment": null
+    },
+    {
+     "cat": "silhouette",
+     "val": "baggy",
+     "prob": 0.4685499370098114,
+     "judgment": null
+    },
+    {
+     "cat": "wash_texture",
+     "val": "light wash",
+     "prob": 0.3443833887577057,
+     "judgment": null
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_212744012",
+   "source": "depop",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.7786105275154114,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "an animal print",
+     "prob": 0.98501056432724,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "brown",
+     "prob": 0.7266803979873657,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.22807878255844116,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.6950726509094238,
+     "judgment": "i"
+    },
+    {
+     "cat": "neckline",
+     "val": "scoop neck",
+     "prob": 0.9022384285926819,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "sleeveless",
+     "prob": 0.9790908694267273,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.8789771199226379,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "mini",
+     "prob": 0.6586968302726746,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_79153566",
+   "source": "depop",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.32379674911499023,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.679757833480835,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.6453024744987488,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.697445809841156,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.7265956997871399,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_747345855",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.7326932549476624,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8809115290641785,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.8516505360603333,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.4890875816345215,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.4335102140903473,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.8675478100776672,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9536400437355042,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.7696800231933594,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.4118197560310364,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_288265184",
+   "source": "depop",
+   "gtype": "hat",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hat",
+     "prob": 0.9439422488212585,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.5884346961975098,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.7203155755996704,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.5989898443222046,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.467754065990448,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "amazon_amazon_ref-zg_bs_fashion_5-143-7336213-8819535",
+   "source": "amazon",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9231452345848083,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.972195029258728,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.8802199363708496,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.47200697660446167,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.30816274881362915,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_air-jordan-11-retro-womens-shoes-rHKMNx-AR0715-010",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9786593317985535,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "an animal print",
+     "prob": 0.9546783566474915,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.6043517589569092,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "leather",
+     "prob": 0.3807174265384674,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.8357531428337097,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_255816105",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.8033021688461304,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.9647224545478821,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9768449068069458,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.5742536783218384,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.8906372785568237,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.6819057464599609,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9464494585990906,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.6389423608779907,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.7572755813598633,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_88530729",
+   "source": "depop",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.48955219984054565,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.9648500680923462,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.813556432723999,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.554099977016449,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.6179260611534119,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "collar",
+     "prob": 0.5107681751251221,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9580284357070923,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "regular fit",
+     "prob": 0.5766218900680542,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "tunic length",
+     "prob": 0.3285530209541321,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.9518393874168396,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_629344072",
+   "source": "depop",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.6551397442817688,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.1788252592086792,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9516435861587524,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "silk",
+     "prob": 0.7507770657539368,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.7262579202651978,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "v-neck",
+     "prob": 0.5877968668937683,
+     "judgment": "i"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "sleeveless",
+     "prob": 0.9586505889892578,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.5962412357330322,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "midi",
+     "prob": 0.3749457895755768,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_186988894",
+   "source": "depop",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.5548418164253235,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.9435018301010132,
+     "judgment": null
+    },
+    {
+     "cat": "color",
+     "val": "multicolored",
+     "prob": 0.4841248691082001,
+     "judgment": null
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.30317944288253784,
+     "judgment": null
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.8958112001419067,
+     "judgment": null
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.769913375377655,
+     "judgment": null
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9832360148429871,
+     "judgment": null
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.5696555972099304,
+     "judgment": null
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.35006821155548096,
+     "judgment": null
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_399591121",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.8040558099746704,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8600992560386658,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.8753436207771301,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.6849983334541321,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.5327146053314209,
+     "judgment": "i"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.9571260809898376,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9825230836868286,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.369965136051178,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.6642594933509827,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_61019319",
+   "source": "depop",
+   "gtype": "jacket",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jacket",
+     "prob": 0.7607025504112244,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "plaid",
+     "prob": 0.32268762588500977,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "multicolored",
+     "prob": 0.5051634311676025,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.5836730599403381,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.7145229578018188,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.8053935766220093,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.5802747011184692,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.5552937388420105,
+     "judgment": "c"
+    },
+    {
+     "cat": "closure",
+     "val": "zip up",
+     "prob": 0.6024658679962158,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "lapel collar",
+     "prob": 0.7562412023544312,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_703017149",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.7497369647026062,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.7157766819000244,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.7178208827972412,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.4811044931411743,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "vintage",
+     "prob": 0.41672956943511963,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "off the shoulder neckline",
+     "prob": 0.2304273396730423,
+     "judgment": "i"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.7437929511070251,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.7509838938713074,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.8207899332046509,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_382189787",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.7459319829940796,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8547999262809753,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.360876202583313,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.3634960353374481,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.822296679019928,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.5753259658813477,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9104493260383606,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.5839284658432007,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.39784565567970276,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_pegasus-trail-2-gore-tex-womens-trail-running-shoe-lhj8Xd-CU2018-002",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9780799150466919,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.5555053353309631,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.6624737977981567,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.5552338361740112,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.8362106084823608,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_360851963",
+   "source": "depop",
+   "gtype": "skirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "skirt",
+     "prob": 0.9151558876037598,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "an animal print",
+     "prob": 0.479230135679245,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "multicolored",
+     "prob": 0.39184337854385376,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.4869176149368286,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.5076167583465576,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "pleated",
+     "prob": 0.8387079834938049,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.8016480803489685,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "knee length",
+     "prob": 0.695974588394165,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "amazon_amazon_ref-zg_bs_fashion_7-134-6685785-5034933",
+   "source": "amazon",
+   "gtype": "underwear",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "underwear",
+     "prob": 0.9273321628570557,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.9410496950149536,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9291925430297852,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.38018062710762024,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.61749666929245,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_700257695",
+   "source": "depop",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.6096963882446289,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8066167831420898,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "yellow",
+     "prob": 0.9028517603874207,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.5778632164001465,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.4582321345806122,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.9155583381652832,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9964653253555298,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.7196118831634521,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.5321738719940186,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.8054364919662476,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-JBRA-WJ1073",
+   "source": "revolve",
+   "gtype": "jeans",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jeans",
+     "prob": 0.7921932339668274,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.95820152759552,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9365581274032593,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.8639740347862244,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.5466516017913818,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "plain",
+     "prob": 0.5569745898246765,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "low rise",
+     "prob": 0.7331335544586182,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "bootcut",
+     "prob": 0.6318711638450623,
+     "judgment": "c"
+    },
+    {
+     "cat": "wash_texture",
+     "val": "black",
+     "prob": 0.7863466143608093,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-MINK-WD631",
+   "source": "revolve",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.5286452770233154,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a floral print",
+     "prob": 0.7702963948249817,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "orange",
+     "prob": 0.7051020860671997,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "silk",
+     "prob": 0.4157770574092865,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.336243212223053,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "v-neck",
+     "prob": 0.31735578179359436,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "sleeveless",
+     "prob": 0.8873288035392761,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.4920332431793213,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "midi",
+     "prob": 0.5723991990089417,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_air-zoom-pegasus-38-mens-road-running-shoes-lq7PZZ-CW7356-700",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9801914691925049,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.4045219421386719,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "green",
+     "prob": 0.5694145560264587,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.36091864109039307,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.7698548436164856,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "amazon_amazon_ref-zg_bs_fashion_8-137-5255775-7559752",
+   "source": "amazon",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9516600370407104,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.984784722328186,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.9552372694015503,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.4896974265575409,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.4034605324268341,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_377485834",
+   "source": "depop",
+   "gtype": "sweater",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "sweater",
+     "prob": 0.874775230884552,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.8839356899261475,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.4668356478214264,
+     "judgment": "i"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.5340215563774109,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.5105337500572205,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.4411780834197998,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "three-quarter sleeve",
+     "prob": 0.4849229156970978,
+     "judgment": "i"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.517220675945282,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.3744523227214813,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_air-zoom-pegasus-37-womens-running-shoe-Jl0bDf-BQ9647-102",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9570512771606445,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.24051538109779358,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "beige",
+     "prob": 0.6148787140846252,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.25263407826423645,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.5427166819572449,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_299983070",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.829371452331543,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.9608445167541504,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.6685416102409363,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.555799126625061,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.7056412100791931,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.7654145956039429,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.966891348361969,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.8560258150100708,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.3492664694786072,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_327944086",
+   "source": "depop",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.6199266314506531,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.986782431602478,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.8900650143623352,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.5695918202400208,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6446369886398315,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.8228431940078735,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9832442402839661,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.8095791339874268,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.5045199394226074,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.6878572702407837,
+     "judgment": "i"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_pro-mens-dri-fit-fitness-tights-5sfVn9-FB7952-360",
+   "source": "nike",
+   "gtype": "leggings",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "leggings",
+     "prob": 0.745944082736969,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.6619434952735901,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "green",
+     "prob": 0.4353685975074768,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.6343122124671936,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.46222370862960815,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "skinny",
+     "prob": 0.42596954107284546,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "hollister_hollister_p-boxy-short-sleeve-wing-graphic-shirt-62803819",
+   "source": "hollister",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.8650727868080139,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8701359033584595,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "beige",
+     "prob": 0.8493536114692688,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.4895607531070709,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.5666515231132507,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "collar",
+     "prob": 0.7835971117019653,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9684767127037048,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.4308036267757416,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.5792953372001648,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.7461987733840942,
+     "judgment": "i"
+    }
+   ]
+  },
+  {
+   "id": "reformation_reformation_adriel-linen-dress-1310195WHT.html",
+   "source": "reformation",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.5186196565628052,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.35879209637641907,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9553730487823486,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "linen",
+     "prob": 0.7428426146507263,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.7922376990318298,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "off the shoulder neckline",
+     "prob": 0.9792072176933289,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.6234857439994812,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.46033716201782227,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "midi",
+     "prob": 0.7868412137031555,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_406692042",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.7902220487594604,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.9492165446281433,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.797706663608551,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.5550946593284607,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.6324551105499268,
+     "judgment": "i"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.7945883274078369,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9450342655181885,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.6756498217582703,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.5143163204193115,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-BTWR-WS233",
+   "source": "revolve",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.24269109964370728,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.6653301119804382,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9352026581764221,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.32137784361839294,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.5418083071708679,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_54777594",
+   "source": "depop",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.34927940368652344,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.34316298365592957,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "multicolored",
+     "prob": 0.9621593952178955,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.5311159491539001,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.5278170108795166,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_451980231",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.8104860782623291,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.9052542448043823,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "brown",
+     "prob": 0.9896871447563171,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.4934511184692383,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.3660222589969635,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.920421838760376,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9912033081054688,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.5198617577552795,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.5631048679351807,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_322001295",
+   "source": "depop",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.2538948655128479,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.3932713270187378,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.4313504993915558,
+     "judgment": null
+    },
+    {
+     "cat": "fabric",
+     "val": "leather",
+     "prob": 0.4045715034008026,
+     "judgment": null
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.5795689821243286,
+     "judgment": null
+    }
+   ]
+  },
+  {
+   "id": "madewell_madewell_-brushed-twill-shirt-in-braybrook-plaid-AE506.html",
+   "source": "madewell",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.7718809247016907,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "plaid",
+     "prob": 0.983367919921875,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "brown",
+     "prob": 0.6485329270362854,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "corduroy",
+     "prob": 0.2781282663345337,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.4700915515422821,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "turtleneck",
+     "prob": 0.5268638134002686,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.8950604796409607,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "regular fit",
+     "prob": 0.5235061049461365,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.5913479924201965,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.9072921276092529,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "edikted_edikted_products-s23425_pink-and-white",
+   "source": "edikted",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.20558251440525055,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.9328755140304565,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "pink",
+     "prob": 0.9931093454360962,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.3739458918571472,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.8775728940963745,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "v-neck",
+     "prob": 0.692414402961731,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "sleeveless",
+     "prob": 0.9280399680137634,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.9091680645942688,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.8831480145454407,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "gymshark_gymshark_products-gymshark-training-loose-fit-shorts-black-ss22",
+   "source": "gymshark",
+   "gtype": "shorts",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shorts",
+     "prob": 0.7738301753997803,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8168496489524841,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9403698444366455,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.4915936291217804,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.5169763565063477,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "plain",
+     "prob": 0.8862695097923279,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "mid rise",
+     "prob": 0.5853126049041748,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "relaxed",
+     "prob": 0.41079211235046387,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "edikted_edikted_products-s17459_cream",
+   "source": "edikted",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.9567281603813171,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.6800258755683899,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "beige",
+     "prob": 0.7962334156036377,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.36053094267845154,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.45974647998809814,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "hood",
+     "prob": 0.8174502849578857,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.7167357206344604,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.8459906578063965,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.31253811717033386,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_128031169",
+   "source": "depop",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.8700398206710815,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.7378330826759338,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.888729453086853,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.8570031523704529,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.6610420942306519,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "turtleneck",
+     "prob": 0.7295460104942322,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.6088833808898926,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.6491652727127075,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.4512806534767151,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "reformation_reformation_wilda-kitten-mule-1311228BSU.html",
+   "source": "reformation",
+   "gtype": "jeans",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jeans",
+     "prob": 0.9392074346542358,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.6522093415260315,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.4835212826728821,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.8729856610298157,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.6477842330932617,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "carpenter loops",
+     "prob": 0.7158425450325012,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.7012355923652649,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "barrel",
+     "prob": 0.4975399374961853,
+     "judgment": "c"
+    },
+    {
+     "cat": "wash_texture",
+     "val": "medium wash",
+     "prob": 0.3771042823791504,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-GETR-WS25",
+   "source": "revolve",
+   "gtype": "sweater",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "sweater",
+     "prob": 0.5135890245437622,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.882138729095459,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.9588302373886108,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.27214282751083374,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.421990305185318,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "v-neck",
+     "prob": 0.6504243016242981,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9764450192451477,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "slim fit",
+     "prob": 0.42311036586761475,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.7854402661323547,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "princesspolly_princesspolly_products-morley-off-shoulder-sweater-jumper-black",
+   "source": "princesspolly",
+   "gtype": "sweater",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "sweater",
+     "prob": 0.8123282790184021,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8922214508056641,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "red",
+     "prob": 0.9942094087600708,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.8208485841751099,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.7364711761474609,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.283244252204895,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9530693888664246,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.7949955463409424,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.7080535888671875,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "tnf_tnf_womens-plus-sizing-290144-womens-plus-hydrenalite-down-hoodie-NF0A831C",
+   "source": "tnf",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.6183264255523682,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8148486018180847,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9392913579940796,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.47056496143341064,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.4633086025714874,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "hood",
+     "prob": 0.8983212113380432,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.48889169096946716,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "regular fit",
+     "prob": 0.3040521740913391,
+     "judgment": "i"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.3153506815433502,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "amazon_amazon_ref-zg_bs_fashion_49-134-6685785-5034933",
+   "source": "amazon",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.6612399816513062,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.985413670539856,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.48953595757484436,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.6895270347595215,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "workwear",
+     "prob": 0.412353515625,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "v-neck",
+     "prob": 0.651127278804779,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9645687937736511,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "regular fit",
+     "prob": 0.6101244688034058,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.6415163278579712,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_574604691",
+   "source": "depop",
+   "gtype": "shorts",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shorts",
+     "prob": 0.9269884824752808,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.9791390299797058,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.9446104168891907,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.42813926935195923,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.648456335067749,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "cargo pockets",
+     "prob": 0.5046001672744751,
+     "judgment": "i"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.6272423267364502,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "relaxed",
+     "prob": 0.2461768239736557,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_411037068",
+   "source": "depop",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.41548052430152893,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "camouflage",
+     "prob": 0.841733992099762,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.529455304145813,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "velvet",
+     "prob": 0.35724174976348877,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.5341692566871643,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.7873987555503845,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.988815426826477,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.5358837246894836,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.4163890480995178,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collarless top",
+     "prob": 0.4469628632068634,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-BTWR-WD30",
+   "source": "revolve",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.6771755218505859,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8573490977287292,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.7435927391052246,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.4417574405670166,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.506000280380249,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "off the shoulder neckline",
+     "prob": 0.9739986062049866,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.5778962969779968,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.7354757189750671,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "mini",
+     "prob": 0.938794732093811,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-FAIB-WD128",
+   "source": "revolve",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.44457659125328064,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "polka dots",
+     "prob": 0.9462236762046814,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.801613450050354,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.29902464151382446,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.38708266615867615,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "v-neck",
+     "prob": 0.774019718170166,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.8691723942756653,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.3606586754322052,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "mini",
+     "prob": 0.9078654050827026,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_team-usa-windrunner-mens-medal-stand-jacket-j6LB1h-CK4552-100",
+   "source": "nike",
+   "gtype": "jacket",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jacket",
+     "prob": 0.8188082575798035,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.3203893005847931,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9475017189979553,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.795708417892456,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6562492251396179,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.7922113537788391,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "slim fit",
+     "prob": 0.3771204352378845,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.4058953821659088,
+     "judgment": "c"
+    },
+    {
+     "cat": "closure",
+     "val": "zip up",
+     "prob": 0.9325552582740784,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "lapel collar",
+     "prob": 0.8179469704627991,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-BLAQ-WS93",
+   "source": "revolve",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9857336282730103,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.9936513304710388,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "multicolored",
+     "prob": 0.42566806077957153,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "corduroy",
+     "prob": 0.5306736826896667,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.37695446610450745,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "princesspolly_princesspolly_products-layla-high-cut-cheeky-bikini-bottoms-navy",
+   "source": "princesspolly",
+   "gtype": "swimwear",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "swimwear",
+     "prob": 0.9416011571884155,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.5560504198074341,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.8962748050689697,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.5182212591171265,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.6956102848052979,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_63021690",
+   "source": "depop",
+   "gtype": "sweater",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "sweater",
+     "prob": 0.4610016942024231,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.9911431074142456,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "red",
+     "prob": 0.9712404608726501,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.37059953808784485,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.843003511428833,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "turtleneck",
+     "prob": 0.9808439612388611,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9686698317527771,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.49361902475357056,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.6273355484008789,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "levis_levis_p-866270000",
+   "source": "levis",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.8500166535377502,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8032718896865845,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9631302356719971,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.5688999891281128,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.49168533086776733,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "collar",
+     "prob": 0.7859210968017578,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9890695214271545,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "regular fit",
+     "prob": 0.6907095313072205,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.28719082474708557,
+     "judgment": "i"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.6761829257011414,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_387419568",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.7483648657798767,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8609083890914917,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "green",
+     "prob": 0.6818895936012268,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.4099959433078766,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.864190936088562,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.8234344720840454,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9241059422492981,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.41547054052352905,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.592506468296051,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_air-max-95-mens-shoes-TcQwd8-DR0146-001",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9744764566421509,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "plaid",
+     "prob": 0.31887897849082947,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.4125248193740845,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.2949084937572479,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.784653902053833,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_386102871",
+   "source": "depop",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.3767830431461334,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8635575175285339,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.7941036820411682,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.5605449080467224,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.6079382300376892,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_496584695",
+   "source": "depop",
+   "gtype": "underwear",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "underwear",
+     "prob": 0.7547136545181274,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.4562394320964813,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9550372362136841,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.8563759326934814,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.4043760895729065,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "forever21_forever21_products-chase-the-unknown-muscle-tee-black",
+   "source": "forever21",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.5349491238594055,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.9684913158416748,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.389035701751709,
+     "judgment": "i"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.36102572083473206,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6494252681732178,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.5031523704528809,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.603002667427063,
+     "judgment": "i"
+    },
+    {
+     "cat": "fit",
+     "val": "regular fit",
+     "prob": 0.4248122274875641,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.3476281464099884,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_212076666",
+   "source": "depop",
+   "gtype": "coat",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "coat",
+     "prob": 0.537254810333252,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8378168940544128,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "purple",
+     "prob": 0.5119680166244507,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.37530165910720825,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.47692081332206726,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "sleeveless",
+     "prob": 0.9738391041755676,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.381778746843338,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.4704081118106842,
+     "judgment": "c"
+    },
+    {
+     "cat": "closure",
+     "val": "zip up",
+     "prob": 0.4162016808986664,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "lapel collar",
+     "prob": 0.9514120817184448,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_624466737",
+   "source": "depop",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.6668616533279419,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.4254903197288513,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9648140668869019,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.3887665569782257,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "vintage",
+     "prob": 0.833926796913147,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "collar",
+     "prob": 0.8033329248428345,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9799746870994568,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.6108311414718628,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.4099375903606415,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.5618573427200317,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_zoom-mercurial-superfly-9-elite-cr7-fg-firm-ground-soccer-cleats-sb8gJK-DQ5293-182",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9542778134346008,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.3880714476108551,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.4798469841480255,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.37134453654289246,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6178088784217834,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_sportswear-phoenix-fleece-womens-over-oversized-pullover-hoodie-Kqx9H3-DQ5858-518",
+   "source": "nike",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.9526401162147522,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.9216169118881226,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "purple",
+     "prob": 0.5356783866882324,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.8250128030776978,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6946132779121399,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "hood",
+     "prob": 0.8607076406478882,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.8336872458457947,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.4180537164211273,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.739162027835846,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_481515477",
+   "source": "depop",
+   "gtype": "jacket",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jacket",
+     "prob": 0.7814891338348389,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.6259561777114868,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "olive",
+     "prob": 0.5078685283660889,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.7370834350585938,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.6805488467216492,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.7328620553016663,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.8027294874191284,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.3752531111240387,
+     "judgment": "c"
+    },
+    {
+     "cat": "closure",
+     "val": "zip up",
+     "prob": 0.7632576823234558,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "lapel collar",
+     "prob": 0.7080603241920471,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_393125479",
+   "source": "depop",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.9591264128684998,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.925032913684845,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.7298107147216797,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.5627561211585999,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.26762956380844116,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "hood",
+     "prob": 0.9590246677398682,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.8005176782608032,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.7764608860015869,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.6002197861671448,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_562414368",
+   "source": "depop",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.7583749890327454,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "camouflage",
+     "prob": 0.9096863269805908,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "brown",
+     "prob": 0.5446959733963013,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "velvet",
+     "prob": 0.3230821192264557,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.6683422327041626,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.8159839510917664,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9716185927391052,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.42292508482933044,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.48543843626976013,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.7921069264411926,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_425329661",
+   "source": "depop",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.2808939516544342,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8272247910499573,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "brown",
+     "prob": 0.9964883327484131,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "leather",
+     "prob": 0.4924669861793518,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.4560375511646271,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "puma_puma_formstrip-mens-knit-pants-530724.html",
+   "source": "puma",
+   "gtype": "trousers",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "trousers",
+     "prob": 0.5888407826423645,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.9737893342971802,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "multicolored",
+     "prob": 0.7866540551185608,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.37597233057022095,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.9544606804847717,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "carpenter loops",
+     "prob": 0.2902525067329407,
+     "judgment": "i"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.6674415469169617,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "slim",
+     "prob": 0.3821336328983307,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "gymshark_gymshark_products-gymshark-arrival-tank-navy-gsaw21",
+   "source": "gymshark",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.3545442819595337,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.91704261302948,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.937694787979126,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.7511428594589233,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.54698246717453,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-PSTL-WJ3",
+   "source": "revolve",
+   "gtype": "jeans",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jeans",
+     "prob": 0.9485304355621338,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.5614908337593079,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.5766353011131287,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.9220750331878662,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.47368699312210083,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "carpenter loops",
+     "prob": 0.5707865357398987,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.6745984554290771,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "barrel",
+     "prob": 0.23847416043281555,
+     "judgment": "c"
+    },
+    {
+     "cat": "wash_texture",
+     "val": "distressed",
+     "prob": 0.3322332501411438,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-FREE-WD1663",
+   "source": "revolve",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.3110378682613373,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a floral print",
+     "prob": 0.40340960025787354,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.6759490966796875,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.5722432136535645,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.513985812664032,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "turtleneck",
+     "prob": 0.7980489134788513,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.7742910385131836,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.498108834028244,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "mini",
+     "prob": 0.9421195387840271,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_free-metcon-4-womens-training-shoes-pxHVt9-CZ0596-002",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9705027937889099,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.2500671148300171,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.4711696207523346,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.2596847116947174,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6275346279144287,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "princesspolly_princesspolly_products-lilitina-top-white",
+   "source": "princesspolly",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.26067596673965454,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "tie-dye",
+     "prob": 0.4009108543395996,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9564785957336426,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "linen",
+     "prob": 0.56989985704422,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.8376151919364929,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_425980119",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.8346354365348816,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.4186668395996094,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.8934451341629028,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.44292402267456055,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.7346017956733704,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.8937562108039856,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.9700309038162231,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.5168691277503967,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.4627377390861511,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_72719958",
+   "source": "depop",
+   "gtype": "trousers",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "trousers",
+     "prob": 0.8387488126754761,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8951459527015686,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9446306228637695,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "corduroy",
+     "prob": 0.8084996938705444,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.433540403842926,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "cargo pockets",
+     "prob": 0.6147610545158386,
+     "judgment": "i"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.7328187227249146,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "baggy",
+     "prob": 0.5294973850250244,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_air-max-90-mens-shoe-lmKwW1-CT1028-103",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9880555272102356,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.7877611517906189,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9709233641624451,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.3464389443397522,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6195452213287354,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_179317118",
+   "source": "depop",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.7473016977310181,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.32207897305488586,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.9886732697486877,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "silk",
+     "prob": 0.33125367760658264,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "vintage",
+     "prob": 0.35986626148223877,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "collar",
+     "prob": 0.7040902376174927,
+     "judgment": "i"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.9034274816513062,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.4302111566066742,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.3963662087917328,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.5658723711967468,
+     "judgment": "i"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_p-6000-shoes-XkgpKW-CD6404-026",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9874645471572876,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "plaid",
+     "prob": 0.27883273363113403,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.8931174278259277,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.7126601338386536,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.6462917923927307,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-OYER-WX22",
+   "source": "revolve",
+   "gtype": "swimwear",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "swimwear",
+     "prob": 0.9520344734191895,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "colorblocking",
+     "prob": 0.47817620635032654,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "red",
+     "prob": 0.9815985560417175,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.746731698513031,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.32036837935447693,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-BTWR-WR23",
+   "source": "revolve",
+   "gtype": "shorts",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shorts",
+     "prob": 0.582567036151886,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.9649243950843811,
+     "judgment": null
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.38430821895599365,
+     "judgment": null
+    },
+    {
+     "cat": "fabric",
+     "val": "linen",
+     "prob": 0.5544520616531372,
+     "judgment": null
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.31248870491981506,
+     "judgment": null
+    },
+    {
+     "cat": "detail",
+     "val": "plain",
+     "prob": 0.39618101716041565,
+     "judgment": null
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.7640864849090576,
+     "judgment": null
+    },
+    {
+     "cat": "silhouette",
+     "val": "wide leg",
+     "prob": 0.24717262387275696,
+     "judgment": null
+    }
+   ]
+  },
+  {
+   "id": "revolve_revolve_dp-BCB-WS464",
+   "source": "revolve",
+   "gtype": "shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shirt",
+     "prob": 0.7944208979606628,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "stripes",
+     "prob": 0.8788783550262451,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.8365052938461304,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.6058475375175476,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.2765561044216156,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "off the shoulder neckline",
+     "prob": 0.4792117774486542,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.6100607514381409,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "slim fit",
+     "prob": 0.4167730510234833,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "tunic length",
+     "prob": 0.6180872321128845,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "collared shirt",
+     "prob": 0.6858407855033875,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_55422066",
+   "source": "depop",
+   "gtype": "trousers",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "trousers",
+     "prob": 0.8486037850379944,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.8047856688499451,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.7559581995010376,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "corduroy",
+     "prob": 0.996704638004303,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.5215425491333008,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "carpenter loops",
+     "prob": 0.7938523888587952,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.8332236409187317,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "relaxed",
+     "prob": 0.2631445527076721,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_622326964",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.6180626749992371,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.8544541597366333,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.8125499486923218,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.4475611746311188,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.668752908706665,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.5888668298721313,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.4987694025039673,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.2567006051540375,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.5736667513847351,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "hollister_hollister_p-faux-fur-lined-bomber-jacket-61708348",
+   "source": "hollister",
+   "gtype": "jacket",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jacket",
+     "prob": 0.5715357661247253,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "camouflage",
+     "prob": 0.40910109877586365,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "olive",
+     "prob": 0.8886375427246094,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.3876649737358093,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.42463162541389465,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.47404035925865173,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.28453758358955383,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "hip length",
+     "prob": 0.5036161541938782,
+     "judgment": "c"
+    },
+    {
+     "cat": "closure",
+     "val": "zip up",
+     "prob": 0.7349905371665955,
+     "judgment": "c"
+    },
+    {
+     "cat": "collar",
+     "val": "hooded top",
+     "prob": 0.9330315589904785,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_427979787",
+   "source": "depop",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.9863016605377197,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.9534685611724854,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.44652068614959717,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.7286077737808228,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.42483243346214294,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "hood",
+     "prob": 0.9117407202720642,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.7199792861938477,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "boxy",
+     "prob": 0.5676169991493225,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.7915406227111816,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_killshot-2-leather-mens-shoe-zrq1wk-432997-107",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.9876747131347656,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.5241838097572327,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.4841860830783844,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "leather",
+     "prob": 0.32584846019744873,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.438856840133667,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_240384601",
+   "source": "depop",
+   "gtype": "jeans",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jeans",
+     "prob": 0.9841743111610413,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.5179877877235413,
+     "judgment": null
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.972936749458313,
+     "judgment": null
+    },
+    {
+     "cat": "fabric",
+     "val": "leather",
+     "prob": 0.9051674604415894,
+     "judgment": null
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.4316089451313019,
+     "judgment": null
+    },
+    {
+     "cat": "detail",
+     "val": "plain",
+     "prob": 0.5430867671966553,
+     "judgment": null
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.9684954881668091,
+     "judgment": null
+    },
+    {
+     "cat": "silhouette",
+     "val": "barrel",
+     "prob": 0.2789468467235565,
+     "judgment": null
+    },
+    {
+     "cat": "wash_texture",
+     "val": "black",
+     "prob": 0.8715500235557556,
+     "judgment": null
+    }
+   ]
+  },
+  {
+   "id": "forever21_forever21_products-01408524",
+   "source": "forever21",
+   "gtype": "sweater",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "sweater",
+     "prob": 0.9759406447410583,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a floral print",
+     "prob": 0.32491105794906616,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "pink",
+     "prob": 0.980947732925415,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.7870921492576599,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.8291198015213013,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "v-neck",
+     "prob": 0.8773512244224548,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.7774460315704346,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.9384050369262695,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.9923282265663147,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "princesspolly_princesspolly_products-ramie-strapless-mini-dress-blue-low-impact",
+   "source": "princesspolly",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.5051733255386353,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a floral print",
+     "prob": 0.551878809928894,
+     "judgment": "i"
+    },
+    {
+     "cat": "color",
+     "val": "blue",
+     "prob": 0.9522312879562378,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.3164113461971283,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.7912068963050842,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "off the shoulder neckline",
+     "prob": 0.537502646446228,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "sleeveless",
+     "prob": 0.8299710750579834,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.7200803756713867,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "mini",
+     "prob": 0.9508534669876099,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_47640190",
+   "source": "depop",
+   "gtype": "sweater",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "sweater",
+     "prob": 0.4087478220462799,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.727844774723053,
+     "judgment": null
+    },
+    {
+     "cat": "color",
+     "val": "red",
+     "prob": 0.9901134967803955,
+     "judgment": null
+    },
+    {
+     "cat": "fabric",
+     "val": "linen",
+     "prob": 0.7328080534934998,
+     "judgment": null
+    },
+    {
+     "cat": "era_style",
+     "val": "vintage",
+     "prob": 0.4984537661075592,
+     "judgment": null
+    },
+    {
+     "cat": "neckline",
+     "val": "halter neck",
+     "prob": 0.983198344707489,
+     "judgment": null
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "sleeveless",
+     "prob": 0.9272708892822266,
+     "judgment": null
+    },
+    {
+     "cat": "fit",
+     "val": "fitted",
+     "prob": 0.5323649048805237,
+     "judgment": null
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.5555930733680725,
+     "judgment": null
+    }
+   ]
+  },
+  {
+   "id": "ae_ae_ae-on-a-roll-off-the-shoulder-sweatshirt-1455_3104_315",
+   "source": "ae",
+   "gtype": "hoodie",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "hoodie",
+     "prob": 0.5279399156570435,
+     "judgment": "i"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.9558504819869995,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "green",
+     "prob": 0.9324779510498047,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "fleece",
+     "prob": 0.4274801015853882,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "minimal",
+     "prob": 0.5705978870391846,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "off the shoulder neckline",
+     "prob": 0.7320008277893066,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "three-quarter sleeve",
+     "prob": 0.5301529765129089,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.3790513575077057,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.37631165981292725,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "reformation_reformation_baxley-dress-1310517MUE.html",
+   "source": "reformation",
+   "gtype": "dress",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "dress",
+     "prob": 0.42936864495277405,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a floral print",
+     "prob": 0.9674129486083984,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "purple",
+     "prob": 0.9820743203163147,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.40255531668663025,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.6353849172592163,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "off the shoulder neckline",
+     "prob": 0.8673130869865417,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.8982664942741394,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "cropped",
+     "prob": 0.4668211042881012,
+     "judgment": "c"
+    },
+    {
+     "cat": "hem_length",
+     "val": "maxi",
+     "prob": 0.437618613243103,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_751693406",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.5378194451332092,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.9676098823547363,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.5394095182418823,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "leather",
+     "prob": 0.5588278770446777,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.3940483331680298,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.5045019388198853,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "short sleeve",
+     "prob": 0.4896446466445923,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.6084139943122864,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.40710821747779846,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "nike_nike_free-metcon-4-womens-training-shoes-pxHVt9-CZ0596-100",
+   "source": "nike",
+   "gtype": "shoes",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "shoes",
+     "prob": 0.973609983921051,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.3418184518814087,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.91600501537323,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "cotton",
+     "prob": 0.38074374198913574,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.5170713663101196,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_53247435",
+   "source": "depop",
+   "gtype": "t-shirt",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "t-shirt",
+     "prob": 0.7010664343833923,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a graphic print",
+     "prob": 0.9855777621269226,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.48947322368621826,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.5602456331253052,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "streetwear",
+     "prob": 0.7890875339508057,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "crew neck",
+     "prob": 0.9065262079238892,
+     "judgment": "c"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.861808717250824,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.36267271637916565,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "longline",
+     "prob": 0.46205374598503113,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_196374872",
+   "source": "depop",
+   "gtype": null,
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": null,
+     "prob": 0.25820064544677734,
+     "judgment": null
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.45756131410598755,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "black",
+     "prob": 0.9871498346328735,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "nylon",
+     "prob": 0.3351210951805115,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.7155154347419739,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_285437552",
+   "source": "depop",
+   "gtype": "trousers",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "trousers",
+     "prob": 0.47431328892707825,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.9199864864349365,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "gray",
+     "prob": 0.6095312237739563,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.7149801254272461,
+     "judgment": "i"
+    },
+    {
+     "cat": "era_style",
+     "val": "workwear",
+     "prob": 0.9785339832305908,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "carpenter loops",
+     "prob": 0.9256262183189392,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "high rise",
+     "prob": 0.3922169804573059,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "baggy",
+     "prob": 0.29411381483078003,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_61780022",
+   "source": "depop",
+   "gtype": "sweater",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "sweater",
+     "prob": 0.9546958804130554,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.6242157220840454,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "green",
+     "prob": 0.9619903564453125,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "knit fabric",
+     "prob": 0.5504281520843506,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "90s",
+     "prob": 0.7117667198181152,
+     "judgment": "c"
+    },
+    {
+     "cat": "neckline",
+     "val": "turtleneck",
+     "prob": 0.6240744590759277,
+     "judgment": "i"
+    },
+    {
+     "cat": "sleeve_length",
+     "val": "long sleeve",
+     "prob": 0.685677170753479,
+     "judgment": "c"
+    },
+    {
+     "cat": "fit",
+     "val": "oversized",
+     "prob": 0.2976202666759491,
+     "judgment": "c"
+    },
+    {
+     "cat": "top_length",
+     "val": "cropped",
+     "prob": 0.6719086170196533,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_363082656",
+   "source": "depop",
+   "gtype": "underwear",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "underwear",
+     "prob": 0.6407412886619568,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a floral print",
+     "prob": 0.923706591129303,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "white",
+     "prob": 0.6801449060440063,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "silk",
+     "prob": 0.41437506675720215,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.7058228254318237,
+     "judgment": "c"
+    }
+   ]
+  },
+  {
+   "id": "depop_depop_672672688",
+   "source": "depop",
+   "gtype": "jeans",
+   "attrs": [
+    {
+     "cat": "garment_type",
+     "val": "jeans",
+     "prob": 0.9791026711463928,
+     "judgment": "c"
+    },
+    {
+     "cat": "pattern",
+     "val": "a solid color",
+     "prob": 0.4120176136493683,
+     "judgment": "c"
+    },
+    {
+     "cat": "color",
+     "val": "navy",
+     "prob": 0.47707781195640564,
+     "judgment": "c"
+    },
+    {
+     "cat": "fabric",
+     "val": "denim",
+     "prob": 0.9557201266288757,
+     "judgment": "c"
+    },
+    {
+     "cat": "era_style",
+     "val": "y2k",
+     "prob": 0.8256369233131409,
+     "judgment": "c"
+    },
+    {
+     "cat": "detail",
+     "val": "carpenter loops",
+     "prob": 0.7010732889175415,
+     "judgment": "c"
+    },
+    {
+     "cat": "rise",
+     "val": "low rise",
+     "prob": 0.9283720254898071,
+     "judgment": "c"
+    },
+    {
+     "cat": "silhouette",
+     "val": "baggy",
+     "prob": 0.3759695291519165,
+     "judgment": "c"
+    },
+    {
+     "cat": "wash_texture",
+     "val": "clean",
+     "prob": 0.279880166053772,
+     "judgment": "c"
+    }
+   ]
+  }
+ ]
+}

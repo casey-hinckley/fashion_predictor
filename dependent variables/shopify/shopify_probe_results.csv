@@ -1,0 +1,4 @@
+domain,status,products_json,count,available,compare_at,quantity_evidence,quantity_detail,sample_url,note
+allbirds.com,full-count,True,250,True,True,live_number,"""inventory_quantity"":1",https://allbirds.com/products/womens-wool-strider,
+gymshark.com,availability-only,True,250,True,True,none,,,
+everlane.com,availability-only,True,250,True,True,feature_fingerprint,selling fast,https://everlane.com/products/womens-notch-collar-shirt-silk-georgette-bone-dots,

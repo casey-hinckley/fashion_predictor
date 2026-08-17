@@ -1,0 +1,262 @@
+[
+ {
+  "username": "noblestreetvintage",
+  "archived_id": 10151644,
+  "capture": "20200101",
+  "live": false,
+  "statuses": {
+   "v1": 404,
+   "v2": 404
+  }
+ },
+ {
+  "username": "gavinc99",
+  "archived_id": 11878611,
+  "capture": "20200218",
+  "live": false,
+  "statuses": {
+   "v1": 404,
+   "v2": 404
+  }
+ },
+ {
+  "username": "jasmine_eye_jewels",
+  "archived_id": 9179147,
+  "capture": "20200507",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 9179147,
+  "id_match": true,
+  "items_sold": 830,
+  "last_seen": "2026-07-10T17:23:16.120837Z",
+  "first_name": "Jasmine"
+ },
+ {
+  "username": "stillprettyvintage",
+  "archived_id": 8641695,
+  "capture": "20200523",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 8641695,
+  "id_match": true,
+  "items_sold": 5,
+  "last_seen": "2024-11-04T00:45:31.375165Z",
+  "first_name": "Still Pretty"
+ },
+ {
+  "username": "1marteen1",
+  "archived_id": 3237902,
+  "capture": "20200614",
+  "live": false,
+  "statuses": {
+   "v1": 404,
+   "v2": 404
+  }
+ },
+ {
+  "username": "lucywalker100",
+  "archived_id": 7486379,
+  "capture": "20200809",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 7486379,
+  "id_match": true,
+  "items_sold": 10,
+  "last_seen": "2021-09-26T14:18:47.778894Z",
+  "first_name": "Lucy"
+ },
+ {
+  "username": "nolansellsstuff",
+  "archived_id": 13121653,
+  "capture": "20200920",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 13121653,
+  "id_match": true,
+  "items_sold": 268,
+  "last_seen": "2026-02-02T21:05:01.367383Z",
+  "first_name": "Vintage &"
+ },
+ {
+  "username": "krissybfashion",
+  "archived_id": 14790155,
+  "capture": "20210107",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 14790155,
+  "id_match": true,
+  "items_sold": 1057,
+  "last_seen": "2026-05-22T16:40:43.437917Z",
+  "first_name": "Kristen"
+ },
+ {
+  "username": "luz42",
+  "archived_id": 19475271,
+  "capture": "20210711",
+  "live": false,
+  "statuses": {
+   "v1": 404,
+   "v2": 404
+  }
+ },
+ {
+  "username": "hapacoreana",
+  "archived_id": 1921284,
+  "capture": "20210831",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 1921284,
+  "id_match": true,
+  "items_sold": 74,
+  "last_seen": "2026-07-10T11:34:18.037492Z",
+  "first_name": "Create Chaos Spend Money"
+ },
+ {
+  "username": "jwonlineshop",
+  "archived_id": 25626336,
+  "capture": "20210905",
+  "live": false,
+  "statuses": {
+   "v1": 404,
+   "v2": 404
+  }
+ },
+ {
+  "username": "abbieknight",
+  "archived_id": 1320061,
+  "capture": "20220319",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 1320061,
+  "id_match": true,
+  "items_sold": 22,
+  "last_seen": "2026-06-11T15:19:43.369476Z",
+  "first_name": "Abbie"
+ },
+ {
+  "username": "illgarments",
+  "archived_id": 25925033,
+  "capture": "20230131",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 25925033,
+  "id_match": true,
+  "items_sold": 277,
+  "last_seen": "2026-07-10T00:40:02.087328Z",
+  "first_name": "Will"
+ },
+ {
+  "username": "ggfashion",
+  "archived_id": 36348375,
+  "capture": "20230607",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 36348375,
+  "id_match": true,
+  "items_sold": null,
+  "last_seen": "2024-01-19T06:58:09.349033Z",
+  "first_name": "ggfashion"
+ },
+ {
+  "username": "beabeep",
+  "archived_id": 38403174,
+  "capture": "20231020",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 38403174,
+  "id_match": true,
+  "items_sold": 46,
+  "last_seen": "2026-07-10T09:47:09.888300Z",
+  "first_name": "Bella\ud83e\udd0d"
+ },
+ {
+  "username": "theonewhereyoubuyvintage",
+  "archived_id": 47847658,
+  "capture": "20240527",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 47847658,
+  "id_match": true,
+  "items_sold": 167,
+  "last_seen": "2026-07-05T00:17:32.418804Z",
+  "first_name": "Aubrey"
+ },
+ {
+  "username": "valines",
+  "archived_id": 12554400,
+  "capture": "20240816",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 12554400,
+  "id_match": true,
+  "items_sold": 92,
+  "last_seen": "2026-07-09T14:36:37.223756Z",
+  "first_name": "Valine"
+ },
+ {
+  "username": "juliettolley",
+  "archived_id": 31446918,
+  "capture": "20241114",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 31446918,
+  "id_match": true,
+  "items_sold": 11,
+  "last_seen": "2026-06-21T16:59:07.711042Z",
+  "first_name": "Juliet Tolley"
+ },
+ {
+  "username": "shoppingloversm",
+  "archived_id": 37593733,
+  "capture": "20250803",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 37593733,
+  "id_match": true,
+  "items_sold": 174,
+  "last_seen": "2026-07-10T17:40:44.251225Z",
+  "first_name": "Shopping"
+ },
+ {
+  "username": "k1mark3t",
+  "archived_id": 42151517,
+  "capture": "20251005",
+  "live": true,
+  "statuses": {
+   "v1": 200
+  },
+  "live_id": 42151517,
+  "id_match": true,
+  "items_sold": 3624,
+  "last_seen": "2026-07-10T17:37:00.481415Z",
+  "first_name": "@K1MARK3T ON INSTA"
+ }
+]

@@ -1,0 +1,76 @@
+# VERIFIED BESTSELLER URL REGISTRY — live-checked 2026-07-02
+# Probe-compatible: python bestseller_probe.py this_file.txt (reads non-# lines)
+# Notes per site explain what the page carries and its archive status from run 1.
+
+# ============ NIKE ============
+# Wall carries: data-product-position rank attr, style-color code in href,
+# image, price+markdown, badges. NO review counts (PDP-only for Nike).
+# Slug grammar: concept IDs joined by 'z' (5e1x6=women 76m50=best y7ok=shoes 6ymx6=clothing)
+# mens-best: CONFIRMED 1,515 caps @ ~19/mo, 2019-07 -> 2026-01. Backbone.
+https://www.nike.com/w/mens-best-76m50znik1
+# womens-best: live-verified slug (probe it — expect similar density):
+https://www.nike.com/w/womens-best-5e1x6z76m50
+# category walls (live-verified, optional finer grain):
+https://www.nike.com/w/womens-best-shoes-5e1x6z76m50zy7ok
+https://www.nike.com/w/womens-best-clothing-5e1x6z6ymx6z76m50
+
+# ============ ADIDAS ============
+# Wall carries: article code in href (StockX join), price/sale/discount%,
+# REVIEW COUNTS + star ratings ON the wall, "Best Seller" + "Back in Stock"
+# badges (restock events!), colorway counts, facet counts = attribute distro.
+# 895 items, paginate ?start=48. Live-verified 2026-07-02.
+https://www.adidas.com/us/best_sellers
+https://www.adidas.com/us/men-best_sellers
+https://www.adidas.com/us/women-best_sellers
+https://www.adidas.com/us/kids-best_sellers
+
+# ============ H&M ============
+# Two URL generations per division — STITCH THEM for full span.
+# deals/ women: 99 caps @7.4/mo 2024-03->2025-04 (dense recent)
+# seasonal-trending/ men: 151 caps 2020-03->2025-04 (long, bursty)
+https://www2.hm.com/en_us/women/deals/bestsellers.html
+https://www2.hm.com/en_us/men/deals/bestsellers.html
+https://www2.hm.com/en_us/women/seasonal-trending/best-sellers.html
+https://www2.hm.com/en_us/men/seasonal-trending/best-sellers.html
+
+# ============ REVOLVE ============
+# Live pattern: /bestSeller/{category}/br/{hash}/ — old hash 2022d4 STILL LIVE,
+# newer alias /all-best-sellers/br/3b683e/. CDX both generations.
+# CAUTION: desktop grid may be JS-hydrated — check raw captures before trusting.
+https://www.revolve.com/bestSeller/all-best-sellers/br/2022d4/
+https://www.revolve.com/all-best-sellers/br/3b683e/
+https://www.revolve.com/bestSeller/clothing/br/213c16/
+https://www.revolve.com/bestSeller/tops/br/cd33cb/
+https://www.revolve.com/bestSeller/denim/br/eee914/
+
+# ============ LULULEMON ============
+# Category-hash suffixes were the missing piece (probe guesses had none).
+# Archived internal API endpoints exist: shop.lululemon.com/api/c/bestsellers/_/N-*
+# -> prefix-probe that path (matchType=prefix); JSON if captures are dense.
+https://shop.lululemon.com/c/bestsellers/n1nskl
+https://shop.lululemon.com/c/men-bestsellers/n1nrqwznskl
+https://shop.lululemon.com/c/women-bestsellers/n16o10znskl
+# negative axis (markdown wall):
+https://shop.lululemon.com/c/we-made-too-much/n18mhd
+# brand-operated RESALE bestsellers (resale-side signal, same catalog):
+https://likenew.lululemon.com/collections/women-bestsellers
+
+# ============ URBN (forward-crawl targets; archive-thin) ============
+# FP emits JSON-LD ItemList + rank attr (richest markup found) but archive
+# starts 2025-08. UO nearly unarchived. Crawl these YOURSELF daily.
+https://www.freepeople.com/best-sellers
+https://www.urbanoutfitters.com/womens-best-sellers
+https://www.urbanoutfitters.com/mens-bestsellers
+https://www.anthropologie.com/best-sellers
+
+# ============ PUMA (discovery-derived; live-unverified) ============
+https://us.puma.com/en/us/men/best-sellers
+https://us.puma.com/en/us/women/best-sellers
+# older archived generation:
+https://us.puma.com/default/men/featured/best-sellers
+https://us.puma.com/default/women/featured/best-sellers
+
+# ============ AMAZON (coarse secondary; 0.8 caps/mo) ============
+# Probe showed prices but cards_med=0 -> generic regex misses zg-item markup;
+# manually inspect one raw capture before writing off.
+https://www.amazon.com/gp/bestsellers/fashion

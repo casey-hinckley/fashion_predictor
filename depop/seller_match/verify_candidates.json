@@ -1,0 +1,145 @@
+[
+ {
+  "file": "20200523163045__stillprettyvintage-70s80s-vintage-faberge-denim-jeans.html",
+  "username": "stillprettyvintage",
+  "product_id": 70603999,
+  "list_date": "2018-04-27",
+  "date_field": "date_updated",
+  "status_at_capture": "MARKED_AS_SOLD",
+  "capture": "2020-05-23",
+  "seller_id": 8641695,
+  "items_sold": 5
+ },
+ {
+  "file": "20200809092053__lucywalker100-new-look-womens-crop-top.html",
+  "username": "lucywalker100",
+  "product_id": 169274239,
+  "list_date": "2020-08-03",
+  "date_field": "date_updated",
+  "status_at_capture": "ONSALE",
+  "capture": "2020-08-09",
+  "seller_id": 7486379,
+  "items_sold": 10
+ },
+ {
+  "file": "20241114144824__juliettolley-marsell-crossover-strap-leather-sandal.html",
+  "username": "juliettolley",
+  "product_id": 344809992,
+  "list_date": "2023-03-18",
+  "date_field": "dateUpdated",
+  "status_at_capture": null,
+  "capture": "2024-11-14",
+  "seller_id": 31446918,
+  "items_sold": 11
+ },
+ {
+  "file": "20220319073300__?_branch_match_id=1033631417377355693&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXT0ktyC%2FQSywo0MvJzMvWj0hKCg00NU4sz08CADQ4SBAiAAAA.html",
+  "username": "abbieknight",
+  "product_id": 281418066,
+  "list_date": "2022-02-05",
+  "date_field": "dateUpdated",
+  "status_at_capture": "PURCHASED",
+  "capture": "2022-03-19",
+  "seller_id": 1320061,
+  "items_sold": 22
+ },
+ {
+  "file": "20231020010630__beabeep-wmns-air-jordan-1-elevate.html",
+  "username": "beabeep",
+  "product_id": 379659495,
+  "list_date": "2023-09-19",
+  "date_field": "dateUpdated",
+  "status_at_capture": "ONSALE",
+  "capture": "2023-10-20",
+  "seller_id": 38403174,
+  "items_sold": 46
+ },
+ {
+  "file": "20210831202227__hapacoreana-chanel-shoes-in-a-38.html",
+  "username": "hapacoreana",
+  "product_id": 255979189,
+  "list_date": "2021-08-21",
+  "date_field": "dateUpdated",
+  "status_at_capture": "ONSALE",
+  "capture": "2021-08-31",
+  "seller_id": 1921284,
+  "items_sold": 74
+ },
+ {
+  "file": "20240816013526__valines-new-york-co-size-796f.html",
+  "username": "valines",
+  "product_id": 225212539,
+  "list_date": "2021-03-08",
+  "date_field": "dateUpdated",
+  "status_at_capture": null,
+  "capture": "2024-08-16",
+  "seller_id": 12554400,
+  "items_sold": 92
+ },
+ {
+  "file": "20240527223400__theonewhereyoubuyvintage-avanti-suede-fringe-jacket-great.html",
+  "username": "theonewhereyoubuyvintage",
+  "product_id": 420490492,
+  "list_date": "2024-04-07",
+  "date_field": "dateUpdated",
+  "status_at_capture": null,
+  "capture": "2024-05-27",
+  "seller_id": 47847658,
+  "items_sold": 167
+ },
+ {
+  "file": "20200920053221__nolansellsstuff-some-beater-filas-great-for.html",
+  "username": "nolansellsstuff",
+  "product_id": 113121103,
+  "list_date": "2020-09-19",
+  "date_field": "date_updated",
+  "status_at_capture": "ONSALE",
+  "capture": "2020-09-20",
+  "seller_id": 13121653,
+  "items_sold": 268
+ },
+ {
+  "file": "20230131035220__illgarments-size-m-nike-fit-acg.html",
+  "username": "illgarments",
+  "product_id": 310322411,
+  "list_date": "2023-01-31",
+  "date_field": "dateUpdated",
+  "status_at_capture": "ONSALE",
+  "capture": "2023-01-31",
+  "seller_id": 25925033,
+  "items_sold": 277
+ },
+ {
+  "file": "20200507175532__jasmine_eye_jewels-abstract-vintage-gold-tone.html",
+  "username": "jasmine_eye_jewels",
+  "product_id": 149599037,
+  "list_date": "2020-05-07",
+  "date_field": "date_updated",
+  "status_at_capture": "ONSALE",
+  "capture": "2020-05-07",
+  "seller_id": 9179147,
+  "items_sold": 830
+ },
+ {
+  "file": "20210107144236__krissybfashion-sale-time.html",
+  "username": "krissybfashion",
+  "product_id": 209106301,
+  "list_date": "2021-01-03",
+  "date_field": "dateUpdated",
+  "status_at_capture": "ONSALE",
+  "capture": "2021-01-07",
+  "seller_id": 14790155,
+  "items_sold": 1057
+ },
+ {
+  "file": "20230607091634__ggfashion-three-floor-red-dress.html",
+  "username": "ggfashion",
+  "product_id": 309678145,
+  "list_date": "2022-11-05",
+  "date_field": "dateUpdated",
+  "status_at_capture": "ONSALE",
+  "capture": "2023-06-07",
+  "seller_id": 36348375,
+  "items_sold": null
+ }
+]

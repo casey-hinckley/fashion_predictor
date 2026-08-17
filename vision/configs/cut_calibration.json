@@ -1,0 +1,229 @@
+{
+  "pipeline_version": "0.1.0",
+  "n_anchor_rows": 499,
+  "distributions": [
+    {
+      "label": "skinny",
+      "rank": 0,
+      "n_total": 70,
+      "n_geometry_valid": 41,
+      "median_score": 0.3737983092665672,
+      "p25": 0.3273240074515343,
+      "p75": 0.3896066427230835,
+      "mean_hem_hip": 0.34322763430396586
+    },
+    {
+      "label": "slim",
+      "rank": 1,
+      "n_total": 72,
+      "n_geometry_valid": 47,
+      "median_score": 0.40246772319078444,
+      "p25": 0.3746238470077515,
+      "p75": 0.4258407302200794,
+      "mean_hem_hip": 0.3758147712255305
+    },
+    {
+      "label": "straight",
+      "rank": 2,
+      "n_total": 57,
+      "n_geometry_valid": 33,
+      "median_score": 0.4219724476337433,
+      "p25": 0.40541656911373136,
+      "p75": 0.43097884207963943,
+      "mean_hem_hip": 0.43526643956867667
+    },
+    {
+      "label": "bootcut",
+      "rank": 3,
+      "n_total": 75,
+      "n_geometry_valid": 37,
+      "median_score": 0.4362653404474258,
+      "p25": 0.4245430499315262,
+      "p75": 0.4595631152391434,
+      "mean_hem_hip": 0.4547928173165068
+    },
+    {
+      "label": "relaxed",
+      "rank": 4,
+      "n_total": 65,
+      "n_geometry_valid": 39,
+      "median_score": 0.43239716738462447,
+      "p25": 0.41338634938001634,
+      "p75": 0.4397352982312441,
+      "mean_hem_hip": 0.44184121339747834
+    },
+    {
+      "label": "wide leg",
+      "rank": 7,
+      "n_total": 35,
+      "n_geometry_valid": 16,
+      "median_score": 0.43072425909340384,
+      "p25": 0.3660985179245472,
+      "p75": 0.46682797111570834,
+      "mean_hem_hip": 0.3973589969952752
+    },
+    {
+      "label": "baggy",
+      "rank": 8,
+      "n_total": 125,
+      "n_geometry_valid": 47,
+      "median_score": 0.4316982991993427,
+      "p25": 0.41728233397006986,
+      "p75": 0.4450483486056328,
+      "mean_hem_hip": 0.4879965068422835
+    }
+  ],
+  "dropped_labels": [],
+  "merged_bands": [
+    [
+      "baggy",
+      "bootcut",
+      "relaxed",
+      "wide leg"
+    ]
+  ],
+  "shape_refinements": [
+    {
+      "pool": [
+        "baggy",
+        "bootcut",
+        "relaxed",
+        "wide leg"
+      ],
+      "split_off_label": "bootcut",
+      "remaining_label": "baggy+relaxed+wide leg",
+      "split_centroid": [
+        0.04216409001398731,
+        0.0301223593587811,
+        0.01962442041651623,
+        0.010332341431765948,
+        0.003319114748690584,
+        -0.002736521431723152,
+        -0.007988385755468055,
+        -0.010703444178845428,
+        -0.012157671052861854,
+        -0.011838414479751841,
+        -0.010303531244799893,
+        -0.007555403117392509,
+        -0.004920408633109681,
+        -0.0011255677688766126,
+        0.0023163491608323324,
+        0.005987478571163646,
+        0.008414269601171085,
+        0.011326204985380178,
+        0.0127860785940209,
+        0.013406462262611135,
+        0.01467654219753034,
+        0.014870677747436478,
+        0.0035278735732710083,
+        -0.1235449150003291
+      ],
+      "remaining_centroid": [
+        0.016836179335132914,
+        0.026976660867921675,
+        0.02591064684336482,
+        0.02335191162583096,
+        0.01757897139569512,
+        0.01347996201974893,
+        0.010057816854099816,
+        0.0077043420641250806,
+        0.006098786795061399,
+        0.004746436147518407,
+        0.003846420620391571,
+        0.002724864562742071,
+        0.002484551783091102,
+        0.002154597854302599,
+        0.001846550239457024,
+        0.0014603816800647308,
+        0.001029532134922501,
+        0.0007502339731634049,
+        0.00048227004365983316,
+        -0.0009288246335546959,
+        -0.0027331092388801327,
+        -0.006745098024801492,
+        -0.019120897489045968,
+        -0.1399931874540116
+      ],
+      "auc": 0.7827239003709592,
+      "n_split": 37,
+      "n_remaining": 102
+    }
+  ],
+  "band_edges": [
+    {
+      "label": "skinny",
+      "lo": -Infinity,
+      "hi": 0.3881330162286758,
+      "pooled_with": [
+        "skinny"
+      ],
+      "merged_label": "skinny"
+    },
+    {
+      "label": "slim",
+      "lo": 0.3881330162286758,
+      "hi": 0.41222008541226385,
+      "pooled_with": [
+        "slim"
+      ],
+      "merged_label": "slim"
+    },
+    {
+      "label": "straight",
+      "lo": 0.41222008541226385,
+      "hi": 0.4274851998327661,
+      "pooled_with": [
+        "straight"
+      ],
+      "merged_label": "straight"
+    },
+    {
+      "label": "bootcut",
+      "lo": 0.4274851998327661,
+      "hi": Infinity,
+      "pooled_with": [
+        "bootcut",
+        "relaxed",
+        "wide leg",
+        "baggy"
+      ],
+      "merged_label": "baggy+bootcut+relaxed+wide leg"
+    },
+    {
+      "label": "relaxed",
+      "lo": 0.4274851998327661,
+      "hi": Infinity,
+      "pooled_with": [
+        "bootcut",
+        "relaxed",
+        "wide leg",
+        "baggy"
+      ],
+      "merged_label": "baggy+bootcut+relaxed+wide leg"
+    },
+    {
+      "label": "wide leg",
+      "lo": 0.4274851998327661,
+      "hi": Infinity,
+      "pooled_with": [
+        "bootcut",
+        "relaxed",
+        "wide leg",
+        "baggy"
+      ],
+      "merged_label": "baggy+bootcut+relaxed+wide leg"
+    },
+    {
+      "label": "baggy",
+      "lo": 0.4274851998327661,
+      "hi": Infinity,
+      "pooled_with": [
+        "bootcut",
+        "relaxed",
+        "wide leg",
+        "baggy"
+      ],
+      "merged_label": "baggy+bootcut+relaxed+wide leg"
+    }
+  ]
+}

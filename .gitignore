@@ -1,0 +1,96 @@
+# ---------------------------------------------------------------------------
+# fashion_predictor .gitignore
+#
+# This repo tracks code, documentation, dashboards, figures, and small derived
+# artifacts. It deliberately excludes the ~59 GB of raw images, caches, and
+# bulk data that the pipeline produces. Those live only on the local disk.
+# ---------------------------------------------------------------------------
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtualenvs ------------------------------------------------------------
+.venv*/
+venv/
+env/
+
+# --- OS / editor ------------------------------------------------------------
+.DS_Store
+*.swp
+
+# --- Raw images (the big one: ~28 GB) ---------------------------------------
+dataset/images/
+vision_data/images/
+dependent variables/retail_bestsellers/capture_samples/
+dependent variables/retail_bestsellers/gender_capture_samples/
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+
+# Page screenshots from archived probe runs
+_archive/**/images/
+
+# Review report image panels (contact sheets of listing photos)
+vision_data/reports/*/images/
+vision_data/reports/*/panels/
+
+# Keep charts / figures, which are PNGs we generate
+!analysis/figs/**/*.png
+!vision_data/reports/*.png
+
+# Oversized intermediate JSON (24 MB gap-event dump, regenerable)
+analysis/data/_gap_events.json
+
+# --- Model weights and embedding caches (~15 GB) ----------------------------
+vision_data/cache/
+vision_data/models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# --- Bulk derived data ------------------------------------------------------
+# Parquet row shards (~3.3 GB)
+vision_data/rows/
+*.parquet
+
+# Observation / manifest jsonl and databases (several files exceed GitHub's
+# 100 MB per-file hard limit)
+*.jsonl
+*.duckdb
+*.db
+*.sqlite*
+
+# Small jsonl worth keeping as reference samples can be force-added with
+# `git add -f <path>` if ever needed.
+
+# Harvested output trees
+dependent variables/retail_bestsellers/out/
+dataset/out/
+
+# --- Archived raw captures --------------------------------------------------
+# 30k raw HTML pages from the gen1 Depop crawl (~6 GB); the crawler code that
+# produced them is kept.
+_archive/depop_gen1/pages/
+_archive/depop_cleanup_20260812/
+
+# --- Secrets / session state ------------------------------------------------
+# Browser cookie jars captured during scraping sessions
+*cookies*.json
+.env
+.env.*
+*.pem
+*.key
+
+# --- Logs, pidfiles, and run status -----------------------------------------
+*.log
+*.pid
+*_status.txt
+*_run.log

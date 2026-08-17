@@ -1,0 +1,494 @@
+# Resale-to-Retail Trend Lead Study
+
+**Current state of the pipeline, 2026-08-14.**
+
+---
+
+## 1. The question
+
+Does a garment trend appear in secondhand resale demand before it appears in
+mainstream retail, and if so, by how many months?
+
+The design answers that by building two independent monthly time series of the
+*same* garment attributes, measured by the *same* computer-vision model, on two
+venues:
+
+| | Independent variable | Dependent variable |
+|---|---|---|
+| Venue | Depop sold listings | Mainstream retailers' mens/womens shop walls |
+| What it measures | Resale demand (an item sold) | Retail assortment and placement (what the wall showed) |
+| Timestamp | Sold date, recovered per item | Wayback capture date, exact |
+| Split | Gender (Depop category taxonomy) | Gender (the wall itself is gendered) |
+
+Everything is compared as a **monthly share**: of all classified items in a
+venue, gender and month, what fraction reads as (say) *baggy*, *low rise*,
+*corduroy*, *y2k*. Shares are the only currency in the analysis, so the two
+venues never need a common price, size or product identity.
+
+The gender split is first-class because a trend can run in menswear and be flat
+in womenswear; a pooled series hides it.
+
+---
+
+## 2. Independent variable: Depop sold items
+
+### 2.1 Harvest
+
+Depop has no way to browse sold items and strips dates from every live surface.
+The harvest (`dataset/depop_harvest.py`) works around both:
+
+1. **Seed sellers.** 197 numeric `seller_id`s extracted once from archived Depop
+   product pages (`depop/seller_match/extract_sellers.py`). The numeric id is
+   stable and sufficient: Depop's shop endpoints accept it directly, so seller
+   renames never break recovery.
+2. **Session.** One headless Playwright + `playwright_stealth` Chromium lands on
+   `depop.com` to acquire cookies. Plain `requests` is TLS-fingerprint blocked
+   (403). All `transcend-cdn.com` requests are aborted, because the consent
+   script wraps `window.fetch` and intermittently kills API calls.
+3. **Pagination.** For each seller, an in-page `fetch()` walks
+   `webapi.depop.com/api/v2/shop/{seller_id}/filteredProducts/sold/?limit=100&offset_id={cursor}`
+   backward through the entire sold history, up to 400 pages per seller.
+
+Ops discipline: single worker, 2.5s +/- 1.0s jitter, first five sellers at
+double delay as a probe phase, escalating cooloff (60s, 5m, 15m) on any 403/429
+with a hard halt after three consecutive blocks, 20,000 request/day cap,
+per-seller checkpointing, `STOP`-file kill switch. Both full multi-day harvests
+completed with zero blocks.
+
+**Result: 174,249 sold-item rows across 152 live seller catalogs** (of 197
+seeds; the remainder deleted or empty).
+
+### 2.2 Sold-date recovery
+
+The sold date is recovered from the pagination cursor, which decodes as
+`base64(productId | ISO-8601 timestamp | index)` where the timestamp is the
+**sold/exit event** of the item. The sold list is sorted strictly descending by
+that timestamp, so walking the cursor backward through a seller's history dates
+every item in it. This is the IV timestamp, and it is the only date the pipeline
+materializes.
+
+### 2.3 Gender and taxonomy
+
+`dataset/join_depop_gender.py` fetches Depop's numeric category tree once
+(`webapi /api/v1/categories/`, through the same stealth session) and joins it
+onto every row by `category_id`. The tree is gendered at the top level
+(Menswear, Womenswear, Kids), which yields:
+
+- `gender`: men / women / kids / null
+- `category_path`: e.g. `Womenswear > Tops > Blouses`
+- `garment_type_listed` and `garment_zone_listed`: the seller-declared garment
+  type in the CV vocabulary, plus the body zone (lower / upper / dress /
+  nonbody). The vision layer treats the declared type as authoritative over
+  title mining, and uses the zone to veto candidates from the wrong body zone.
+
+### 2.4 What the IV contains
+
+| | |
+|---|---|
+| Rows in the CV manifest | **174,160** |
+| Seller catalogs | 152 |
+| Sold-date span | 2015-06 to 2026-07 |
+| Gender | 89,471 men, 71,828 women, 1,209 kids, 11,652 unlabeled |
+| Fields per item | product_id, seller_id, title, full seller description, listed price, brand_id, category_id, sizes, status (`PURCHASED` 57% / `MARKED_AS_SOLD` 43%), up to 8 image URLs |
+
+Rows by sold year:
+
+| 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (part) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 11 | 845 | 4,294 | 9,055 | 13,839 | 22,603 | 19,705 | 21,635 | 23,367 | 21,357 | 24,295 | 13,154 |
+
+Price is the **listed** price (private offers are invisible), so it is carried
+as a bonus field and is not used in the analysis.
+
+---
+
+## 3. Dependent variable: retail gender walls
+
+### 3.1 What is measured
+
+For each retailer, the **mens and womens general shop pages sorted by
+"featured"**, as captured by the Wayback Machine. That page reflects what the
+retailer was carrying and choosing to place forward, per gender, at a known
+date. The gender label comes free because the wall itself is gendered.
+
+### 3.2 Source and era discovery
+
+Candidate URLs were profiled with a Wayback CDX density probe
+(`gender_probe2.py`), then sampled per era (`fetch_gender_samples.py`) to check
+that product data actually exists in the archived HTML.
+
+The resulting map is 30 source labels across 9 retailers, several of which
+stitch two URL generations to cover the whole span (Hollister
+`/guys|girls` to 2022-10 then `/mens|womens`; Zumiez `.html` era then modern;
+American Eagle Endeca era then Ember, with tops and bottoms category pages
+filling the months where the general wall server-renders nothing).
+
+### 3.3 Harvest
+
+`harvest_gender_walls.py` runs three checkpointed stages: full daily-collapsed
+CDX listing per source, a plan of up to **2 captures per source-month**
+(preferring 200s, spread across the month), then fetch of the raw
+un-rewritten snapshot (`web/{ts}id_/{url}`) and parse. Politeness: single
+request stream, 4s delay,
+120s cooldown after a connection refusal (Wayback soft-ban), per-source
+consecutive-failure breaker.
+
+Per-retailer parsers (`gender_parsers.py`) reuse the hardened card machinery
+from the v1 wall parsers and add the era handling each site needs, for example:
+
+- **Abercrombie / Hollister**: PDP links plus, for 2023+, Apollo
+  `Product:<id>` records giving the primary face-out image key, from which the
+  `img.abercrombie.com` URL is constructed.
+- **American Eagle**: tiles carry a placeholder SVG, so the image URL is
+  constructed as `s7d2.scene7.com/is/image/aeo/<pid>_of`, which still serves
+  retired products live.
+- **Nike**: 2026-era pages are chunked RSC payloads; all `products` arrays are
+  merged, not just the first.
+- **Zumiez**: `data-index` is an explicit rank.
+- **adidas, H&M, Zara, Free People**: DOM cards plus embedded JSON where present.
+
+### 3.4 Images
+
+Wall product images are fetched from the **live retailer CDNs**
+(`fetch_gender_images.py`, multi-threaded), which keeps web.archive.org as a
+single stream for the harvester. Misses are retried through a Wayback `im_`
+fallback pass (`wayback_image_fallback.py`).
+
+### 3.5 What the DV contains
+
+| | |
+|---|---|
+| Retailers | **9**: Abercrombie, American Eagle, Nike, Hollister, H&M, adidas, Zumiez, Zara, Free People |
+| Source labels (URL generations) | 30 |
+| Archived captures parsed | **2,632** |
+| Product observations | **135,090** (63,565 mens / 71,525 womens) |
+| Observations with an image URL | 122,948 |
+| Unique wall images | 47,116 |
+| Membership slots (retailer x gender x month x image) | 87,635 |
+
+Two known composition notes are carried in the series metadata: Zara's archived
+womens page is *new-in*, not featured, and Free People's wall tiles are
+skeletons in most eras, so both contribute thin coverage.
+
+---
+
+## 4. Attribute measurement
+
+### 4.1 Model and pass
+
+One pass per unique image (`sem_gender_loop.py` for walls,
+`sem_pre2020_pass.py` and the earlier full pass for Depop), running
+**`Marqo/marqo-fashionSigLIP`** through `open_clip` on MPS at roughly 30
+images/second.
+
+Per image the pipeline stores:
+
+1. The full L2-normalized image embedding, so any re-scoring is a pure function
+   of stored data and never needs the model again.
+2. Per attribute category, cosine similarity against each term's text embedding,
+   softmaxed **within** the category: top-1 term, its probability, and the
+   **full probability vector**.
+
+Because the whole vector is stored, the target term, the threshold and the
+aggregation are all re-tunable with zero re-inference.
+
+### 4.2 Vocabulary and gating
+
+Vocabulary v3 defines 16 categories. Each category declares `applies_to`, so
+only the categories valid for the resolved garment type are scored. The analysis
+uses **8 categories, 61 terms**:
+
+| Category | Gate | Terms |
+|---|---|---|
+| pattern | all clothing | a solid color, stripes, plaid, a floral print, polka dots, a graphic print, camouflage, an animal print, colorblocking, tie-dye, paisley |
+| fabric | all clothing | denim, cotton, knit fabric, leather, fleece, silk, linen, corduroy, nylon, wool, velvet |
+| era_style | all clothing | y2k, 90s, vintage, workwear, minimal, streetwear |
+| silhouette | jeans, trousers, shorts, leggings | skinny, slim, straight, bootcut, flared, wide leg, baggy, relaxed, barrel, cargo |
+| detail | jeans, trousers, shorts, skirt | cargo pockets, carpenter loops, embroidered, patchwork, plain, pleated |
+| rise | jeans, trousers, shorts, skirt | low rise, mid rise, high rise |
+| wash_texture | jeans | light wash, medium wash, dark wash, black, raw, acid wash, stone wash, distressed, ripped, clean |
+| collar | jacket, coat, shirt | collared shirt, lapel collar, hooded top, collarless top |
+
+The eight are what survive two exclusions. **Color** is dropped conceptually:
+many products are offered in several colorways and the photographed one is
+arbitrary. Six categories are dropped on a measurement gate
+(`analysis/cv_consistency.py`): within-product agreement across multiple images
+of the same item, measured as top-1 kappa, below 0.40. Dropped: fit 0.19,
+hem_length 0.19, closure 0.24, neckline 0.25, top_length 0.25, sleeve_length
+0.38. Kept: collar 0.61, detail 0.60, wash 0.58, pattern 0.58, silhouette 0.57,
+fabric 0.50, era_style 0.49, rise 0.42.
+
+For ungated categories (pattern, fabric, era_style) non-clothing top-1s (shoes,
+bags, hats, jewelry) are excluded before shares are taken.
+
+### 4.3 Soft shares
+
+A share is the **mean softmax probability** of the term across items, not the
+count of top-1 wins. Soft aggregation is what the series serve, because top-1
+labels flip under small perturbations and correlated flips distort a share; the
+mean probability degrades gracefully. The builder asserts, per category, that
+the stored vector order matches the term-bank order before it aggregates.
+
+### 4.4 CV volumes
+
+| | Depop | Retail walls |
+|---|---|---|
+| Classified products | 136,617 (78% of the sold set) | 39,863 unique wall images |
+| Feeding the series (with gender, 2017+) | 125,992 (74,958 mens / 51,034 womens) | 75,832 covered member-months (87% of membership) |
+
+---
+
+## 5. Monthly share series
+
+`analysis/build_gender_walls_series.py` emits one JSON with, per **term x gender**,
+three series over **116 months (2017-01 to 2026-08)**:
+
+- **`panel`**: the equal-retailer mean of each retailer's within-wall share.
+  Equal weighting, not pooled, so a high-capture retailer cannot dominate the
+  panel.
+- **`retailers`**: each retailer's own within-wall share, kept for inspection.
+- **`dep`**: the Depop sold-item share for the same gender and month.
+
+Coverage floors, applied upstream so the analysis never sees a thin cell:
+
+| Guard | Rule |
+|---|---|
+| Wall cell (retailer, gender, month) votes | >= 15 covered members for ungated categories, >= 6 for bottoms-gated, >= 5 for jeans/outerwear-gated |
+| Panel value exists | >= 3 voting retailers, else null |
+| Depop month | >= 30 classified items of that gender, else null |
+| Dedupe | unique image within retailer x gender x month |
+
+Cells that fail a floor are **null, not zero**. Resulting coverage:
+
+| Category | Panel months (>= 3 retailers), mens / womens | Depop months, mens / womens |
+|---|---|---|
+| pattern, fabric, era_style | 75 / 76 (2020-05, 2020-01 onward) | 115 / 115 |
+| silhouette | 73 / 75 | 111 / 100 |
+| detail, rise | 73 / 72 | 111 / 104 |
+| collar | 52 / 41 | 113 / 112 |
+| wash_texture | 30 / 33 | 47 / 7 |
+
+The asymmetry is structural: Depop reaches back to 2017-01, the retail panel
+effectively starts 2020. Section 7 explains why that asymmetry forces a matched
+comparison window.
+
+---
+
+## 6. Trend-episode detection
+
+`analysis/trend_episodes.py` converts each series into discrete, dated
+**episodes**: sustained deviations from that series' own seasonal norm.
+
+1. **Deseasonalize against a fixed early baseline.** `d(t) = share(t) - mean(share in
+   the same calendar month over the venue's earliest three covered years)`. The
+   baseline windows are Depop 2017-2019 (pre-covid) and retail 2020-2022. Using
+   an early reference rather than the full-history mean matters, because a
+   series that is one long trend inflates its own full-history mean and
+   suppresses its own signal.
+2. **Smooth.** 3-month centered mean, requiring 2 of 3 months present. This also
+   implements the gap rules: a 1-month coverage hole is filled from its
+   neighbors; holes of 2 or more stay missing and split runs.
+3. **Threshold on noise, not on level.** An episode is a maximal run of months
+   with smoothed `d >= +floor` (or `<= -floor` for declines), where
+   `floor = max(0.3pp, REL x median|delta d| / sqrt(2))`. The scale term is the
+   series' own month-to-month noise sigma, which is robust to slow trends, so
+   `REL` reads as "sustained elevation of at least REL noise sigmas". One
+   non-qualifying month is bridged if both neighbors qualify. Runs shorter than
+   `K` months are discarded.
+4. **Calibrate `K x REL` against three criteria**: episode count on known
+   seasonal terms (want few), hit/miss on five hand-known anchor trends
+   (womens polka dots up, mens and womens baggy up, womens low rise up, womens
+   skinny down), and the surrogate false-positive rate from year-shuffled
+   copies of each series.
+
+**Shipped rule: K = 15, REL = 1.5.** It yields **154 episodes** (104 Depop: 50
+up, 54 down; 50 retail: 29 up, 21 down) across 234 scannable series-sides, hits
+**5/5 anchors**, leaves 20 episodes on seasonal terms, and measures a surrogate
+false-positive rate of **0.049 episodes per side** on the episode-free series
+subset. 72 of the 154 episodes are right-censored by the 15-month minimum run.
+
+Each episode carries category, term, gender, venue, direction, start, end,
+duration, mean and peak elevation, cumulative area, the floor it cleared, and
+censoring flags.
+
+---
+
+## 7. Cross-venue pairing and lead-lag
+
+### 7.1 Pairing
+
+`analysis/lead_lag.py` pairs a Depop episode with a retail episode only when
+they share **category, term, gender and direction** and their spans overlap or
+sit within 12 months of each other, greedy nearest-start. The gap is
+`retail start - depop start` in months, so **positive means resale moved
+first**.
+
+154 episodes produce **23 pairs**. 81 Depop episodes and 27 retail episodes
+never find a partner.
+
+A detection-latency check confirms the gaps are not an artifact of the retail
+panel being noisier and therefore certifying later: Spearman correlation between
+the gap and (retail floor - depop floor) is **-0.18**, near zero.
+
+### 7.2 Symmetric audit
+
+`analysis/audit_pairs.py` applies the same criteria to every pair, in both
+directions, against raw yearly levels rather than the detector's output. Three
+verdicts remove a pair:
+
+- **NOISE**: one side's episode is a sub-1pp wiggle on a tiny base.
+- **EDGE**: the follower was already at or near its episode level at its window
+  edge, so its real move predates the observable window and the certified
+  episode is a later leg.
+- **LAG**: a side was demonstrably elevated in raw levels well before its
+  certified start, because floor flicker delayed certification.
+
+13 of 23 pairs survive (3 noise, 6 window-edge, 1 certification-lag). The audit
+is symmetric by construction: it removed both thesis-friendly pairs (womens high
+rise, +27) and thesis-hostile ones (womens low rise, -19; mens baggy, -5).
+
+### 7.3 Null models
+
+**Co-occurrence** (`analysis/pair_null.py`): are 23 term-matched pairs more than
+coincidence? Depop episodes stay fixed; whole retail episode-sets, with their
+real dates, durations and directions attached (including empty sets), are
+reassigned across retail term keys **within gender**, then the identical pairing
+rule runs. 1,000 permutations. The pre-specified primary statistic is the sum
+over pairs of `min(cumulative area of the two sides)`, since a real shared trend
+is substantial on both venues while a coincidence is usually a real episode
+grazing a noise-grade one.
+
+**Ordering**: the same permutation cannot test ordering on the extended frame,
+because the null itself comes out depop-first (median +18, 76%). That is a pure
+window effect: retail's 2020-2022 baseline swallows early retail moves and
+pushes retail certified starts later, while Depop starts can date from 2020. The
+ordering test is therefore run on the **matched window with both venues from
+2020-01**, where the permutation null is centered (median 0.0, 49/49 split) and
+the test discriminates.
+
+The same matched-window rule is applied to a second, profile-free dating method
+(`analysis/raw_onset.py`): on the 3-month-smoothed **raw** share, the onset is
+the first month after the pre-peak minimum that crosses 20% of the in-window
+move and sustains for 3 months. No seasonal machinery, identical on both venues.
+
+---
+
+## 8. Results
+
+### 8.1 Co-occurrence is established
+
+| Statistic | Real | Null mean | Null 5th-95th | p |
+|---|---|---|---|---|
+| Min-area score (primary) | 2,491 | 1,584 | [849, 2,419] | **0.038** |
+| Pair count | 23 | 15.7 | [11, 21] | **0.013** |
+
+The two venues move together on the same attributes more often, and more
+substantially, than reshuffled episode sets do. Resale and retail trend
+histories are not independent.
+
+### 8.2 Resale leads retail by roughly 10 to 11 months
+
+| Frame | n | Median gap | Depop-first / retail-first | p |
+|---|---|---|---|---|
+| Matched window, certified starts (headline) | 28 | **+10.5 mo** | 19 / 9 | **0.027** |
+| Matched window, profile-free raw onset | 13 | **+11 mo** | 9 / 3 | (no valid null) |
+| Extended frame, all pairs | 23 | +14 mo | 17 / 6 | 0.035 |
+| Extended frame, audited survivors | 13 | +22 mo | 11 / 2 | 0.022 |
+
+The headline is the matched-window certified-start frame at **+10.5 months,
+p = 0.027**, because it is the only frame whose permutation null is centered on
+zero. Two independent dating methods on that window agree at +10 to +11 months.
+
+The extended-frame numbers are larger because the Depop series reaches three
+years further back, so a Depop onset can be dated in a period where retail
+simply has no data. **Venues must always be compared on a matched window.**
+
+### 8.3 The audited pairs
+
+Positive = resale first. Direction "down" means the attribute is receding on
+both venues.
+
+| Term | Gender | Direction | Depop start | Retail start | Gap |
+|---|---|---|---|---|---|
+| corduroy | mens | up | 2020-12 | 2023-09 | +33 |
+| plaid | womens | down | 2020-08 | 2023-03 | +31 |
+| y2k | mens | up | 2022-12 | 2025-05 | +29 |
+| a solid color | womens | up | 2021-01 | 2023-01 | +24 |
+| 90s | mens | down | 2020-02 | 2021-12 | +22 |
+| slim | womens | down | 2021-11 | 2023-09 | +22 |
+| bootcut | womens | up | 2022-08 | 2024-06 | +22 |
+| cargo | mens | up | 2021-09 | 2023-01 | +16 |
+| a solid color | mens | up | 2021-09 | 2022-11 | +14 |
+| skinny | mens | down | 2021-03 | 2022-04 | +13 |
+| 90s | womens | down | 2021-09 | 2021-12 | +3 |
+| linen | mens | up | 2024-09 | 2023-12 | -9 |
+| mid rise | mens | down | 2025-04 | 2024-07 | -9 |
+
+11 of 13 lead from resale. Both retail-first cases are at -9 months, while the
+resale-first side reaches +33: the magnitude is asymmetric as well as the sign.
+
+### 8.4 Episode inventory
+
+154 certified episodes. The largest by cumulative area are dominated by Depop
+detail and collar movements (mens carpenter loops up from 2019-10, mens plain
+detail down from 2019-01, womens collared shirt down from 2021-01), reflecting
+that the resale series is both longer and denser. 81 Depop episodes have no
+retail counterpart against 27 the other way, which is consistent with resale
+carrying more attribute movement than the mainstream wall registers at all.
+
+---
+
+## 9. What this design supports, and what it does not
+
+**Supported.**
+
+- Timing comparisons of the same attribute across the two venues, on a matched
+  window.
+- Direction and duration of an attribute's movement within a venue.
+- The co-occurrence claim, which is permutation-tested against a null that
+  preserves each venue's real episode structure.
+
+**Not supported.**
+
+- Absolute level comparisons across venues. Product mix, photography and
+  garment-type composition differ, so only the timing of a shift is comparable,
+  never the height of it.
+- Per-pair causal claims. The 23 pairs are not independent (both genders of one
+  trend, up and down legs of one wave), so the pair-level p-values are read
+  alongside term-collapsed summaries (18 keys, median +12.8, p = 0.031).
+- Anything before 2020 on the retail side, and anything before 2017 on the
+  resale side.
+- Retail *demand*. The wall is what the retailer carried and placed forward,
+  which includes the retailer's own bet. A resale lead over the wall says resale
+  moved before the buyers acted, not before the customer bought.
+
+**Standing measurement caveats.**
+
+- The Depop seed set is 152 long-lived seller catalogs, so early years carry
+  survivorship: only sellers still alive at harvest time contribute history.
+- Retail months are built from at most 2 archived captures, so a month is a
+  sample of the wall, not the whole month.
+- 72 of 154 episodes are right-censored by the 15-month minimum run, so their
+  end dates are bounds.
+- The false-positive rate of the shipped detector is 0.049 episodes per series
+  side, measured on year-shuffled surrogates of the episode-free series.
+
+---
+
+## Appendix: pipeline map
+
+```
+SOURCES                    HARVEST                       MEASUREMENT              SERIES                    ANALYSIS
+
+Depop webapi          dataset/depop_harvest.py     FashionSigLIP            build_gender_walls_       trend_episodes.py
+(sold catalogs)   ->  174k sold items          ->  semantics-only pass  ->  series.py             ->  154 episodes
+                      cursor -> sold date          full prob vector          116 months                    |
+                      join_depop_gender.py         + embedding               61 terms x gender x 2 venues  v
+                                                                             coverage floors           lead_lag.py
+Wayback Machine       harvest_gender_walls.py                                                          23 pairs
+(9 retailers,     ->  2,632 captures           ->  39,863 wall images   ->                                 |
+ mens/womens          135k wall observations       75,832 covered                                          v
+ featured walls)      gender_parsers.py             member-months                                   audit_pairs.py -> 13 survivors
+                      fetch_gender_images.py                                                        pair_null.py   -> co-occurrence p
+                                                                                                    raw_onset.py   -> profile-free dating
+```

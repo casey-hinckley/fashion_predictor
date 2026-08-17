@@ -1,0 +1,22 @@
+{
+  "pattern_vocab_version": "v1",
+  "comment": "Closed pattern vocabulary for FashionSigLIP zero-shot, softmaxed WITHIN the single 'pattern' category. Mutually exclusive surface-pattern terms; 'polka dot' is the target but the full vector is stored on every row so the trend can be re-cut for any other pattern (or the threshold re-tuned) with zero re-inference. Kept in a SEPARATE file from vision/configs/term_banks_v1.json ON PURPOSE: adding a category there would bump that file's vocab_version and invalidate the baggy pipeline's siglip_text cache + row provenance. This file is read only by vision/patterns/. Any change to terms/template bumps pattern_vocab_version AND patterns/config.PATTERN_PIPELINE_VERSION. Extension source: mine frequent pattern words from retailer/depop titles in the scraped corpus.",
+  "categories": {
+    "pattern": {
+      "template": "a photo of a {term} garment",
+      "terms": [
+        "polka dot",
+        "striped",
+        "floral",
+        "plaid or checkered",
+        "animal print",
+        "camouflage",
+        "tie dye",
+        "paisley",
+        "graphic or logo print",
+        "colorblock",
+        "solid color"
+      ]
+    }
+  }
+}

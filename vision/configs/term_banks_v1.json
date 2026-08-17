@@ -1,0 +1,86 @@
+{
+  "vocab_version": "v3",
+  "comment": "Closed vocabularies for FashionSigLIP zero-shot. One fixed template per category. Each category declares applies_to = the garment types it is meaningful for (or \"all\"); classify() only scores applicable categories and the row stores null for the rest (fixed schema, present-but-null). Extend terms here (never in code); any change bumps vocab_version AND pipeline_version. Extension source: mine frequent descriptors from retailer titles. v3: full per-garment schema — added pattern/color/fabric (all), neckline/sleeve_length/fit/top_length (upper body), hem_length (dress+skirt), closure/collar (outerwear), and the leggings garment type; de-hardcoded the jeans-only templates so silhouette/rise/wash apply only to bottoms/denim. v2: added non-garment types so the 'everything else' bucket classifies cleanly.",
+  "categories": {
+    "garment_type": {
+      "template": "a photo of a {term} garment",
+      "applies_to": "all",
+      "terms": ["jeans", "trousers", "shorts", "skirt", "dress", "t-shirt", "shirt", "hoodie", "jacket", "coat", "sweater", "leggings", "shoes", "bag", "hat", "jewelry or accessory", "swimwear", "underwear"]
+    },
+    "pattern": {
+      "template": "a photo of a garment with {term}",
+      "applies_to": "all",
+      "terms": ["a solid color", "stripes", "plaid", "a floral print", "polka dots", "a graphic print", "camouflage", "an animal print", "colorblocking", "tie-dye", "paisley"]
+    },
+    "color": {
+      "template": "a photo of a {term} garment",
+      "applies_to": "all",
+      "terms": ["black", "white", "gray", "beige", "brown", "blue", "navy", "green", "olive", "red", "pink", "purple", "yellow", "orange", "multicolored"]
+    },
+    "fabric": {
+      "template": "a photo of a garment made of {term}",
+      "applies_to": "all",
+      "terms": ["denim", "cotton", "knit fabric", "leather", "fleece", "silk", "linen", "corduroy", "nylon", "wool", "velvet"]
+    },
+    "era_style": {
+      "template": "a photo of a {term} garment",
+      "applies_to": "all",
+      "terms": ["y2k", "90s", "vintage", "workwear", "minimal", "streetwear"]
+    },
+    "detail": {
+      "template": "a photo of a {term} garment",
+      "applies_to": ["jeans", "trousers", "shorts", "skirt"],
+      "terms": ["cargo pockets", "carpenter loops", "embroidered", "patchwork", "plain", "pleated"]
+    },
+    "rise": {
+      "template": "a photo of {term} bottoms",
+      "applies_to": ["jeans", "trousers", "shorts", "skirt"],
+      "terms": ["low rise", "mid rise", "high rise"]
+    },
+    "silhouette": {
+      "template": "a photo of {term} pants",
+      "applies_to": ["jeans", "trousers", "shorts", "leggings"],
+      "terms": ["skinny", "slim", "straight", "bootcut", "flared", "wide leg", "baggy", "relaxed", "barrel", "cargo"]
+    },
+    "wash_texture": {
+      "template": "a photo of {term} jeans",
+      "applies_to": ["jeans"],
+      "terms": ["light wash", "medium wash", "dark wash", "black", "raw", "acid wash", "stone wash", "distressed", "ripped", "clean"]
+    },
+    "neckline": {
+      "template": "a photo of a garment with a {term}",
+      "applies_to": ["t-shirt", "shirt", "hoodie", "sweater", "dress"],
+      "terms": ["crew neck", "v-neck", "scoop neck", "turtleneck", "collar", "hood", "off the shoulder neckline", "halter neck"]
+    },
+    "sleeve_length": {
+      "template": "a photo of a {term} garment",
+      "applies_to": ["t-shirt", "shirt", "hoodie", "sweater", "dress", "jacket", "coat"],
+      "terms": ["sleeveless", "short sleeve", "long sleeve", "three-quarter sleeve"]
+    },
+    "fit": {
+      "template": "a photo of a {term} garment",
+      "applies_to": ["t-shirt", "shirt", "hoodie", "sweater", "dress", "jacket", "coat"],
+      "terms": ["slim fit", "regular fit", "oversized", "boxy", "cropped", "fitted"]
+    },
+    "top_length": {
+      "template": "a photo of a {term} top",
+      "applies_to": ["t-shirt", "shirt", "hoodie", "sweater", "jacket", "coat"],
+      "terms": ["cropped", "hip length", "tunic length", "longline"]
+    },
+    "hem_length": {
+      "template": "a photo of a {term} garment",
+      "applies_to": ["dress", "skirt"],
+      "terms": ["mini", "knee length", "midi", "maxi"]
+    },
+    "closure": {
+      "template": "a photo of a {term} jacket",
+      "applies_to": ["jacket", "coat"],
+      "terms": ["zip up", "button up", "open front", "snap button"]
+    },
+    "collar": {
+      "template": "a photo of a {term}",
+      "applies_to": ["jacket", "coat", "shirt"],
+      "terms": ["collared shirt", "lapel collar", "hooded top", "collarless top"]
+    }
+  }
+}

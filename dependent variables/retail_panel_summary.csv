@@ -1,0 +1,21 @@
+source,tier,subgenre,gender,rows,unique_products,distinct_months,span_start,span_end,image_coverage_pct,parser,extraction_technique
+nike,1,athletic,M+W,57981,4447,78,2019-07,2026-07,81.0,parse_nike,embedded JSON (3 eras) + scene7 constructed
+adidas,1,athletic,M+W,50437,5348,103,2016-02,2026-05,65.5,parse_adidas,escaped DATA_STORE JSON
+hm,1,fast fashion,M+W,15975,860,19,2020-09,2024-06,7.4,parse_hm,DOM cards
+edikted,1,trendy/Y2K,W,14204,1113,15,2023-11,2026-04,97.6,parse_shopify,Shopify analytics meta JSON
+revolve,1,trendy/going-out,W,5573,3426,50,2016-03,2026-05,99.9,parse_generic,DOM /dp/ cards
+gymshark,2,athleisure,M+W,3962,1015,32,2019-11,2026-06,91.6,parse_gymshark,prefetch hits JSON (+inventory)
+amazon,2,mass,all,2855,916,35,2017-01,2025-06,95.4,parse_generic,DOM /dp/ cards
+levis,2,denim,M+W,2034,540,31,2019-01,2026-07,97.8,parse_generic,DOM /p/ cards
+freepeople,3,boho/indie,W,1108,225,8,2025-08,2026-07,62.7,parse_urbn,JSON-LD ItemList (explicit rank)
+hollister,3,streetwear/surf,M+W,1105,487,7,2025-08,2026-07,70.6,parse_hollister,DOM /p/ cards
+reformation,2,contemporary,W,1086,595,31,2022-01,2026-05,99.8,parse_reformation,DOM + itemprop price
+tnf,3,outdoor,M+W,1023,264,10,2025-03,2026-06,39.8,parse_tnf,DOM + Nuxt payload titles
+princesspolly,2,trendy/Y2K,W,904,560,11,2024-04,2026-02,87.7,parse_shopify,Shopify analytics meta JSON
+puma,2,athletic,M+W,803,450,14,2019-08,2021-08,71.6,parse_generic,DOM /pd/ cards
+forever21,3,fast fashion/plus,W,774,367,5,2025-10,2026-04,100.0,parse_shopify,Shopify analytics meta JSON
+madewell,2,denim/casual,M+W,635,328,14,2019-09,2024-05,99.1,parse_madewell,DOM (2 URL eras)
+ae,3,preppy/teen,M+W,570,336,10,2025-10,2026-07,100.0,parse_ae,DOM + scene7 constructed image
+lululemon,3,athleisure,M+W,528,116,7,2025-07,2026-03,100.0,parse_generic,DOM /p/ cards
+urbanoutfitters,3,boho/indie,M+W,269,221,3,2025-10,2026-07,55.2,parse_urbn,JSON-LD ItemList (explicit rank)
+TOTAL,,,,161826,21614,,,,,,

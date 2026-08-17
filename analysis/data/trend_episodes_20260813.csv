@@ -1,0 +1,181 @@
+category,term,gender,venue,direction,mean_elev,peak_elev,cum_area,floor,start,end,end_censored,start_censored,profile,start_full,start_base,duration
+silhouette,skinny,womens,retail,down,-18.49,-29.75,813.7,4.32,2023-01,2026-08,True,False,both,2024-06,2023-01,44
+silhouette,skinny,mens,retail,down,-12.44,-20.17,659.1,3.08,2022-04,2026-08,True,False,both,2023-10,2022-04,53
+era_style,streetwear,mens,retail,down,-13.76,-26.37,495.4,3.92,2023-09,2026-08,True,False,both,2023-12,2023-09,36
+era_style,minimal,mens,retail,up,10.53,19.25,484.4,2.5,2022-11,2026-08,True,False,both,2023-10,2022-11,46
+pattern,tie-dye,mens,depop,down,-8.52,-14.13,477.2,1.88,2021-12,2026-07,True,False,both,2022-02,2021-12,56
+collar,lapel collar,womens,depop,down,-15.2,-25.57,455.9,5.8,2024-02,2026-07,True,False,both,2024-03,2024-02,30
+pattern,a graphic print,mens,depop,up,19.12,28.03,439.7,3.33,2024-09,2026-07,True,False,both,2024-10,2024-09,23
+pattern,a solid color,mens,retail,up,12.59,18.61,428.2,3.91,2022-11,2025-08,False,False,both,2023-03,2022-11,34
+rise,low rise,womens,retail,up,8.54,22.7,375.7,1.48,2023-01,2026-08,True,False,both,2024-10,2023-01,44
+silhouette,wide leg,womens,retail,up,10.33,14.47,371.8,1.67,2023-09,2026-08,True,False,both,2024-02,2023-09,36
+era_style,y2k,womens,retail,up,7.88,15.96,370.6,1.66,2022-10,2026-08,True,False,both,2024-09,2022-10,47
+rise,high rise,womens,retail,down,-10.62,-24.89,329.2,3.07,2024-02,2026-08,True,False,both,2024-11,2024-02,31
+era_style,streetwear,womens,retail,down,-9.55,-14.7,324.7,4.6,2023-11,2026-08,True,False,both,2025-04,2023-11,34
+pattern,a solid color,mens,depop,up,9.0,16.67,324.0,2.49,2021-09,2024-08,False,False,both,2021-09,2021-09,36
+collar,collared shirt,mens,depop,up,14.93,21.84,313.5,5.28,2024-03,2025-11,False,False,both,2024-04,2024-03,21
+era_style,90s,womens,depop,down,-5.73,-10.11,309.4,1.58,2022-02,2026-07,True,False,both,2024-12,2022-02,54
+pattern,a graphic print,mens,depop,down,-8.45,-15.19,304.1,3.35,2021-02,2024-01,False,False,full,2021-02,,36
+rise,low rise,womens,depop,up,8.55,13.65,299.2,2.6,2023-09,2026-07,True,False,both,2024-09,2023-09,35
+silhouette,slim,mens,retail,down,-8.36,-12.66,292.7,2.33,2023-10,2026-08,True,False,both,2024-08,2023-10,35
+collar,lapel collar,mens,depop,down,-13.76,-17.65,289.0,5.01,2024-03,2025-11,False,False,both,2024-03,2024-03,21
+silhouette,bootcut,womens,depop,up,7.11,14.57,277.1,2.93,2023-01,2026-03,False,False,base,,2023-01,39
+detail,cargo pockets,womens,depop,up,10.21,18.91,265.5,3.27,2022-02,2024-03,False,False,both,2022-04,2022-02,26
+collar,hooded top,womens,depop,up,9.13,17.06,255.5,3.11,2022-02,2024-05,False,False,both,2022-09,2022-02,28
+rise,high rise,womens,depop,down,-10.37,-14.32,248.9,2.68,2024-08,2026-07,True,False,both,2024-10,2024-08,24
+silhouette,skinny,womens,retail,up,11.74,19.38,223.1,3.94,2020-10,2022-04,False,False,full,2020-10,,19
+pattern,tie-dye,womens,retail,down,-3.89,-8.37,217.8,1.25,2022-01,2026-08,True,False,both,2023-02,2022-01,56
+era_style,streetwear,mens,retail,up,7.03,14.81,211.0,2.62,2020-05,2022-10,False,True,full,2020-05,,30
+detail,plain,mens,depop,down,-6.73,-10.44,208.6,2.18,2022-03,2024-09,False,False,both,2022-04,2022-03,31
+pattern,tie-dye,mens,depop,up,9.02,21.29,207.6,1.24,2020-01,2021-11,False,True,full,2020-01,,23
+era_style,minimal,womens,retail,up,6.26,13.07,206.6,2.95,2023-10,2026-06,False,False,base,,2023-10,33
+rise,high rise,mens,depop,down,-6.0,-9.24,204.1,2.02,2021-12,2024-09,False,False,both,2022-02,2021-12,34
+rise,high rise,mens,retail,up,4.65,9.54,200.1,2.01,2023-02,2026-08,True,False,both,2024-08,2023-02,43
+era_style,minimal,mens,retail,down,-6.65,-11.08,192.8,2.25,2020-05,2022-09,False,True,full,2020-05,,29
+silhouette,cargo,womens,depop,up,11.19,16.16,190.2,4.28,2022-02,2023-06,False,False,both,2022-04,2022-02,17
+detail,cargo pockets,womens,retail,down,-5.5,-9.38,186.9,2.53,2023-11,2026-08,True,False,both,2024-08,2023-11,34
+collar,collared shirt,womens,depop,down,-6.84,-10.59,184.7,3.49,2021-02,2023-04,False,False,full,2021-02,,27
+pattern,a solid color,mens,depop,down,-8.78,-13.79,184.4,2.44,2024-11,2026-07,True,False,both,2025-03,2024-11,21
+detail,pleated,womens,retail,up,5.68,9.16,181.8,2.38,2024-01,2026-08,True,False,base,,2024-01,32
+collar,hooded top,womens,depop,down,-7.54,-11.53,180.8,2.88,2020-01,2021-12,False,True,full,2020-01,,24
+rise,high rise,womens,depop,up,7.67,11.16,176.4,3.29,2020-01,2021-11,False,True,full,2020-01,,23
+pattern,a solid color,womens,retail,up,9.13,14.23,173.4,3.86,2023-01,2024-07,False,False,both,2023-05,2023-01,19
+silhouette,cargo,womens,depop,down,-7.2,-9.13,172.8,4.01,2020-01,2021-12,False,True,full,2020-01,,24
+fabric,cotton,mens,depop,up,7.81,11.54,171.9,1.83,2024-10,2026-07,True,False,both,2024-10,2024-10,22
+silhouette,wide leg,womens,retail,down,-4.77,-6.99,171.6,1.86,2020-10,2023-09,False,False,full,2020-10,,36
+silhouette,baggy,mens,retail,up,7.43,13.72,171.0,2.79,2024-10,2026-08,True,False,both,2024-12,2024-10,23
+silhouette,skinny,mens,retail,up,7.12,14.01,170.9,2.44,2021-02,2023-01,False,False,full,2021-02,,24
+silhouette,barrel,mens,retail,up,5.17,10.79,170.6,0.88,2023-12,2026-08,True,False,both,2025-04,2023-12,33
+rise,mid rise,mens,retail,down,-6.55,-10.43,170.2,2.61,2024-07,2026-08,True,False,both,2025-04,2024-07,26
+silhouette,baggy,womens,depop,down,-7.72,-12.08,169.9,3.55,2024-10,2026-07,True,False,both,2024-10,2024-10,22
+rise,low rise,womens,depop,down,-6.85,-9.66,164.5,2.92,2020-01,2021-12,False,True,full,2020-01,,24
+era_style,workwear,mens,depop,up,5.27,9.36,163.2,1.41,2021-09,2024-03,False,False,both,2021-09,2021-10,31
+pattern,a solid color,mens,depop,down,-10.52,-14.37,157.8,2.44,2020-01,2021-03,False,True,both,2020-01,2020-01,15
+silhouette,relaxed,mens,retail,up,4.6,8.58,156.4,2.35,2023-11,2026-08,True,False,base,,2023-11,34
+fabric,cotton,mens,depop,down,-3.6,-6.24,154.7,1.68,2021-02,2024-08,False,False,full,2021-02,,43
+fabric,denim,mens,retail,down,-5.28,-11.36,153.0,2.6,2022-02,2024-06,False,False,both,2022-08,2022-02,29
+era_style,streetwear,womens,retail,up,6.06,9.6,151.4,2.8,2021-09,2023-09,False,False,full,2021-09,,25
+fabric,nylon,mens,depop,down,-5.0,-7.32,149.9,1.48,2024-02,2026-07,True,False,both,2024-05,2024-02,30
+silhouette,cargo,mens,depop,up,8.28,15.05,149.0,2.87,2022-03,2023-08,False,False,both,2022-04,2022-03,18
+silhouette,baggy,mens,depop,up,8.71,12.96,148.0,3.44,2025-03,2026-07,True,False,both,2025-03,2025-03,17
+silhouette,cargo,mens,retail,up,6.43,14.15,147.9,2.38,2023-01,2024-11,False,False,both,2023-01,2023-01,23
+silhouette,slim,womens,retail,down,-4.08,-6.4,146.9,1.22,2023-09,2026-08,True,False,both,2024-08,2023-09,36
+era_style,90s,womens,retail,down,-4.37,-8.3,144.4,2.55,2021-12,2024-08,False,False,base,,2021-12,33
+silhouette,flared,womens,retail,up,4.57,8.74,141.7,1.14,2024-02,2026-08,True,False,both,2024-06,2024-02,31
+fabric,corduroy,mens,retail,up,3.9,5.6,140.4,0.69,2023-09,2026-08,True,False,both,2023-12,2023-09,36
+era_style,y2k,mens,depop,up,4.49,7.02,139.1,0.88,2024-01,2026-07,True,False,both,2024-08,2024-01,31
+detail,plain,mens,depop,up,6.32,14.31,139.0,1.97,2020-01,2021-10,False,True,full,2020-01,,22
+era_style,workwear,mens,depop,down,-6.02,-7.55,138.4,1.78,2024-09,2026-07,True,False,both,2024-09,2024-09,23
+collar,collared shirt,womens,depop,up,6.53,9.96,137.1,3.62,2024-03,2025-11,False,False,both,2024-08,2024-03,21
+rise,high rise,mens,depop,up,7.19,12.11,136.7,2.18,2020-01,2021-07,False,True,full,2020-01,,19
+silhouette,straight,mens,retail,up,3.69,5.62,136.6,0.84,2023-08,2026-08,True,False,both,2023-12,2023-08,37
+era_style,90s,womens,depop,up,5.37,7.94,134.2,1.63,2020-01,2022-01,False,True,full,2020-01,,25
+collar,hooded top,womens,depop,up,7.26,11.57,130.6,3.11,2025-02,2026-07,True,False,base,,2025-02,18
+silhouette,baggy,mens,depop,down,-7.9,-11.97,126.4,3.06,2022-04,2023-07,False,False,both,2022-04,2022-04,16
+silhouette,baggy,womens,depop,up,6.96,11.46,125.3,3.21,2020-11,2022-04,False,False,full,2020-11,,18
+era_style,y2k,womens,depop,up,5.42,8.49,124.8,1.86,2024-09,2026-07,True,False,base,,2024-09,23
+rise,low rise,womens,retail,down,-4.98,-7.87,124.4,1.9,2021-01,2023-01,False,False,full,2021-01,,25
+detail,cargo pockets,womens,depop,down,-6.51,-8.03,123.7,3.36,2020-01,2021-07,False,True,full,2020-01,,19
+silhouette,bootcut,womens,retail,up,4.55,8.97,122.7,1.54,2024-06,2026-08,True,False,both,2024-11,2024-06,27
+rise,low rise,mens,depop,up,6.42,14.62,122.0,1.82,2025-01,2026-07,True,False,both,2025-05,2025-01,19
+rise,high rise,womens,depop,down,-6.37,-12.91,114.6,2.68,2021-12,2023-05,False,False,base,,2021-12,18
+era_style,y2k,womens,retail,down,-4.56,-7.97,114.0,1.4,2020-10,2022-10,False,False,full,2020-10,,25
+pattern,a solid color,womens,depop,up,6.17,10.61,111.1,2.5,2022-08,2024-02,False,False,both,2022-08,2022-09,19
+fabric,denim,womens,retail,down,-6.52,-8.38,110.8,3.21,2022-08,2023-12,False,False,full,2022-08,,17
+rise,low rise,mens,depop,down,-5.81,-9.28,110.5,1.91,2020-01,2021-07,False,True,full,2020-01,,19
+fabric,denim,mens,depop,up,5.34,8.61,106.9,2.18,2023-02,2024-09,False,False,both,2023-03,2023-02,20
+era_style,vintage,womens,depop,up,3.55,7.2,106.6,0.98,2024-02,2026-07,True,False,base,,2024-02,30
+rise,low rise,womens,depop,up,5.82,11.78,99.0,2.6,2022-01,2023-05,False,False,base,,2022-01,17
+fabric,fleece,womens,retail,down,-6.56,-11.92,98.4,2.79,2025-06,2026-08,True,False,both,2025-06,2025-06,15
+pattern,colorblocking,womens,depop,down,-3.09,-4.57,92.6,1.4,2024-02,2026-07,True,False,both,2024-09,2024-02,30
+era_style,90s,mens,depop,up,4.26,5.95,89.4,1.78,2020-01,2021-09,False,True,full,2020-01,,21
+silhouette,slim,mens,retail,up,4.61,6.65,87.5,1.54,2021-09,2023-03,False,False,full,2021-09,,19
+rise,high rise,mens,depop,down,-4.76,-10.99,85.8,2.02,2025-02,2026-07,True,False,base,,2025-02,18
+era_style,90s,mens,depop,down,-4.5,-7.2,85.5,1.82,2022-02,2023-08,False,False,base,,2022-02,19
+silhouette,skinny,womens,depop,down,-4.28,-6.07,81.2,1.87,2022-10,2024-04,False,False,both,2022-10,2022-10,19
+collar,collarless top,womens,depop,down,-5.08,-9.07,76.2,2.57,2021-02,2022-04,False,False,full,2021-02,,15
+era_style,90s,mens,depop,down,-4.22,-7.12,76.0,1.82,2025-02,2026-07,True,False,base,,2025-02,18
+silhouette,barrel,mens,retail,down,-2.16,-3.01,73.6,1.16,2021-02,2023-11,False,False,full,2021-02,,34
+collar,collarless top,womens,depop,down,-4.55,-6.23,72.8,2.57,2022-10,2024-02,False,False,both,2022-10,2022-12,17
+pattern,stripes,mens,retail,down,-4.49,-6.2,71.9,1.61,2020-05,2021-08,False,True,full,2020-05,,16
+fabric,nylon,mens,retail,up,4.36,9.4,69.8,2.15,2021-06,2022-09,False,False,full,2021-06,,16
+fabric,cotton,womens,depop,up,3.3,5.41,69.4,1.56,2024-09,2026-05,False,False,base,,2024-09,21
+fabric,fleece,mens,retail,down,-4.34,-6.74,69.4,2.6,2023-12,2025-03,False,False,base,,2023-12,16
+era_style,y2k,mens,depop,down,-3.01,-4.45,69.1,0.7,2021-02,2022-12,False,False,both,2021-02,2021-07,23
+era_style,streetwear,mens,depop,up,4.59,6.51,68.9,1.74,2025-03,2026-07,True,False,both,2025-03,2025-05,17
+era_style,90s,mens,retail,down,-2.53,-5.02,68.2,1.29,2021-12,2024-08,False,False,both,2022-06,2021-12,33
+fabric,fleece,womens,retail,up,4.16,7.18,66.5,2.06,2022-08,2023-11,False,False,full,2022-08,,16
+fabric,corduroy,mens,retail,down,-2.24,-3.92,65.0,0.68,2020-05,2022-09,False,True,full,2020-05,,29
+fabric,linen,mens,retail,up,2.87,5.76,63.1,0.81,2023-12,2025-09,False,False,base,,2023-12,22
+fabric,nylon,womens,retail,down,-4.13,-7.18,61.9,2.37,2025-06,2026-08,True,False,base,,2025-06,15
+pattern,stripes,womens,retail,up,4.06,5.75,60.9,2.29,2024-03,2025-05,False,False,base,,2024-03,15
+pattern,tie-dye,mens,retail,down,-2.76,-4.27,60.8,0.95,2022-11,2024-09,False,False,both,2022-11,2022-12,23
+fabric,corduroy,mens,depop,down,-2.87,-4.03,60.2,1.18,2024-11,2026-07,True,False,both,2024-12,2024-11,21
+silhouette,relaxed,mens,depop,down,-3.05,-5.45,58.0,1.26,2023-02,2024-08,False,False,base,,2023-02,19
+collar,collarless top,mens,depop,up,1.77,3.47,54.8,0.79,2024-01,2026-07,True,False,base,,2024-01,31
+pattern,tie-dye,womens,retail,up,3.64,7.36,54.7,1.09,2020-10,2021-12,False,False,full,2020-10,,15
+silhouette,relaxed,womens,depop,down,-2.45,-4.65,53.9,1.32,2022-03,2023-12,False,False,base,,2022-03,22
+silhouette,straight,womens,retail,up,2.94,4.09,53.0,1.05,2024-09,2026-02,False,False,both,2024-10,2024-09,18
+silhouette,flared,womens,retail,down,-3.29,-5.12,52.6,1.25,2020-10,2022-01,False,False,full,2020-10,,16
+era_style,vintage,womens,depop,down,-2.0,-3.16,51.9,0.92,2020-03,2022-04,False,False,full,2020-03,,26
+silhouette,bootcut,mens,retail,up,1.39,3.12,51.4,0.38,2023-08,2026-08,True,False,both,2023-11,2023-08,37
+fabric,knit fabric,mens,depop,up,2.01,3.24,46.3,0.63,2024-09,2026-07,True,False,both,2024-09,2024-09,23
+pattern,tie-dye,mens,retail,up,2.72,4.92,46.2,0.62,2020-05,2021-09,False,True,full,2020-05,,17
+silhouette,straight,womens,depop,down,-2.07,-3.82,45.5,1.02,2024-10,2026-07,True,False,base,,2024-10,22
+era_style,workwear,womens,depop,up,2.52,5.73,45.4,0.69,2022-02,2023-07,False,False,both,2022-02,2022-02,18
+fabric,corduroy,mens,depop,up,2.48,4.3,44.7,1.05,2021-06,2022-11,False,False,full,2021-06,,18
+silhouette,relaxed,womens,depop,up,1.78,2.97,43.1,1.08,2020-01,2021-12,False,True,full,2020-01,,24
+pattern,plaid,womens,retail,down,-1.85,-2.75,42.5,0.89,2023-03,2025-01,False,False,both,2023-03,2023-03,23
+silhouette,slim,womens,retail,up,2.64,4.58,42.3,1.1,2021-11,2023-02,False,False,full,2021-11,,16
+fabric,wool,mens,retail,up,1.45,2.47,42.0,0.37,2022-09,2025-01,False,False,both,2022-10,2022-09,29
+rise,high rise,mens,retail,down,-2.38,-3.48,40.4,1.89,2021-09,2023-01,False,False,full,2021-09,,17
+fabric,wool,womens,retail,up,1.44,2.74,40.4,0.56,2023-06,2025-09,False,False,both,2023-08,2023-06,28
+pattern,camouflage,womens,retail,down,-1.05,-1.63,39.9,0.56,2023-07,2026-08,True,False,base,,2023-07,38
+pattern,camouflage,mens,depop,down,-2.01,-2.42,38.2,1.07,2025-01,2026-07,True,False,full,2025-01,,19
+pattern,colorblocking,mens,depop,down,-1.71,-2.48,37.6,1.04,2023-03,2024-12,False,False,base,,2023-03,22
+fabric,linen,mens,depop,up,1.24,2.05,37.3,0.3,2024-02,2026-07,True,False,both,2024-10,2024-02,30
+era_style,workwear,womens,retail,down,-1.99,-2.88,35.8,1.1,2024-07,2025-12,False,False,both,2024-10,2024-07,18
+silhouette,straight,womens,depop,down,-1.88,-2.97,35.7,1.02,2022-12,2024-06,False,False,base,,2022-12,19
+detail,patchwork,mens,depop,down,-0.98,-1.63,35.2,0.58,2021-10,2024-09,False,False,both,2021-10,2021-10,36
+silhouette,slim,womens,depop,down,-1.7,-2.45,33.9,0.88,2022-10,2024-05,False,False,both,2023-01,2022-10,20
+silhouette,straight,mens,retail,down,-1.96,-3.2,33.4,0.75,2021-02,2022-06,False,False,full,2021-02,,17
+silhouette,barrel,womens,depop,down,-2.21,-3.37,33.1,1.04,2024-12,2026-02,False,False,base,,2024-12,15
+silhouette,skinny,mens,depop,up,1.7,2.69,32.3,0.6,2020-01,2021-07,False,True,full,2020-01,,19
+pattern,stripes,mens,depop,up,1.5,2.6,31.6,0.92,2024-08,2026-04,False,False,base,,2024-08,21
+detail,embroidered,womens,depop,up,2.06,3.17,31.0,1.32,2024-02,2025-04,False,False,base,,2024-02,15
+pattern,camouflage,womens,depop,up,1.4,2.68,30.9,0.63,2023-07,2025-04,False,False,both,2023-12,2023-07,22
+pattern,colorblocking,mens,depop,down,-1.89,-2.55,30.3,1.04,2025-04,2026-07,True,False,base,,2025-04,16
+silhouette,wide leg,mens,retail,up,1.26,2.6,30.2,0.3,2024-09,2026-08,True,False,both,2025-05,2024-09,24
+fabric,corduroy,womens,depop,down,-1.47,-2.41,29.4,0.91,2024-12,2026-07,True,False,base,,2024-12,20
+silhouette,skinny,mens,depop,down,-1.26,-1.78,26.4,0.68,2024-02,2025-10,False,False,base,,2024-02,21
+era_style,y2k,mens,retail,up,1.58,2.52,25.2,0.63,2025-05,2026-08,True,False,both,2025-05,2025-05,16
+fabric,wool,mens,retail,down,-0.97,-2.34,24.3,0.41,2020-08,2022-08,False,False,full,2020-08,,25
+era_style,y2k,mens,retail,down,-0.89,-1.29,23.2,0.62,2022-08,2024-09,False,False,full,2022-08,,26
+silhouette,barrel,womens,depop,down,-1.53,-2.25,23.0,1.04,2022-06,2023-08,False,False,base,,2022-06,15
+fabric,knit fabric,mens,depop,down,-1.24,-2.12,22.4,0.57,2021-01,2022-06,False,False,full,2021-01,,18
+pattern,an animal print,womens,depop,down,-1.29,-1.84,22.0,0.79,2022-11,2024-03,False,False,base,,2022-11,17
+fabric,wool,womens,retail,down,-0.93,-2.06,21.3,0.41,2020-10,2022-08,False,False,full,2020-10,,23
+detail,patchwork,mens,depop,up,1.09,2.19,20.7,0.42,2020-01,2021-07,False,True,full,2020-01,,19
+fabric,corduroy,womens,retail,down,-1.27,-1.97,20.3,0.8,2020-10,2022-01,False,False,full,2020-10,,16
+detail,patchwork,womens,retail,down,-1.28,-2.07,19.2,0.81,2023-06,2024-08,False,False,full,2023-06,,15
+pattern,polka dots,womens,retail,up,1.26,2.06,18.9,0.6,2025-06,2026-08,True,False,both,2025-06,2025-06,15
+silhouette,slim,mens,depop,up,1.01,1.51,18.2,0.58,2020-01,2021-06,False,True,full,2020-01,,18
+silhouette,wide leg,mens,retail,down,-0.48,-0.79,17.9,0.32,2021-07,2024-07,False,False,full,2021-07,,37
+silhouette,flared,mens,retail,up,0.71,1.25,17.1,0.3,2024-09,2026-08,True,False,base,,2024-09,24
+era_style,minimal,mens,depop,up,0.63,1.27,17.0,0.3,2021-10,2023-12,False,False,base,,2021-10,27
+fabric,linen,womens,depop,up,1.07,1.75,16.1,0.5,2024-03,2025-05,False,False,base,,2024-03,15
+detail,embroidered,mens,depop,up,1.05,1.7,15.8,0.38,2025-05,2026-07,True,False,both,2025-05,2025-05,15
+fabric,knit fabric,mens,retail,up,0.87,1.74,14.8,0.5,2022-09,2024-01,False,False,base,,2022-09,17
+fabric,wool,mens,retail,up,0.92,1.45,14.7,0.37,2025-05,2026-08,True,False,base,,2025-05,16
+pattern,camouflage,womens,depop,down,-0.96,-1.35,14.4,0.58,2020-01,2021-03,False,True,full,2020-01,,15
+era_style,minimal,mens,depop,down,-0.76,-1.02,14.4,0.3,2020-01,2021-07,False,True,full,2020-01,,19
+detail,pleated,mens,depop,down,-0.69,-0.95,13.9,0.36,2022-04,2023-11,False,False,both,2022-05,2022-04,20
+fabric,linen,mens,depop,down,-0.69,-0.84,13.0,0.3,2020-12,2022-06,False,False,full,2020-12,,19
+era_style,vintage,mens,depop,up,0.6,0.95,12.5,0.3,2023-12,2025-08,False,False,base,,2023-12,21
+detail,patchwork,mens,retail,down,-0.83,-1.31,12.4,0.58,2023-07,2024-09,False,False,base,,2023-07,15
+silhouette,bootcut,mens,retail,down,-0.81,-1.28,12.2,0.41,2021-02,2022-04,False,False,full,2021-02,,15
+fabric,silk,mens,depop,down,-0.54,-0.8,12.0,0.3,2023-01,2024-10,False,False,both,2023-03,2023-01,22
+fabric,linen,womens,depop,down,-0.7,-0.95,11.2,0.38,2021-02,2022-05,False,False,full,2021-02,,16
+silhouette,wide leg,mens,depop,down,-0.62,-0.92,9.9,0.3,2021-08,2022-11,False,False,full,2021-08,,16
+pattern,paisley,mens,depop,up,0.47,0.72,8.9,0.3,2025-01,2026-07,True,False,base,,2025-01,19
+fabric,velvet,mens,depop,down,-0.43,-0.55,8.2,0.3,2022-01,2023-07,False,False,base,,2022-01,19

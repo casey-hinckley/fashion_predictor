@@ -1,0 +1,503 @@
+<title>Gender Walls Tracker</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    color-scheme: light;
+    --page:        #f9f9f7;
+    --surface:     #fcfcfb;
+    --ink:         #0b0b0b;
+    --ink-2:       #52514e;
+    --muted:       #898781;
+    --grid:        #e1e0d9;
+    --baseline:    #c3c2b7;
+    --border:      rgba(11,11,11,0.10);
+    --w:           #2a78d6;   /* womens series */
+    --m:           #eb6834;   /* mens series */
+    --w-strip:     rgba(42,120,214,0.35);
+    --m-strip:     rgba(235,104,52,0.35);
+    --chip-sel:    #0b0b0b;
+    --chip-sel-ink:#fcfcfb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --page:        #0d0d0d;
+      --surface:     #1a1a19;
+      --ink:         #ffffff;
+      --ink-2:       #c3c2b7;
+      --muted:       #898781;
+      --grid:        #2c2c2a;
+      --baseline:    #383835;
+      --border:      rgba(255,255,255,0.10);
+      --w:           #3987e5;
+      --m:           #d95926;
+      --w-strip:     rgba(57,135,229,0.40);
+      --m-strip:     rgba(217,89,38,0.40);
+      --chip-sel:    #ffffff;
+      --chip-sel-ink:#1a1a19;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page:        #0d0d0d;
+    --surface:     #1a1a19;
+    --ink:         #ffffff;
+    --ink-2:       #c3c2b7;
+    --muted:       #898781;
+    --grid:        #2c2c2a;
+    --baseline:    #383835;
+    --border:      rgba(255,255,255,0.10);
+    --w:           #3987e5;
+    --m:           #d95926;
+    --w-strip:     rgba(57,135,229,0.40);
+    --m-strip:     rgba(217,89,38,0.40);
+    --chip-sel:    #ffffff;
+    --chip-sel-ink:#1a1a19;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 20px 20px 48px; }
+
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin: 4px 0 14px; }
+  header h1 { font-size: 19px; font-weight: 650; margin: 0; letter-spacing: -0.01em; }
+  header .sub { color: var(--ink-2); font-size: 13px; }
+
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--surface); }
+  .seg button {
+    appearance: none; border: 0; background: transparent; color: var(--ink-2);
+    font: inherit; font-weight: 550; padding: 6px 14px; cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] { background: var(--chip-sel); color: var(--chip-sel-ink); }
+  .seg button:focus-visible, .chip:focus-visible, .tog:focus-visible { outline: 2px solid var(--w); outline-offset: 1px; }
+  .seg .gdot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+
+  .spacer { flex: 1; }
+  .tog { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 8px;
+         background: var(--surface); color: var(--ink-2); font: inherit; padding: 6px 12px; cursor: pointer; }
+  .tog[aria-pressed="true"] { color: var(--ink); border-color: var(--muted); }
+  .tog .dotmark { width: 8px; height: 8px; border-radius: 50%; background: var(--baseline); }
+  .tog[aria-pressed="true"] .dotmark { background: var(--w); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .chip {
+    appearance: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink-2);
+    font: inherit; font-size: 13px; padding: 4px 11px; border-radius: 999px; cursor: pointer;
+  }
+  .chip b { font-weight: 600; color: inherit; }
+  .chip .m { color: var(--muted); font-size: 11.5px; margin-left: 5px; font-variant-numeric: tabular-nums; }
+  .chip[aria-pressed="true"] { background: var(--chip-sel); border-color: var(--chip-sel); color: var(--chip-sel-ink); }
+  .chip[aria-pressed="true"] .m { color: var(--chip-sel-ink); opacity: 0.65; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 14px 14px 8px; position: relative; margin-bottom: 14px;
+  }
+  .card h2 { margin: 0; font-size: 14px; font-weight: 650; }
+  .card .desc { color: var(--muted); font-size: 12px; margin: 2px 0 4px; }
+  .legend { display: flex; gap: 14px; align-items: center; margin: 6px 0 2px; font-size: 12px; color: var(--ink-2); }
+  .lkey { display: inline-block; width: 16px; height: 0; border-top: 2.5px solid; border-radius: 2px; vertical-align: middle; margin-right: 5px; }
+  .chartbox { position: relative; }
+  svg { display: block; width: 100%; }
+  svg text { font: 11px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--muted); font-variant-numeric: tabular-nums; }
+  svg .endlab { font-size: 11.5px; font-weight: 600; }
+
+  .minigrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  @media (max-width: 1000px) { .minigrid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px)  { .minigrid { grid-template-columns: 1fr; } }
+  .mini { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 10px 4px; position: relative; }
+  .mini h3 { margin: 0 0 2px; font-size: 12.5px; font-weight: 650; }
+  .mini h3 .note { color: var(--muted); font-weight: 500; font-size: 11px; margin-left: 6px; }
+
+  .tip {
+    position: absolute; pointer-events: none; display: none; z-index: 5;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12); padding: 8px 10px; font-size: 12px; min-width: 168px;
+  }
+  .tip .tmon { color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+  .tip .row { display: flex; align-items: baseline; gap: 7px; margin: 2px 0; }
+  .tip .row .lk { width: 12px; border-top: 2.5px solid; border-radius: 2px; align-self: center; }
+  .tip .row .v { font-weight: 650; color: var(--ink); font-variant-numeric: tabular-nums; margin-left: auto; }
+  .tip .row .nm { color: var(--ink-2); }
+  .tip .nn { color: var(--muted); font-size: 11px; margin-top: 4px; }
+
+  details.notes { margin-top: 16px; color: var(--ink-2); font-size: 13px; }
+  details.notes summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+  details.notes ul { margin: 8px 0 0; padding-left: 20px; }
+  details.notes li { margin: 4px 0; }
+  details.notes .cav { color: var(--muted); }
+
+  .tablewrap { margin-top: 16px; overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+  th, td { text-align: right; padding: 5px 12px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; }
+  th { color: var(--muted); font-weight: 600; position: sticky; top: 0; background: var(--surface); }
+  td:first-child, th:first-child { text-align: left; }
+  tr:last-child td { border-bottom: 0; }
+  .hidden { display: none; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Gender walls</h1>
+    <span class="sub">monthly attribute shares on retailer mens/womens &ldquo;featured&rdquo; walls &middot; 9 retailers, Wayback captures 2020&ndash;2026 &middot; vs Depop sold items, gender-split &middot; soft (mean-probability) shares</span>
+  </header>
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Attribute category" id="catseg"></div>
+    <div class="seg" role="group" aria-label="Gender" id="gseg"></div>
+    <span class="spacer"></span>
+    <div class="seg" role="group" aria-label="Scale mode" id="modeseg"></div>
+    <button class="tog" id="smoothtog" aria-pressed="true"><span class="dotmark"></span>3-mo smoothing</button>
+    <button class="tog" id="tabletog" aria-pressed="false"><span class="dotmark"></span>Table</button>
+  </div>
+
+  <div class="chips" id="chips" role="group" aria-label="Attribute term"></div>
+
+  <div class="card">
+    <h2>Panel &mdash; equal-retailer mean</h2>
+    <div class="desc" id="paneldesc"></div>
+    <div class="legend" id="panellegend"></div>
+    <div class="chartbox" id="panelbox"><svg id="panelsvg"></svg><div class="tip" id="paneltip"></div></div>
+  </div>
+
+  <div class="minigrid" id="minigrid"></div>
+
+  <div class="tablewrap hidden" id="tablewrap"></div>
+
+  <details class="notes">
+    <summary>How to read these series (caveats that matter)</summary>
+    <ul>
+      <li><b>The sample</b> — each retailer&rsquo;s mens/womens general shop page sorted by &ldquo;featured&rdquo;, captured from the Wayback Machine (&le;2 captures/month, deduped by product image within retailer&#8239;&times;&#8239;gender&#8239;&times;&#8239;month). Featured order reflects what sells, plus some merchandising placement — it is a bestseller <i>proxy</i>, not sales data.</li>
+      <li><b>Panel line</b> — the within-wall share, averaged over retailers whose wall has enough CV-covered members that month (equal-retailer vote, &ge;3 retailers required; fewer &rarr; gap). Cell floors: pattern/fabric/era&nbsp;style &ge;15 covered members; silhouette/detail/rise &ge;6 (bottoms only); wash/collar &ge;5.</li>
+      <li><b>Depop line (dashed)</b> — share of that month&rsquo;s classified Depop <i>sold</i> items of the same gender (gender from Depop&rsquo;s own category taxonomy: Menswear/Womenswear; kids and non-apparel dropped, ~8% unlabeled excluded). Monthly floor: &ge;30 classified items of that gender (thin months are noisy; the 3-mo smoothing helps). Resale photography and mix differ from retail walls — compare shapes, not levels.</li>
+      <li><b>Retailer tiles</b> — the same shares before panel averaging. Use them to check that a panel move is broad, not one retailer&rsquo;s merchandising. Gaps = the wall wasn&rsquo;t archived or too few images survived, <i>not</i> zero share.</li>
+      <li><b>Shares are soft</b> — zero-shot FashionSigLIP; each product contributes its softmax probability for the term, so boundary cases split their weight instead of snapping to a winner. Same aggregation as the catalog-vs-depop dashboard.</li>
+      <li><b>Levels are not comparable across genders or retailers</b> (different garment mix and photography). Compare <i>shapes</i>; the <b>Indexed</b> mode (100 = each line&rsquo;s own mean) is the honest cross-line comparison.</li>
+      <li><b>Coverage is uneven</b> — Nike/Zumiez/AE walls are ~fully imaged; Abercrombie/Hollister ~half (Wayback image recovery still running); H&M and Free People are thin. Zumiez ends 2023 (site went client-rendered). Zara womens is a <b>new-in</b> wall, not featured — flagged on its tile. Free People has no mens wall.</li>
+      <li><b>Category universe</b> — only CV categories passing the accuracy gates: color excluded (arbitrary colorway), fit/hem length/closure/neckline/top length/sleeve length excluded (cross-image consistency &kappa;&nbsp;&lt;&nbsp;0.40). Garment gates: silhouette/detail/rise = bottoms, wash = jeans, collar = outerwear; pattern/fabric/era style = all clothing (shoes/accessories excluded). Wash on walls is very thin — read retailer tiles, not the panel.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+const DATA = __DATA__;
+</script>
+<script>
+const CATLABEL = {
+  pattern: "Patterns", silhouette: "Pants fit", fabric: "Fabric",
+  era_style: "Era style", detail: "Detail", rise: "Rise",
+  wash_texture: "Wash (jeans)", collar: "Collar (outerwear)"
+};
+const catLabel = c => CATLABEL[c] || c.replace(/_/g, " ");
+const RETLABEL = {
+  abercrombie: "Abercrombie", ae: "American Eagle", adidas: "adidas",
+  freepeople: "Free People", hm: "H&M", hollister: "Hollister",
+  nike: "Nike", zara: "Zara", zumiez: "Zumiez"
+};
+const RETNOTE = { zara: "womens = new-in wall", zumiez: "ends 2023" };
+const GCOLOR = { womens: "var(--w)", mens: "var(--m)" };
+const GSTRIP = { womens: "var(--w-strip)", mens: "var(--m-strip)" };
+const GLABEL = { womens: "Womens", mens: "Mens" };
+const DEFAULT_TERM = { pattern: "polka dots", silhouette: "baggy" };
+const state = { cat: "silhouette", term: "baggy", gender: "both", mode: "raw", smooth: true, table: false };
+const months = DATA.months;
+const activeGenders = () => state.gender === "both" ? ["womens", "mens"] : [state.gender];
+
+function fmtMonth(m) {
+  const [y, mo] = m.split("-");
+  return ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+mo - 1] + " " + y;
+}
+function smooth3(arr) {
+  return arr.map((v, i) => {
+    if (v === null) return null;
+    const win = [arr[i - 1], v, arr[i + 1]].filter(x => x !== null && x !== undefined);
+    return win.reduce((a, b) => a + b, 0) / win.length;
+  });
+}
+function transform(arr) {
+  let a = arr.slice();
+  if (state.smooth) a = smooth3(a);
+  if (state.mode === "idx") {
+    const vals = a.filter(v => v !== null);
+    const mean = vals.reduce((x, y) => x + y, 0) / (vals.length || 1);
+    if (!mean) return a.map(() => null);
+    a = a.map(v => v === null ? null : 100 * v / mean);
+  }
+  return a;
+}
+function termData() { return DATA.categories[state.cat].terms[state.term]; }
+function nData(g) { return DATA.categories[state.cat].n[g]; }
+
+function niceTicks(lo, hi, n) {
+  const span = hi - lo || 1, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => span / s <= n) || 10 * mag;
+  const ticks = [];
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) ticks.push(+v.toFixed(6));
+  return ticks;
+}
+
+// generic line chart: series = [{arr, color, name, tipExtra(i)}], strips = [{vals, fill, label}]
+function drawChart(svg, box, tip, series, strips, opts) {
+  const W = Math.max(box.clientWidth, 280), H = opts.h;
+  const stripH = strips.length ? strips.length * 10 + 14 : 0;
+  const M = { t: 10, r: opts.mini ? 34 : 54, b: 20 + stripH, l: opts.mini ? 34 : 40 };
+  const iw = W - M.l - M.r, ih = H - M.t - M.b;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.setAttribute("height", H);
+
+  const all = series.flatMap(s => s.arr).filter(v => v !== null);
+  let lo = 0, hi = Math.max(1, ...all) * 1.06;
+  if (state.mode === "idx" && all.length) { lo = Math.min(...all, 100) * 0.94; hi = Math.max(...all, 100) * 1.06; }
+  const x = i => M.l + iw * i / (months.length - 1);
+  const y = v => M.t + ih - ih * (v - lo) / (hi - lo);
+
+  let el = "";
+  for (const tv of niceTicks(lo, hi, opts.mini ? 3 : 5)) {
+    el += `<line x1="${M.l}" x2="${W - M.r}" y1="${y(tv)}" y2="${y(tv)}" stroke="var(--grid)" stroke-width="1"/>`;
+    el += `<text x="${M.l - 6}" y="${y(tv) + 3.5}" text-anchor="end">${state.mode === "idx" ? Math.round(tv) : +tv.toFixed(2) + "%"}</text>`;
+  }
+  el += `<line x1="${M.l}" x2="${W - M.r}" y1="${M.t + ih}" y2="${M.t + ih}" stroke="var(--baseline)" stroke-width="1"/>`;
+  months.forEach((m, i) => {
+    if (!m.endsWith("-01")) return;
+    const yr = +m.slice(0, 4);
+    if (opts.mini && yr % 2) return;
+    el += `<text x="${x(i)}" y="${M.t + ih + 14}" text-anchor="middle">${opts.mini ? "’" + m.slice(2, 4) : m.slice(0, 4)}</text>`;
+  });
+  if (state.mode === "idx" && all.length)
+    el += `<line x1="${M.l}" x2="${W - M.r}" y1="${y(100)}" y2="${y(100)}" stroke="var(--baseline)" stroke-width="1" stroke-dasharray="1 3"/>`;
+
+  // coverage strips (one row per gender)
+  strips.forEach((st, si) => {
+    const sy = M.t + ih + 18 + si * 10;
+    const vmax = Math.max(1, ...st.vals);
+    const bw = Math.max(1, iw / months.length - 0.5);
+    months.forEach((m, i) => {
+      const v = st.vals[i];
+      if (v > 0) el += `<rect x="${x(i) - bw / 2}" y="${sy + 8 - 8 * v / vmax}" width="${bw}" height="${8 * v / vmax}" fill="${st.fill}"/>`;
+    });
+    if (st.label) el += `<text x="${M.l}" y="${sy + 8}" text-anchor="end" style="font-size:9.5px" dx="-8">${st.label}</text>`;
+  });
+  if (strips.length && strips[0].caption)
+    el += `<text x="${W - M.r}" y="${M.t + ih + 18 + strips.length * 10 + 9}" text-anchor="end" style="font-size:10px">${strips[0].caption}</text>`;
+
+  function path(arr) {
+    let d = "", pen = false;
+    arr.forEach((v, i) => {
+      if (v === null) { pen = false; return; }
+      d += (pen ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1);
+      pen = true;
+    });
+    return d;
+  }
+  function lastPoint(arr) {
+    for (let i = arr.length - 1; i >= 0; i--) if (arr[i] !== null) return { i, v: arr[i] };
+    return null;
+  }
+  for (const s of series)
+    el += `<path d="${path(s.arr)}" fill="none" stroke="${s.color}" stroke-width="${opts.mini ? 1.75 : 2}"${s.dash ? ` stroke-dasharray="${s.dash}"` : ""} stroke-linejoin="round" stroke-linecap="round"/>`;
+  const ends = series.filter(s => !s.noEnd)
+    .map(s => { const e = lastPoint(s.arr); return e && { ...e, color: s.color, ly: y(e.v) }; })
+    .filter(Boolean).sort((a, b) => a.ly - b.ly);
+  for (let i = 1; i < ends.length; i++)
+    if (ends[i].ly - ends[i - 1].ly < 13) ends[i].ly = ends[i - 1].ly + 13;
+  for (const e of ends) {
+    el += `<circle cx="${x(e.i)}" cy="${y(e.v)}" r="${opts.mini ? 3 : 4}" fill="${e.color}" stroke="var(--surface)" stroke-width="2"/>`;
+    if (!opts.mini)
+      el += `<text class="endlab" x="${x(e.i) + 8}" y="${e.ly + 4}" style="fill:var(--ink-2)">${state.mode === "idx" ? Math.round(e.v) : e.v.toFixed(1)}</text>`;
+  }
+  const uid = svg.id;
+  el += `<line id="${uid}-xh" y1="${M.t}" y2="${M.t + ih}" stroke="var(--baseline)" stroke-width="1" visibility="hidden"/>`;
+  el += `<rect id="${uid}-hit" x="${M.l}" y="${M.t}" width="${iw}" height="${ih + stripH + 10}" fill="transparent"/>`;
+  svg.innerHTML = el;
+
+  const hit = document.getElementById(uid + "-hit");
+  const xh = document.getElementById(uid + "-xh");
+  function showTip(clientX) {
+    const r = svg.getBoundingClientRect();
+    const px = (clientX - r.left) * (W / r.width);
+    const i = Math.max(0, Math.min(months.length - 1, Math.round((px - M.l) / iw * (months.length - 1))));
+    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible");
+    const f = v => v === null ? "–" : (state.mode === "idx" ? Math.round(v) : v.toFixed(1) + "%");
+    tip.innerHTML = "";
+    const mon = document.createElement("div"); mon.className = "tmon"; mon.textContent = fmtMonth(months[i]); tip.appendChild(mon);
+    for (const s of series) {
+      const row = document.createElement("div"); row.className = "row";
+      const lk = document.createElement("span"); lk.className = "lk"; lk.style.borderColor = s.color;
+      if (s.dash) lk.style.borderTopStyle = "dashed";
+      const n = document.createElement("span"); n.className = "nm"; n.textContent = s.name;
+      const val = document.createElement("span"); val.className = "v"; val.textContent = f(s.arr[i]);
+      row.append(lk, n, val); tip.appendChild(row);
+    }
+    if (opts.tipExtra) {
+      const nn = document.createElement("div"); nn.className = "nn";
+      nn.textContent = opts.tipExtra(i);
+      tip.appendChild(nn);
+    }
+    tip.style.display = "block";
+    const bx = box.getBoundingClientRect();
+    const tw = tip.offsetWidth;
+    let left = (x(i) / W) * bx.width + 14;
+    if (left + tw > bx.width - 4) left = (x(i) / W) * bx.width - tw - 14;
+    tip.style.left = left + "px";
+    tip.style.top = "14px";
+  }
+  hit.addEventListener("pointermove", e => showTip(e.clientX));
+  hit.addEventListener("pointerleave", () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); });
+}
+
+// ---------- panel card ----------
+function renderPanel() {
+  const t = termData();
+  const series = [];
+  for (const g of activeGenders()) {
+    if (t[g].mean !== null)
+      series.push({ arr: transform(t[g].panel), color: GCOLOR[g], name: GLABEL[g] + " wall" });
+    if (t[g].dep.some(v => v !== null))
+      series.push({ arr: transform(t[g].dep), color: GCOLOR[g], dash: "5 4", name: GLABEL[g] + " Depop" });
+  }
+  const strips = activeGenders().map(g => ({
+    vals: nData(g).voting, fill: GSTRIP[g], label: state.gender === "both" ? GLABEL[g][0].toLowerCase() : "",
+    caption: "retailers voting"
+  }));
+  document.getElementById("paneldesc").textContent =
+    `“${state.term}” · solid = retail walls, equal-retailer mean (≥3 voting) · dashed = Depop sold share, same gender · ${catLabel(state.cat).toLowerCase()}`;
+  const lg = document.getElementById("panellegend");
+  lg.innerHTML = "";
+  for (const s of series) {
+    const sp = document.createElement("span");
+    const k = document.createElement("span"); k.className = "lkey"; k.style.borderColor = s.color;
+    if (s.dash) k.style.borderTopStyle = "dashed";
+    sp.append(k, s.name); lg.appendChild(sp);
+  }
+  drawChart(document.getElementById("panelsvg"), document.getElementById("panelbox"),
+    document.getElementById("paneltip"), series, strips, {
+      h: 320, mini: false,
+      tipExtra: i => activeGenders().map(g =>
+        `${GLABEL[g][0].toLowerCase()}: ${nData(g).voting[i]} retailers · wall n ${nData(g).total_n[i]} · Depop n ${nData(g).dep_n[i].toLocaleString()}`).join("   ")
+    });
+}
+
+// ---------- retailer tiles ----------
+function renderMinis() {
+  const grid = document.getElementById("minigrid");
+  grid.innerHTML = "";
+  const t = termData();
+  for (const r of DATA.retailers) {
+    const gs = activeGenders().filter(g => t[g].retailers[r] && t[g].retailers[r].some(v => v !== null));
+    if (!gs.length) continue;
+    const tile = document.createElement("div"); tile.className = "mini";
+    const h = document.createElement("h3"); h.textContent = RETLABEL[r] || r;
+    if (RETNOTE[r]) { const nt = document.createElement("span"); nt.className = "note"; nt.textContent = RETNOTE[r]; h.appendChild(nt); }
+    const cb = document.createElement("div"); cb.className = "chartbox";
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.id = "mini-" + r;
+    const tip = document.createElement("div"); tip.className = "tip";
+    cb.append(svg, tip); tile.append(h, cb); grid.appendChild(tile);
+    const series = gs.map(g => ({
+      arr: transform(t[g].retailers[r]), color: GCOLOR[g], name: GLABEL[g]
+    }));
+    drawChart(svg, cb, tip, series, [], {
+      h: 150, mini: true,
+      tipExtra: i => gs.map(g => `${GLABEL[g][0].toLowerCase()} n ${(nData(g).r_n[r] || [])[i] || 0}`).join(" · ")
+    });
+  }
+}
+
+// ---------- table ----------
+function renderTable() {
+  const wrap = document.getElementById("tablewrap");
+  wrap.classList.toggle("hidden", !state.table);
+  if (!state.table) return;
+  const t = termData();
+  const f = v => v === null ? "–" : v.toFixed(1);
+  let h = `<table><thead><tr><th>Month</th><th>W wall %</th><th>M wall %</th>` +
+          `<th>W Depop %</th><th>M Depop %</th>` +
+          `<th>W retailers</th><th>M retailers</th><th>W n</th><th>M n</th></tr></thead><tbody>`;
+  months.forEach((m, i) => {
+    if (t.womens.panel[i] === null && t.mens.panel[i] === null &&
+        t.womens.dep[i] === null && t.mens.dep[i] === null) return;
+    h += `<tr><td>${m}</td><td>${f(t.womens.panel[i])}</td><td>${f(t.mens.panel[i])}</td>` +
+         `<td>${f(t.womens.dep[i])}</td><td>${f(t.mens.dep[i])}</td>` +
+         `<td>${nData("womens").voting[i]}</td><td>${nData("mens").voting[i]}</td>` +
+         `<td>${nData("womens").total_n[i]}</td><td>${nData("mens").total_n[i]}</td></tr>`;
+  });
+  wrap.innerHTML = h + "</tbody></table>";
+}
+
+// ---------- controls ----------
+function renderChips() {
+  const terms = DATA.categories[state.cat].terms;
+  const chipMean = t => Math.max(terms[t].womens.mean ?? -1, terms[t].mens.mean ?? -1);
+  const order = Object.keys(terms).sort((a, b) => chipMean(b) - chipMean(a));
+  const box = document.getElementById("chips");
+  box.innerHTML = "";
+  for (const t of order) {
+    const btn = document.createElement("button");
+    btn.className = "chip";
+    btn.setAttribute("aria-pressed", String(t === state.term));
+    const b = document.createElement("b"); b.textContent = t;
+    const m = document.createElement("span"); m.className = "m";
+    const mv = chipMean(t);
+    m.textContent = mv >= 0 ? mv.toFixed(1) + "%" : "";
+    btn.append(b, m);
+    btn.addEventListener("click", () => { state.term = t; renderAll(); });
+    box.appendChild(btn);
+  }
+}
+function renderSegs() {
+  const cs = document.getElementById("catseg");
+  cs.innerHTML = "";
+  for (const c of Object.keys(DATA.categories)) {
+    const b = document.createElement("button");
+    b.textContent = catLabel(c);
+    b.setAttribute("aria-pressed", String(c === state.cat));
+    b.addEventListener("click", () => {
+      state.cat = c;
+      if (!(state.term in DATA.categories[c].terms)) state.term = DEFAULT_TERM[c] || Object.keys(DATA.categories[c].terms)[0];
+      renderAll();
+    });
+    cs.appendChild(b);
+  }
+  const gs = document.getElementById("gseg");
+  gs.innerHTML = "";
+  for (const [g, label] of [["womens", "Womens"], ["mens", "Mens"], ["both", "Both"]]) {
+    const b = document.createElement("button");
+    if (g !== "both") {
+      const d = document.createElement("span"); d.className = "gdot"; d.style.background = GCOLOR[g];
+      b.appendChild(d);
+    }
+    b.appendChild(document.createTextNode(label));
+    b.setAttribute("aria-pressed", String(g === state.gender));
+    b.addEventListener("click", () => { state.gender = g; renderAll(); });
+    gs.appendChild(b);
+  }
+  const ms = document.getElementById("modeseg");
+  ms.innerHTML = "";
+  for (const [mode, label] of [["raw", "Raw %"], ["idx", "Indexed"]]) {
+    const b = document.createElement("button");
+    b.textContent = label;
+    b.setAttribute("aria-pressed", String(mode === state.mode));
+    b.addEventListener("click", () => { state.mode = mode; renderAll(); });
+    ms.appendChild(b);
+  }
+}
+function renderAll() {
+  renderSegs(); renderChips(); renderPanel(); renderMinis(); renderTable();
+}
+document.getElementById("smoothtog").addEventListener("click", e => {
+  state.smooth = !state.smooth;
+  e.currentTarget.setAttribute("aria-pressed", String(state.smooth));
+  renderAll();
+});
+document.getElementById("tabletog").addEventListener("click", e => {
+  state.table = !state.table;
+  e.currentTarget.setAttribute("aria-pressed", String(state.table));
+  renderTable();
+});
+let rsz; addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(renderAll, 120); });
+renderAll();
+</script>

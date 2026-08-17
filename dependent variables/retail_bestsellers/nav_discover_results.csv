@@ -1,0 +1,100 @@
+domain,method,candidate_url,live_status,cards,title,note
+mango.com,none,,200,,,no bestseller-ish links found anywhere
+shein.com,none,,200,,,no bestseller-ish links found anywhere
+forever21.com,nav,https://www.forever21.com/collections/womens-bestsellers,200,575,Women&#39;s Bestsellers,
+forever21.com,nav,https://www.forever21.com/collections/plus-bestsellers,200,550,Plus Bestsellers,
+forever21.com,nav,https://www.forever21.com/collections/mens-bestsellers,200,220,Men&#39;s Bestsellers,
+forever21.com,shopify,https://www.forever21.com/collections/kids-bestsellers,200,66,Kids&#39; Bestsellers,"shopify store, 141 collections listed"
+vuoriclothing.com,sitemap,https://vuoriclothing.com/collections/womens-best-sellers,200,1,Women&#x27;s Best Sellers - Clothing – Vuori,
+vuoriclothing.com,sitemap,https://vuoriclothing.com/collections/best-sellers,200,1,Men&#x27;s Best Sellers - Clothing – Vuori,
+vuoriclothing.com,sitemap,https://vuoriclothing.com/collections/fathers-day-best-sellers,200,1,Father&#x27;s Day Best Sellers: Shop Top Gifts &amp; Ideas for Dad – Vuori,
+gymshark.com,nav,https://www.gymshark.com/collections/must-have/womens,200,1580,Women&#x27;s Workout Must-Haves - Gymshark,
+gymshark.com,nav,https://www.gymshark.com/collections/must-have/mens,200,1616,Men&#x27;s Workout Must-Haves | Gymshark,
+gymshark.com,nav,https://www.gymshark.com/collections/must-have-acc,200,572,Must Have Gym Accessories - Gymshark,
+zumiez.com,none,,200,,,no bestseller-ish links found anywhere
+pacsun.com,nav,https://www.pacsun.com/bestsellers/womens/,200,25,Women&#x27;s Best Sellers | Pacsun,
+pacsun.com,nav,https://www.pacsun.com/bestsellers/mens/,200,25,Men&#x27;s Best Sellers | Pacsun,
+tillys.com,archived_nav,,,,,homepage 403; archived homepage 20251017
+abercrombie.com,archived_nav,,,,,homepage 403; archived homepage 20260717
+hollisterco.com,archived_nav,https://www.hollisterco.com/shop/us/womens-bestsellers,403,0,,archived homepage 20260716
+hollisterco.com,archived_nav,https://www.hollisterco.com/shop/us/mens-bestsellers,403,0,,archived homepage 20260716
+ae.com,archived_nav,https://www.ae.com/us/en/c/women/bestsellers/brg_dyn_kk6r6txkiw,403,0,,archived homepage 20260720
+ae.com,archived_nav,https://www.ae.com/us/en/c/men/bestsellers/brg_dyn_q2quyg3luh,403,0,,archived homepage 20260720
+ae.com,archived_nav,https://www.ae.com/us/en/c/women/bottoms/jeans/back-in-stock/brg_dyn_rlxpwe6hll,403,0,,archived homepage 20260720
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/kids/tops/t-shirts/top-sellers,200,27,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/men/bottoms/wide-pants-and-cargo-pants/top-sellers,200,0,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/tops/fleece/top-sellers,200,18,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/tops/bra-tops/top-sellers,200,18,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/sport-utility-wear/innerwear/top-sellers,200,9,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/shirts-and-blouses/shirts/top-sellers,200,0,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/loungewear/lounge-pants/top-sellers,200,9,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/dresses-and-skirts/skirts/top-sellers,200,27,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/bottoms/pants/top-sellers,200,28,UNIQLO,
+uniqlo.com,sitemap,https://www.uniqlo.com/au/en/women/bottoms/ankle-pants/top-sellers,200,18,UNIQLO,
+jcrew.com,archived_nav,,,,,homepage 403; archived homepage 20260717
+target.com,none,,200,,,no bestseller-ish links found anywhere
+madewell.com,archived_nav,https://www.madewell.com/womens/best-sellers/,403,0,,archived homepage 20260718
+madewell.com,archived_nav,https://www.madewell.com/mens/featured-shops/best-selling-styles/,403,0,,archived homepage 20260718
+thenorthface.com,archived_nav,https://www.thenorthface.com/en-us/c/mens/mens-featured/mens-best-sellers-226103,403,0,,archived homepage 20260706
+thenorthface.com,archived_nav,https://www.thenorthface.com/en-us/c/womens/womens-featured/womens-best-sellers-302292,403,0,,archived homepage 20260706
+thenorthface.com,archived_nav,https://www.thenorthface.com/en-us/c/kids/featured/kids-best-sellers-226128,403,0,,archived homepage 20260706
+thenorthface.com,archived_nav,https://www.thenorthface.com/en-us/c/bags-and-gear/featured/best-sellers-334273,403,0,,archived homepage 20260706
+oldnavy.gap.com,sitemap,https://oldnavy.gap.com/browse/now-trending/character-shop/best-sellers?cid=3051383&amp;style=3053011,404,0,,
+levi.com,archived_nav,https://www.levi.com/US/en_US/best-sellers/men/c/levi_clothing_men_bestsellers_us,403,0,,archived homepage 20260717
+levi.com,archived_nav,https://www.levi.com/US/en_US/best-sellers/women/c/levi_clothing_women_bestsellers_us,403,0,,archived homepage 20260717
+levi.com,archived_nav,https://www.levi.com/US/en_US/best-sellers/kids/c/levi_clothing_kids_bestsellers_us,403,0,,archived homepage 20260717
+patagonia.com,archived_nav,https://www.patagonia.com/shop/collections/best-sellers,404,0,,archived homepage 20260718
+patagonia.com,archived_nav,https://www.patagonia.com/shop/mens/collections/best-sellers,404,0,,archived homepage 20260718
+patagonia.com,archived_nav,https://www.patagonia.com/shop/womens/collections/best-sellers,404,0,,archived homepage 20260718
+patagonia.com,archived_nav,https://www.patagonia.com/shop/kids-baby/collections/best-sellers,404,0,,archived homepage 20260718
+patagonia.com,archived_nav,https://www.patagonia.com/shop/gear/bags/best-sellers,404,0,,archived homepage 20260718
+patagonia.com,archived_nav,https://www.patagonia.com/shop/provisions/best-sellers,404,0,,archived homepage 20260718
+thereformation.com,nav,https://www.thereformation.com/clothing/best-of-ref,200,548,Best of Ref - Shop Favorites | Reformation,
+aritzia.com,archived_nav,,,,,homepage 403; archived homepage 20260705
+torrid.com,none,,200,,,no bestseller-ish links found anywhere
+everlane.com,nav,https://www.everlane.com/collections/womens-best-sellers,200,23,Women&#39;s Best Sellers | Women&#39;s Clothing &amp; Accessories | Everlane,
+everlane.com,nav,https://www.everlane.com/collections/mens-best-sellers,200,23,Men’s Best Sellers | Most-Loved Everyday Essentials | Everlane,
+everlane.com,shopify,https://www.everlane.com/collections/best-selling-gifts,200,23,Best-Selling Holiday Gifts | Perfect Presents from Everlane,"shopify store, 250 collections listed"
+everlane.com,shopify,https://www.everlane.com/collections/best-selling-gifts-for-him,200,23,Best Gifts for Men | Timeless Clean Luxury | Everlane,"shopify store, 250 collections listed"
+everlane.com,shopify,https://www.everlane.com/collections/best-selling-shoes-bags-accessories,200,23,"Best-Selling Shoes, Bags &amp; Accessories | Everlane","shopify store, 250 collections listed"
+anthropologie.com,none,,200,,,no bestseller-ish links found anywhere
+motelrocks.com,shopify,https://www.motelrocks.com/collections/tt-bestselling-top-of-the-season,200,286,BESTSELLING TOP OF THE SEASON &ndash; motelrocks.com,"shopify store, 250 collections listed"
+motelrocks.com,shopify,https://www.motelrocks.com/collections/gifted-bestselling-swim-wk18,200,38,GIFTED: BESTSELLING SWIM WK18 &ndash; motelrocks.com,"shopify store, 250 collections listed"
+us.brandymelville.com,shopify,,,,,"NO bestseller collection (shopify store, 63 collections listed)"
+whitefoxboutique.com,nav,https://whitefoxboutique.com/collections/trending,200,129,Best Sellers | White Fox Boutique US,
+whitefoxboutique.com,nav,https://whitefoxboutique.com/collections/best-selling-dresses,200,129,Best Selling Dresses &#124; White Fox Boutique US,
+whitefoxboutique.com,nav,https://whitefoxboutique.com/collections/best-selling-lounge,200,129,Best Selling Lounge &#124; White Fox Boutique US,
+whitefoxboutique.com,nav,https://whitefoxboutique.com/collections/best-selling-tops,200,129,Best Selling Tops &#124; White Fox Boutique US,
+whitefoxboutique.com,nav,https://whitefoxboutique.com/collections/best-selling-sets,200,129,Best Selling Sets &#124; White Fox Boutique US,
+whitefoxboutique.com,nav,https://whitefoxboutique.com/collections/best-selling-bottoms,200,129,Best Selling Bottoms &#124; White Fox Boutique US,
+whitefoxboutique.com,shopify,https://www.whitefoxboutique.com/collections/trending,200,129,Best Sellers | White Fox Boutique US,"shopify store, 250 collections listed"
+whitefoxboutique.com,shopify,https://www.whitefoxboutique.com/collections/best-selling-bottoms,200,129,Best Selling Bottoms &#124; White Fox Boutique US,"shopify store, 250 collections listed"
+whitefoxboutique.com,shopify,https://www.whitefoxboutique.com/collections/best-selling-dresses,200,129,Best Selling Dresses &#124; White Fox Boutique US,"shopify store, 250 collections listed"
+whitefoxboutique.com,shopify,https://www.whitefoxboutique.com/collections/best-selling-lounge,200,129,Best Selling Lounge &#124; White Fox Boutique US,"shopify store, 250 collections listed"
+whitefoxboutique.com,shopify,https://www.whitefoxboutique.com/collections/best-selling-sets,200,129,Best Selling Sets &#124; White Fox Boutique US,"shopify store, 250 collections listed"
+whitefoxboutique.com,shopify,https://www.whitefoxboutique.com/collections/best-selling-tops,200,129,Best Selling Tops &#124; White Fox Boutique US,"shopify store, 250 collections listed"
+urbanoutfitters.com,archived_nav,https://www.urbanoutfitters.com/womens-best-sellers?html_banner=1,200,448,Women&#39;s Best Sellers | Urban Outfitters,archived homepage 20260715
+urbanoutfitters.com,archived_nav,https://www.urbanoutfitters.com/mens-best-sellers?html_banner=1,200,401,Men&#39;s Best Sellers | Urban Outfitters,archived homepage 20260715
+urbanoutfitters.com,archived_nav,https://www.urbanoutfitters.com/home-best-sellers?html_banner=1,200,401,Home Best Sellers | Urban Outfitters,archived homepage 20260715
+nordstrom.com,none,,200,,,no bestseller-ish links found anywhere
+newbalance.com,archived_nav,,,,,homepage 403; archived homepage 20260716
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-seller-3,200,461,All Bestsellers - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-selling-swimwear,200,459,Swimwear - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-selling-curve-&amp;-plus,200,72,Cider | Shop By Mood - Women's Clothing & Accessories,
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-selling-clothing,200,466,Clothing Bestsellers - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-selling-tops,200,453,Tops - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-selling-dresses,200,491,Dresses - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-selling-bottoms,200,462,Bottoms - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/best-selling-matching-sets,200,446,Matching Sets - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/bestseller-in-deutschland,200,469,Bestseller in Deutschland - Cider,
+shopcider.com,sitemap,https://www.shopcider.com/collection/test---krbestseller,200,462,BESTSELLER - Cider,
+rei.com,archived_nav,,,,,homepage ReadTimeout; archived homepage 20260715
+asos.com,archived_nav,https://www.asos.com/us/women/ctas/usa-online-fashion-13/cat/?cid=16661,403,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/women/ctas/hub-edit-7/cat/?cid=51121,ReadTimeout,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/women/ctas/usa-online-fashion-15/cat/?cid=16663,ReadTimeout,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/women/ctas/usa-online-fashion-16/cat/?cid=16665,ReadTimeout,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/men/ctas/usa-fashion-online-14/cat/?cid=16691,ReadTimeout,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/men/ctas/selling-fast-sneakers/cat/?cid=16772,ReadTimeout,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/men/ctas/usa-fashion-online-16/cat/?cid=16694,ReadTimeout,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/men/ctas/usa-fashion-online-14/cat/?cid=16691&amp;refine=attribute_10155:7699,ReadTimeout,0,,archived homepage 20260708
+asos.com,archived_nav,https://www.asos.com/us/men/ctas/usa-fashion-online-14/cat/?cid=16691&amp;refine=attribute_10155:6399,ReadTimeout,0,,archived homepage 20260708

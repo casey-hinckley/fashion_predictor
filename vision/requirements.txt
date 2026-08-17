@@ -1,0 +1,26 @@
+# Core (geometry, schema, tests run with just these)
+numpy
+scipy
+pillow
+pandas
+pyarrow            # parquet output
+
+# Semantics — FashionSigLIP
+torch
+open_clip_torch
+
+# Routing / retail pose
+# rtmpose (default backend) = rtmlib: top-down YOLOX+RTMPose, COCO-17, runs on
+# onnxruntime; head-independent so it keeps waist-down / headless product crops.
+# mediapipe remains a selectable fallback backend (config.MODELS.pose_backend).
+rtmlib
+mediapipe
+
+# Depop mask
+rembg
+
+# Retail parsing (SegFormer backend; SCHP needs its own repo, see README)
+transformers
+
+# Validation plots
+matplotlib
