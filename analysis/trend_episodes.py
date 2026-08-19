@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Trend-episode detector over the gender-walls series (retail panel + depop).
 
-Input: analysis/data/gender_walls_20260812.json — one monthly series per
+Input: analysis/data/gender_walls_20260813.json — one monthly series per
 term x gender x venue (venue = retail featured-wall panel | depop sold),
 coverage floors already applied upstream (>=3 voting retailers panel-side,
 >=30 items/gender-month depop-side); floor-failing months are null.
@@ -24,9 +24,12 @@ Method (spec'd by Casey 2026-08-13):
      the term banks, so the seasonal set is fleece, corduroy, plaid, linen,
      wool, velvet.
 
-Output: analysis/data/trend_episodes_<date>.csv (+ printed grid/table) and
-        analysis/figs/trend_episodes_top30.png small multiples.
+Output: analysis/data/trend_episodes_20260813_ext2017.csv (+ printed
+        grid/table) and analysis/figs/trend_episodes_top30_ext2017.png.
+        EPISODES_FRAME=window2020 regenerates the 2020-window dual-profile
+        table analysis/data/trend_episodes_20260813.csv instead (see FRAME).
 Run: .venv-vision/bin/python analysis/trend_episodes.py
+     EPISODES_FRAME=window2020 .venv-vision/bin/python analysis/trend_episodes.py
 """
 import json
 import os
@@ -35,11 +38,36 @@ import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# 2026-08-13 pre-2020 extension: depop series now start 2017-01 (retail walls
-# still 2020+). Prior 2020-window outputs kept under the old names.
-SRC = os.path.join(HERE, "data", "gender_walls_20260813.json")
-OUT_CSV = os.path.join(HERE, "data", "trend_episodes_20260813_ext2017.csv")
-OUT_PNG = os.path.join(HERE, "figs", "trend_episodes_top30_ext2017.png")
+# Two frames, selected by EPISODES_FRAME (default ext2017):
+#   ext2017    (shipped episode table, PROJECT_REPORT §6): series from
+#              gender_walls_20260813.json (2017-01..2026-08), per-venue
+#              baseline (depop 2017-19, retail 2020-22); the baseline profile
+#              passes calibration alone -> single-profile rule, 154 episodes.
+#   window2020 (the matched-window frame behind the ordering headline,
+#              PROJECT_REPORT §8.2): series from gender_walls_20260812.json
+#              (2020-01..2026-08), symmetric 2020-22 baseline on both venues;
+#              neither single profile passes calibration there, so the
+#              script falls back to the dual-profile UNION -> 180 episodes
+#              (trend_episodes_20260813.csv), which lead_lag.py turns into
+#              the n=28 / +10.5 pairs table.
+FRAME = os.environ.get("EPISODES_FRAME", "ext2017")
+if FRAME == "ext2017":
+    SRC = os.path.join(HERE, "data", "gender_walls_20260813.json")
+    OUT_CSV = os.path.join(HERE, "data", "trend_episodes_20260813_ext2017.csv")
+    OUT_PNG = os.path.join(HERE, "figs", "trend_episodes_top30_ext2017.png")
+    # baseline profile window = the venue's earliest 3 covered years. For
+    # depop that is pre-covid 2017-2019 (a norm that predates every anchor
+    # trend); retail data starts 2020 so it keeps the escalation window.
+    BASELINE_BY_VENUE = {"depop": ("2017-01", "2019-12"),
+                         "retail": ("2020-01", "2022-12")}
+elif FRAME == "window2020":
+    SRC = os.path.join(HERE, "data", "gender_walls_20260812.json")
+    OUT_CSV = os.path.join(HERE, "data", "trend_episodes_20260813.csv")
+    OUT_PNG = os.path.join(HERE, "figs", "trend_episodes_top30.png")
+    BASELINE_BY_VENUE = {"depop": ("2020-01", "2022-12"),
+                         "retail": ("2020-01", "2022-12")}
+else:
+    raise SystemExit(f"unknown EPISODES_FRAME={FRAME!r} (ext2017 | window2020)")
 
 MIN_MONTHS = 18          # non-NaN months required to scan a series
 ABS_FLOOR = 0.3          # pp
@@ -152,12 +180,7 @@ def find_runs(sd, floor, k, sign):
     return runs
 
 
-# baseline profile window = the venue's earliest 3 covered years. For depop
-# that is now pre-covid 2017-2019 (a norm that predates every anchor trend);
-# retail data starts 2020 so it keeps the original escalation window.
-BASELINE_BY_VENUE = {"depop": ("2017-01", "2019-12"),
-                     "retail": ("2020-01", "2022-12")}
-BASELINE = "per-venue"  # sentinel: episodes_for resolves via the dict
+BASELINE = "per-venue"  # sentinel: episodes_for resolves BASELINE_BY_VENUE
 
 
 def episodes_for(s, k, rel, baseline=None):

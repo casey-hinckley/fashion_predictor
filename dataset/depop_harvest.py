@@ -10,9 +10,12 @@ interpolated between the surrounding boundaries by index, with the true
 bracket stored (bracket_low/high). date_precision = 'exact' | 'interpolated'.
 Rows whose bracket sits inside one calendar month are month-safe regardless.
 
-Date floor: rows sold before MIN_SOLD_TS (2020-01-01 UTC) are skipped, and a
-seller's pagination stops once the cursor crosses the floor (the sold list is
-date-descending) — keeps re-harvests consistent with the 2026-08-12 trim.
+Date floor: OFF by default. The 2020-01-01 floor applied 2026-08-12 was
+reverted 2026-08-13 (pre-2020 rows are part of the shipped dataset, see
+PROJECT_REPORT.md §2). To reinstate a floor for an experiment set
+DEPOP_MIN_SOLD_TS=<epoch seconds>; rows sold before it are skipped and a
+seller's pagination stops once the cursor crosses it (the list is
+date-descending).
 
 IP protection (the office keeps its access):
 - single worker, jittered ~2.5s pacing between API calls, slower probe phase
@@ -52,8 +55,10 @@ DONE = os.path.join(OUT_DIR, "depop_done.txt")
 TAXONOMY = os.path.join(OUT_DIR, "depop_taxonomy.json")
 
 PAGE_LIMIT = 100
-MIN_SOLD_TS = 1577836800.0  # 2020-01-01 UTC — dataset floor (pre-2020 sales
-                            # dropped 2026-08-12); also stops pagination early
+# Optional sold-date floor (epoch seconds). Default None = keep everything.
+# The 2020-01-01 floor (1577836800.0) used on 2026-08-12 was reverted the next
+# day; leaving it hard-coded would silently re-drop 28k pre-2020 rows on rerun.
+MIN_SOLD_TS = float(os.environ["DEPOP_MIN_SOLD_TS"]) if os.environ.get("DEPOP_MIN_SOLD_TS") else None
 BASE_DELAY = 2.5
 JITTER = 1.0
 PROBE_SELLERS = 5          # first N sellers run at 2x delay, watching for blocks
@@ -155,7 +160,7 @@ def rows_from_page(seller, items, ts_hi, ts_lo, crawl_date, cursor_raw=""):
             precision = "interpolated"
         else:
             sold_ts, precision = ts_lo or ts_hi, "page_boundary"
-        if not sold_ts or sold_ts < MIN_SOLD_TS:
+        if not sold_ts or (MIN_SOLD_TS is not None and sold_ts < MIN_SOLD_TS):
             continue
         amt, cur = price_of(it)
         out.append({
@@ -277,8 +282,8 @@ async def crawl_seller(page, seller_id, pacer_state, crawl_date):
                 span[1] = max(span[1], ts_lo)
         if meta.get("end") or not items or not cursor:
             return total
-        if ts_lo and ts_lo < MIN_SOLD_TS:
-            return total   # list is sold-date-descending; the rest is pre-2020
+        if MIN_SOLD_TS is not None and ts_lo and ts_lo < MIN_SOLD_TS:
+            return total   # list is sold-date-descending; the rest is below the floor
         ts_hi = ts_lo or ts_hi
         offset = cursor
     return total

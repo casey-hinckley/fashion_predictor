@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Semantics-ONLY pass over the pre-2020 top-up manifest (2026-08-13).
 
-Same shape as the original depop sem_pass and sem_catalog_loop: one
+Same shape as the original depop sem_pass: one
 semantics row per product from its primary image (SigLIP zero-shot vectors),
 no pose/mask/parse/geometry. Output shard goes into
 vision_data/rows/sem_pass/ where build_gender_walls_series.py already looks.

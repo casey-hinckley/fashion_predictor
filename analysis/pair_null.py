@@ -28,8 +28,12 @@ N_PERM = 1000
 MAX_SPAN_GAP = 12
 mi = lambda ym: (int(ym[:4]) - 2020) * 12 + int(ym[5:7]) - 1  # noqa: E731
 
-eps = pd.read_csv(os.path.join(HERE, "data",
-                               "trend_episodes_20260813_ext2017.csv"))
+# Frame follows trend_episodes.py (EPISODES_FRAME env, default ext2017).
+# ext2017 -> co-occurrence stats of PROJECT_REPORT §8.1 (score p=.038, count
+# p=.013; ordering null NOT centered there). window2020 -> the matched-window
+# ordering test of §8.2 (null centered on 0; median +10.5, p=.027).
+eps = pd.read_csv(te.OUT_CSV)
+print(f"frame={te.FRAME}: episodes from {os.path.basename(te.OUT_CSV)}")
 series = te.load_series()
 
 # episode lists per venue key; scannable-but-quiet retail keys = empty sets

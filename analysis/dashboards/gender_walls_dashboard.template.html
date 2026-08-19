@@ -143,7 +143,7 @@
 <div class="wrap">
   <header>
     <h1>Gender walls</h1>
-    <span class="sub">monthly attribute shares on retailer mens/womens &ldquo;featured&rdquo; walls &middot; 9 retailers, Wayback captures 2020&ndash;2026 &middot; vs Depop sold items, gender-split &middot; soft (mean-probability) shares</span>
+    <span class="sub">monthly attribute shares on retailer mens/womens &ldquo;featured&rdquo; walls &middot; 9 retailers, Wayback captures 2020&ndash;2026 &middot; vs Depop sold items 2017&ndash;2026, gender-split &middot; soft (mean-probability) shares</span>
   </header>
 
   <div class="controls">
@@ -173,11 +173,11 @@
     <ul>
       <li><b>The sample</b> — each retailer&rsquo;s mens/womens general shop page sorted by &ldquo;featured&rdquo;, captured from the Wayback Machine (&le;2 captures/month, deduped by product image within retailer&#8239;&times;&#8239;gender&#8239;&times;&#8239;month). Featured order reflects what sells, plus some merchandising placement — it is a bestseller <i>proxy</i>, not sales data.</li>
       <li><b>Panel line</b> — the within-wall share, averaged over retailers whose wall has enough CV-covered members that month (equal-retailer vote, &ge;3 retailers required; fewer &rarr; gap). Cell floors: pattern/fabric/era&nbsp;style &ge;15 covered members; silhouette/detail/rise &ge;6 (bottoms only); wash/collar &ge;5.</li>
-      <li><b>Depop line (dashed)</b> — share of that month&rsquo;s classified Depop <i>sold</i> items of the same gender (gender from Depop&rsquo;s own category taxonomy: Menswear/Womenswear; kids and non-apparel dropped, ~8% unlabeled excluded). Monthly floor: &ge;30 classified items of that gender (thin months are noisy; the 3-mo smoothing helps). Resale photography and mix differ from retail walls — compare shapes, not levels.</li>
+      <li><b>Depop line (dashed)</b> — share of that month&rsquo;s classified Depop <i>sold</i> items of the same gender (gender from Depop&rsquo;s own category taxonomy: Menswear/Womenswear; kids and non-apparel dropped, ~8% unlabeled excluded). Monthly floor: &ge;30 classified items of that gender (thin months are noisy; the 3-mo smoothing helps). Depop reaches back to 2017-01; the retail walls start 2020, so the first three years show the Depop line alone. Resale photography and mix differ from retail walls — compare shapes, not levels.</li>
       <li><b>Retailer tiles</b> — the same shares before panel averaging. Use them to check that a panel move is broad, not one retailer&rsquo;s merchandising. Gaps = the wall wasn&rsquo;t archived or too few images survived, <i>not</i> zero share.</li>
-      <li><b>Shares are soft</b> — zero-shot FashionSigLIP; each product contributes its softmax probability for the term, so boundary cases split their weight instead of snapping to a winner. Same aggregation as the catalog-vs-depop dashboard.</li>
+      <li><b>Shares are soft</b> — zero-shot FashionSigLIP; each product contributes its softmax probability for the term, so boundary cases split their weight instead of snapping to a winner.</li>
       <li><b>Levels are not comparable across genders or retailers</b> (different garment mix and photography). Compare <i>shapes</i>; the <b>Indexed</b> mode (100 = each line&rsquo;s own mean) is the honest cross-line comparison.</li>
-      <li><b>Coverage is uneven</b> — Nike/Zumiez/AE walls are ~fully imaged; Abercrombie/Hollister ~half (Wayback image recovery still running); H&M and Free People are thin. Zumiez ends 2023 (site went client-rendered). Zara womens is a <b>new-in</b> wall, not featured — flagged on its tile. Free People has no mens wall.</li>
+      <li><b>Coverage is uneven</b> — Nike/Zumiez/AE walls are ~fully imaged; Abercrombie/Hollister roughly half (images the CDNs no longer serve; the wall image set was frozen at the 2026-08-13 CV pass); H&amp;M and Free People are thin. Zumiez ends 2023 (site went client-rendered). Zara womens is a <b>new-in</b> wall, not featured — flagged on its tile. Free People has no mens wall.</li>
       <li><b>Category universe</b> — only CV categories passing the accuracy gates: color excluded (arbitrary colorway), fit/hem length/closure/neckline/top length/sleeve length excluded (cross-image consistency &kappa;&nbsp;&lt;&nbsp;0.40). Garment gates: silhouette/detail/rise = bottoms, wash = jeans, collar = outerwear; pattern/fabric/era style = all clothing (shoes/accessories excluded). Wash on walls is very thin — read retailer tiles, not the panel.</li>
     </ul>
   </details>

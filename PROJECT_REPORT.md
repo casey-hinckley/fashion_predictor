@@ -1,6 +1,6 @@
 # Resale-to-Retail Trend Lead Study
 
-**Current state of the pipeline, 2026-08-14.**
+**Current state of the pipeline, 2026-08-19.**
 
 ---
 
@@ -117,8 +117,10 @@ Candidate URLs were profiled with a Wayback CDX density probe
 (`gender_probe2.py`), then sampled per era (`fetch_gender_samples.py`) to check
 that product data actually exists in the archived HTML.
 
-The resulting map is 30 source labels across 9 retailers, several of which
-stitch two URL generations to cover the whole span (Hollister
+The resulting map is 30 source labels across 10 retailers, of which 28 labels
+across 9 retailers yield product rows (Aeropostale's two labels were fetched
+but parsed to nothing). Several retailers stitch two URL generations to cover
+the whole span (Hollister
 `/guys|girls` to 2022-10 then `/mens|womens`; Zumiez `.html` era then modern;
 American Eagle Endeca era then Ember, with tops and bottoms category pages
 filling the months where the general wall server-renders nothing).
@@ -152,14 +154,15 @@ from the v1 wall parsers and add the era handling each site needs, for example:
 Wall product images are fetched from the **live retailer CDNs**
 (`fetch_gender_images.py`, multi-threaded), which keeps web.archive.org as a
 single stream for the harvester. Misses are retried through a Wayback `im_`
-fallback pass (`wayback_image_fallback.py`).
+fallback pass (`wayback_image_fallback_mt.py`, four workers behind a global
+ban gate).
 
 ### 3.5 What the DV contains
 
 | | |
 |---|---|
 | Retailers | **9**: Abercrombie, American Eagle, Nike, Hollister, H&M, adidas, Zumiez, Zara, Free People |
-| Source labels (URL generations) | 30 |
+| Source labels (URL generations) | 30 defined, 28 productive |
 | Archived captures parsed | **2,632** |
 | Product observations | **135,090** (63,565 mens / 71,525 womens) |
 | Observations with an image URL | 122,948 |
@@ -262,11 +265,11 @@ Cells that fail a floor are **null, not zero**. Resulting coverage:
 
 | Category | Panel months (>= 3 retailers), mens / womens | Depop months, mens / womens |
 |---|---|---|
-| pattern, fabric, era_style | 75 / 76 (2020-05, 2020-01 onward) | 115 / 115 |
-| silhouette | 73 / 75 | 111 / 100 |
-| detail, rise | 73 / 72 | 111 / 104 |
-| collar | 52 / 41 | 113 / 112 |
-| wash_texture | 30 / 33 | 47 / 7 |
+| pattern, fabric, era_style | 77 / 76 (2020-01 onward, plus two isolated mens months in 2018-19) | 115 / 115 |
+| silhouette | 75 / 75 | 111 / 100 |
+| detail, rise | 75 / 72 | 111 / 104 |
+| collar | 55 / 41 | 113 / 112 |
+| wash_texture | 30 / 34 | 47 / 7 |
 
 The asymmetry is structural: Depop reaches back to 2017-01, the retail panel
 effectively starts 2020. Section 7 explains why that asymmetry forces a matched
@@ -301,11 +304,11 @@ comparison window.
    skinny down), and the surrogate false-positive rate from year-shuffled
    copies of each series.
 
-**Shipped rule: K = 15, REL = 1.5.** It yields **154 episodes** (104 Depop: 50
-up, 54 down; 50 retail: 29 up, 21 down) across 234 scannable series-sides, hits
-**5/5 anchors**, leaves 20 episodes on seasonal terms, and measures a surrogate
+**Shipped rule: K = 15, REL = 1.5.** It yields **153 episodes** (104 Depop: 50
+up, 54 down; 49 retail: 28 up, 21 down) across 234 scannable series-sides, hits
+**5/5 anchors**, leaves 19 episodes on seasonal terms, and measures a surrogate
 false-positive rate of **0.049 episodes per side** on the episode-free series
-subset. 72 of the 154 episodes are right-censored by the 15-month minimum run.
+subset. 71 of the 153 episodes are right-censored by the 15-month minimum run.
 
 Each episode carries category, term, gender, venue, direction, start, end,
 duration, mean and peak elevation, cumulative area, the floor it cleared, and
@@ -323,12 +326,12 @@ sit within 12 months of each other, greedy nearest-start. The gap is
 `retail start - depop start` in months, so **positive means resale moved
 first**.
 
-154 episodes produce **23 pairs**. 81 Depop episodes and 27 retail episodes
+153 episodes produce **23 pairs**. 81 Depop episodes and 26 retail episodes
 never find a partner.
 
 A detection-latency check confirms the gaps are not an artifact of the retail
 panel being noisier and therefore certifying later: Spearman correlation between
-the gap and (retail floor - depop floor) is **-0.18**, near zero.
+the gap and (retail floor - depop floor) is **-0.17**, near zero.
 
 ### 7.2 Symmetric audit
 
@@ -356,9 +359,9 @@ timing-and-label rule is what creates a pair at all. Each side of a pair has its
 own area (Section 6), measured independently on its own venue. A pair's score
 is the **smaller of the two areas**, and the statistic is that score **summed
 across every matched pair**. Two real pairs show the range: corduroy, mens, up
-(Depop area 163.2, retail area 140.4, score 140.4) has both venues independently
+(Depop area 163.2, retail area 135.7, score 135.7) has both venues independently
 registering something substantial; wool, mens, up (Depop area 15.3, retail area
-14.7, score 14.7) has both venues registering something marginal.
+37.7, score 15.3) has one venue registering something marginal.
 
 **Why the minimum, not the count or the sum.** The timing-and-label rule alone
 is not selective enough to trust on its own: episodes cluster in real calendar
@@ -386,11 +389,11 @@ coincidence alone?
 
 **What it shows.** Chance timing clustering alone, with attribute labels
 scrambled, already produces about 16 look-alike pairs on average (null mean
-15.7) and a min-area sum around 1,584: that is the honest baseline this design
+15.6) and a min-area sum around 1,555: that is the honest baseline this design
 is up against, not zero. The real, correctly-labeled data produces more matches
-than that (23 vs 15.7, p = 0.013) and the matches it produces are also more
-substantial on both sides than the coincidental ones (2,491 vs 1,584, p =
-0.038). Together, that is the evidence that Depop and retail attribute
+than that (23 vs 15.6, p = 0.012) and the matches it produces are also more
+substantial on both sides than the coincidental ones (2,482 vs 1,555, p =
+0.033). Together, that is the evidence that Depop and retail attribute
 histories are not independent: the same attribute tends to move substantially
 on both venues at the same time, more than timing coincidence explains on its
 own. It does not say which venue moves first (the ordering test below answers
@@ -398,7 +401,7 @@ that) or validate any single pair on its own, which is why every survivor is
 also re-checked by hand against raw levels in Section 7.2.
 
 **Ordering**: the same permutation cannot test ordering on the extended frame,
-because the null itself comes out depop-first (median +18, 76%). That is a pure
+because the null itself comes out depop-first (median +19, 76%). That is a pure
 window effect: retail's 2020-2022 baseline swallows early retail moves and
 pushes retail certified starts later, while Depop starts can date from 2020. The
 ordering test is therefore run on the **matched window with both venues from
@@ -418,25 +421,25 @@ move and sustains for 3 months. No seasonal machinery, identical on both venues.
 
 | Statistic | Real | Null mean | Null 5th-95th | p |
 |---|---|---|---|---|
-| Min-area score (primary) | 2,491 | 1,584 | [849, 2,419] | **0.038** |
-| Pair count | 23 | 15.7 | [11, 21] | **0.013** |
+| Min-area score (primary) | 2,482 | 1,555 | [839, 2,403] | **0.033** |
+| Pair count | 23 | 15.6 | [11, 21] | **0.012** |
 
 The two venues move together on the same attributes more often, and more
 substantially, than reshuffled episode sets do. Resale and retail trend
 histories are not independent.
 
-### 8.2 Resale leads retail by roughly 10 to 11 months
+### 8.2 Resale leads retail by roughly 10 months
 
 | Frame | n | Median gap | Depop-first / retail-first | p |
 |---|---|---|---|---|
 | Matched window, certified starts (headline) | 28 | **+10.5 mo** | 19 / 9 | **0.027** |
-| Matched window, profile-free raw onset | 13 | **+11 mo** | 9 / 3 | (no valid null) |
-| Extended frame, all pairs | 23 | +14 mo | 17 / 6 | 0.035 |
+| Matched window, profile-free raw onset | 13 | **+9 mo** | 8 / 4 | (no valid null) |
+| Extended frame, all pairs | 23 | +15 mo | 16 / 7 | 0.093 |
 | Extended frame, audited survivors | 13 | +22 mo | 11 / 2 | 0.022 |
 
 The headline is the matched-window certified-start frame at **+10.5 months,
 p = 0.027**, because it is the only frame whose permutation null is centered on
-zero. Two independent dating methods on that window agree at +10 to +11 months.
+zero. Two independent dating methods on that window agree at +9 to +10.5 months.
 
 The extended-frame numbers are larger because the Depop series reaches three
 years further back, so a Depop onset can be dated in a period where retail
@@ -449,31 +452,92 @@ both venues.
 
 | Term | Gender | Direction | Depop start | Retail start | Gap |
 |---|---|---|---|---|---|
-| corduroy | mens | up | 2020-12 | 2023-09 | +33 |
+| corduroy | mens | up | 2020-12 | 2023-10 | +34 |
 | plaid | womens | down | 2020-08 | 2023-03 | +31 |
-| y2k | mens | up | 2022-12 | 2025-05 | +29 |
+| y2k | mens | up | 2022-12 | 2025-06 | +30 |
 | a solid color | womens | up | 2021-01 | 2023-01 | +24 |
 | 90s | mens | down | 2020-02 | 2021-12 | +22 |
 | slim | womens | down | 2021-11 | 2023-09 | +22 |
 | bootcut | womens | up | 2022-08 | 2024-06 | +22 |
 | cargo | mens | up | 2021-09 | 2023-01 | +16 |
-| a solid color | mens | up | 2021-09 | 2022-11 | +14 |
-| skinny | mens | down | 2021-03 | 2022-04 | +13 |
+| a solid color | mens | up | 2021-09 | 2022-12 | +15 |
+| skinny | mens | down | 2021-03 | 2022-12 | +21 |
 | 90s | womens | down | 2021-09 | 2021-12 | +3 |
-| linen | mens | up | 2024-09 | 2023-12 | -9 |
+| linen | mens | up | 2024-09 | 2024-01 | -8 |
 | mid rise | mens | down | 2025-04 | 2024-07 | -9 |
 
-11 of 13 lead from resale. Both retail-first cases are at -9 months, while the
-resale-first side reaches +33: the magnitude is asymmetric as well as the sign.
+11 of 13 lead from resale. The two retail-first cases are at -8 and -9 months,
+while the resale-first side reaches +34: the magnitude is asymmetric as well as
+the sign.
 
 ### 8.4 Episode inventory
 
-154 certified episodes. The largest by cumulative area are dominated by Depop
+153 certified episodes. The largest by cumulative area are dominated by Depop
 detail and collar movements (mens carpenter loops up from 2019-10, mens plain
 detail down from 2019-01, womens collared shirt down from 2021-01), reflecting
 that the resale series is both longer and denser. 81 Depop episodes have no
-retail counterpart against 27 the other way, which is consistent with resale
+retail counterpart against 26 the other way, which is consistent with resale
 carrying more attribute movement than the mainstream wall registers at all.
+
+### 8.5 From a confirmed Depop episode to the retail start
+
+The gaps above are start-to-start, and the Depop start is retrospective: the
+detector needs a 15-month qualifying run, plus a month of centered smoothing,
+before it certifies an episode, so in real time the start date is not known
+until roughly 16 months after it. `analysis/trigger_backtest.py` asks the
+actionable version of the question: if a causal rule had fired once a Depop
+move was *confirmed*, how much of the lead over the retail start would have
+remained, and how often would it have fired on a move retail never followed.
+
+The rule is the detector's own test made causal: trailing 3-month smoothing
+(no look-ahead), the noise floor computed from past months only, fire on the
+first month where the deviation has cleared the floor for `k` consecutive
+months. `k` is swept from 2 to 15; the scan runs on the matched window
+(2020-01 on). Each fire is scored against the certified tables: whether it
+lands in a Depop episode that paired with a retail episode, in one that did
+not, or in nothing certified; and for the paired ones, the months between the
+fire and the retail certified start.
+
+**Lead remaining falls about one month per month of confirmation** (it is,
+to a close approximation, the start-to-start gap minus `k`):
+
+| Confirmation `k` | All 23 pairs: median lead remaining | 13 audited pairs: median lead remaining | Audited pairs still ahead of retail |
+|---|---|---|---|
+| 3 | +12 | +19 | 10 / 13 |
+| 6 | +9 | +16 | 10 / 13 |
+| 9 | +6 | +13 | 10 / 13 |
+| 12 | +3 | +9.5 | 9 / 13 |
+| 15 (the shipped detector) | 0 | +6.5 | 8 / 13 |
+
+At nine months of sustained elevation the audited pairs were still, on the
+median, a year ahead of the wall (corduroy mens 25 months, plaid womens 22,
+y2k mens 21, a solid color womens 15, slim womens 14, bootcut womens 13, 90s
+mens 13, skinny mens 12; cargo mens 3 and a solid color mens 6 are tight; the
+two retail-first survivors are behind under every rule). The shape is the same
+in mens and womens taken separately, with womens leads longer.
+
+**Confirmation does not buy precision.** At `k = 9` the rule fires 174
+times across the 112 Depop series: 25 fires sit in a Depop episode that
+retail followed, 89 in a certified Depop episode that retail never followed,
+60 in nothing certified. Longer confirmation removes the noise (at `k = 15`,
+93% of fires are real Depop episodes) but the share on a move that reached
+retail plateaus at roughly **one in five**, and requiring larger moves does
+not raise it. Restricting to fires before mid-2023, so that retail had two
+years to respond, gives the same one in five. What separates followed from
+unfollowed Depop episodes is weak: silhouette and rise cross over about 44%
+of the time, era style 31%, fabric 16%, pattern 12%, detail 9%, collar 0 of
+8; followed episodes are somewhat larger (median area 163 vs 109) and longer
+(30 vs 24 months), with heavy overlap.
+
+So the two readings sit side by side. Start to start, resale leads by about
+ten months on the matched window. Confirmed to start, a nine-month
+confirmation still leaves roughly a year for the trends that do cross over,
+but Depop on its own does not say *which* moves will cross over: by this
+panel's definition, about four in five confirmed Depop moves never show on
+the mainstream wall within the observation window. That number is a floor
+more than a rate (the 9-retailer wall is thin, and Depop moves after mid-2023
+have not had time to be followed), and the backtest is in-sample on the same
+23 pairs, but the order of magnitude is the finding.
 
 ---
 
@@ -486,6 +550,9 @@ carrying more attribute movement than the mainstream wall registers at all.
 - Direction and duration of an attribute's movement within a venue.
 - The co-occurrence claim, which is permutation-tested against a null that
   preserves each venue's real episode structure.
+- The confirmed-to-start reading (Section 8.5): how much of a lead remains
+  once a Depop move has been sustained for a given number of months, for the
+  moves that did reach retail.
 
 **Not supported.**
 
@@ -494,9 +561,12 @@ carrying more attribute movement than the mainstream wall registers at all.
   never the height of it.
 - Per-pair causal claims. The 23 pairs are not independent (both genders of one
   trend, up and down legs of one wave), so the pair-level p-values are read
-  alongside term-collapsed summaries (18 keys, median +12.8, p = 0.031).
+  alongside term-collapsed summaries (18 keys, median +13, sign p = 0.096).
 - Anything before 2020 on the retail side, and anything before 2017 on the
   resale side.
+- Predicting *which* Depop moves retail will follow. Roughly one in five
+  confirmed Depop moves pairs with a certified retail episode in this panel,
+  and neither category, magnitude nor duration separates them well.
 - Retail *demand*. The wall is what the retailer carried and placed forward,
   which includes the retailer's own bet. A resale lead over the wall says resale
   moved before the buyers acted, not before the customer bought.
@@ -507,7 +577,7 @@ carrying more attribute movement than the mainstream wall registers at all.
   survivorship: only sellers still alive at harvest time contribute history.
 - Retail months are built from at most 2 archived captures, so a month is a
   sample of the wall, not the whole month.
-- 72 of 154 episodes are right-censored by the 15-month minimum run, so their
+- 71 of 153 episodes are right-censored by the 15-month minimum run, so their
   end dates are bounds.
 - The false-positive rate of the shipped detector is 0.049 episodes per series
   side, measured on year-shuffled surrogates of the episode-free series.
@@ -520,7 +590,7 @@ carrying more attribute movement than the mainstream wall registers at all.
 SOURCES                    HARVEST                       MEASUREMENT              SERIES                    ANALYSIS
 
 Depop webapi          dataset/depop_harvest.py     FashionSigLIP            build_gender_walls_       trend_episodes.py
-(sold catalogs)   ->  174k sold items          ->  semantics-only pass  ->  series.py             ->  154 episodes
+(sold catalogs)   ->  174k sold items          ->  semantics-only pass  ->  series.py             ->  153 episodes
                       cursor -> sold date          full prob vector          116 months                    |
                       join_depop_gender.py         + embedding               61 terms x gender x 2 venues  v
                                                                              coverage floors           lead_lag.py
@@ -530,4 +600,5 @@ Wayback Machine       harvest_gender_walls.py                                   
  featured walls)      gender_parsers.py             member-months                                   audit_pairs.py -> 13 survivors
                       fetch_gender_images.py                                                        pair_null.py   -> co-occurrence p
                                                                                                     raw_onset.py   -> profile-free dating
+                                                                                                    trigger_backtest.py -> confirmed-to-start lead
 ```

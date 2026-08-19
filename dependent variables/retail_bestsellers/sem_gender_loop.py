@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Semantics-ONLY incremental CV over gender-wall product images.
 
-Same shape as dataset/sem_catalog_loop.py: SigLIP semantics row per unique
+SigLIP semantics-only pass (vision.pipeline._semantics_only_row), one row per unique
 image, no geometry. Loops while fetch_gender_images.py downloads: each pass
 processes images on disk whose product_id has no row yet, appends a parquet
 shard to vision_data/rows/gender_sem/. Exits after one final pass once the

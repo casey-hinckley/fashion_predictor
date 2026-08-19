@@ -19,39 +19,44 @@ price, size, or product identity.
 ## Start here
 
 - [PROJECT_REPORT.md](PROJECT_REPORT.md) is the full writeup: question, both
-  variables, the CV pipeline, and current findings.
-- [METHODOLOGY_DATA_EXTRACTION.md](METHODOLOGY_DATA_EXTRACTION.md) documents how
-  the data was obtained.
-- [dataset/RUNBOOK.md](dataset/RUNBOOK.md) covers running the harvesters.
+  variables, the CV pipeline, the detector, and the results.
+- [dataset/RUNBOOK.md](dataset/RUNBOOK.md) is the operational side: every live
+  script in order, what it reads and writes, how to watch and stop it.
+- [depop/seller_match/PIPELINE.md](depop/seller_match/PIPELINE.md) is the
+  design doc for the Depop side (how sold items and their dates are recovered).
+- [vision/README.md](vision/README.md) describes the attribute measurement.
 
 ## Layout
 
 | Path | What lives there |
 |---|---|
-| [dataset/](dataset/) | Harvesters and manifest builders for both venues (Depop sold catalogs, Shopify product feeds, retailer sitemaps, image pulls) |
-| [depop/](depop/) | Depop seller-match pipeline: archived sellers to live profiles to full sold catalogs, plus date and gender recovery |
-| [dependent variables/](dependent%20variables/) | Retailer bestseller and gendered-wall panel: Wayback capture harvest and per-retailer parsers |
-| [vision/](vision/) | The CV framework: pose, landmarks, masking, geometry, semantics, routing, and the stage-cached pipeline |
-| [analysis/](analysis/) | Series builders, lead-lag and trend-episode detectors, dashboards, and figures |
-| [_archive/](_archive/) | Superseded or out-of-scope work kept for provenance (gen1 crawlers, TikTok/Poshmark/StockX experiments) |
+| [dataset/](dataset/) | Depop harvest, gender and date joins, image pull, semantics top-up, shared ops harness (`common.py`) |
+| [depop/](depop/) | Depop seed extraction and design doc: archived product pages to numeric seller ids |
+| [dependent variables/retail_bestsellers/](dependent%20variables/retail_bestsellers/) | Retail gender-wall DV: CDX probe, per-retailer parsers, Wayback harvest, image fetch and fallback, semantics loop |
+| [vision/](vision/) | FashionSigLIP semantics: term banks, embedding and per-category softmax, stage cache, row schema |
+| [analysis/](analysis/) | Series builder, trend-episode detector, lead-lag pairing, audit, permutation nulls, raw-onset dating, the gender-walls dashboard and figures |
+| [_archive/](_archive/) | Retired work kept for provenance: the 19-retailer bestseller panel, the Shopify shelf/flow DV, the geometry/baggy CV branch, gen-1 crawlers, out-of-scope venue experiments, superseded docs. Nothing in it is imported by the live code. See its README for what each thing was and why it was dropped. |
 
 ## Data is not in this repo
 
-The pipeline produces roughly 59 GB of raw images, embedding caches, model
-weights, and bulk observation files. None of it is committed. What stays out:
+The pipeline produces tens of gigabytes of images, embedding caches and bulk
+observation files. None of it is committed. What stays out:
 
-- `dataset/images/` and all harvested listing photos (about 28 GB)
-- `vision_data/cache/`, `vision_data/rows/`, `vision_data/models/` (about 18 GB)
-- `dataset/out/` observation and manifest files, several of which exceed
-  GitHub's 100 MB per-file limit
-- `_archive/depop_gen1/pages/`, 30k raw HTML captures
-- Logs, pidfiles, run-status files, and scraping session cookies
+- `dataset/images/` (Depop item photos, retail wall images)
+- `vision_data/cache/`, `vision_data/rows/`, `vision_data/models/`
+- `dataset/out/` and `dependent variables/retail_bestsellers/out/`
+  observation, manifest and checkpoint files (several exceed GitHub's 100 MB
+  per-file limit)
+- Logs, pidfiles and run-status files
 
-What is committed: all code, all documentation, the analysis dashboards and
-figures, and the small derived series files under [analysis/data/](analysis/data/)
-that those dashboards read.
+What is committed: all code, all documentation, the dashboard and figures, and
+the small derived series files under [analysis/data/](analysis/data/) that the
+analysis scripts and the dashboard read.
 
 ## Environment
 
-Python, with the CV stack pinned in [vision/requirements.txt](vision/requirements.txt).
-The local virtualenv (`.venv-vision/`) is not committed.
+Two interpreters (see the RUNBOOK): the system `python3` runs the harvesters
+and joins (playwright, playwright-stealth, duckdb, requests); the local
+`.venv-vision/` (not committed, pinned in
+[vision/requirements.txt](vision/requirements.txt)) runs anything that touches
+the model or the parquet rows, including all of `analysis/`.

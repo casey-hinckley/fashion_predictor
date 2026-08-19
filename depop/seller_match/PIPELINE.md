@@ -1,10 +1,22 @@
 # Depop Historical Sold-Items Pipeline — Design Doc
 
-**Goal:** Build a large, time-stamped dataset of *sold* Depop items for predictive
-modeling. Depop exposes no way to browse or filter sold items, and strips dates from
-all live surfaces — but the data is recoverable by combining Wayback-archived product
-pages (as a seed) with live seller catalogs (as the spine). Every claim below was
-empirically verified 2026-07 (see `## Evidence`).
+**Goal:** Build a large, time-stamped dataset of *sold* Depop items, the
+independent variable of the resale-to-retail trend lead study. Depop exposes no
+way to browse or filter sold items, and strips dates from all live surfaces, but
+the data is recoverable by combining Wayback-archived product pages (as a seed)
+with live seller catalogs (as the spine). Every claim below was empirically
+verified 2026-07 (see `## Evidence`).
+
+> **Status 2026-08-17.** This is the design doc; the shipped harvest is
+> `dataset/depop_harvest.py` and its operating notes are in
+> `dataset/RUNBOOK.md` §1. Shipped dataset: **174,249 sold rows across 152 live
+> seller catalogs, sold dates 2015-06 to 2026-07** (PROJECT_REPORT.md §2). Of
+> the surfaces below only #1 (seed) and #2 (spine) were used; #3 to #6, the
+> creation-date curve (§3), the broader sourcing strata (§7b) and every
+> candidate DV in §10 were not built. The gen-1 seed material
+> (`depop/pages/`, `depop/index/`) was archived on 2026-08-04 and deleted from
+> disk on 2026-08-17; `sellers.json` and `id_date_pairs.json` are what survives
+> of it, and they are all the harvest needs.
 
 ---
 
@@ -23,7 +35,7 @@ empirically verified 2026-07 (see `## Evidence`).
 
 | # | Surface | Endpoint / source | Yields |
 |---|---------|-------------------|--------|
-| 1 | Wayback product page | `depop/pages/*.html` (+ CDX for more) | **seed**: numeric `seller_id`; one `product_id` + its date; point-in-time seller stats (2021–23 era) |
+| 1 | Wayback product page | 30k archived pages (`depop/pages/`, deleted 2026-08-17; re-crawlable via CDX) | **seed**: numeric `seller_id`; one `product_id` + its date; point-in-time seller stats (2021–23 era) |
 | 2 | Live sold list | `webapi.depop.com/api/v2/shop/{SELLER_ID}/filteredProducts/sold/?lang=en&offset_id=&limit=N` | **spine**: full sold catalog — `product_id` + exact **sold date** (from cursor) + `status` per item |
 | 3 | Live active list | `webapi.depop.com/api/v3/shop/{SELLER_ID}/products/?limit=N` | current active listings (same item shape) |
 | 4 | Live product detail | `webapi.depop.com/api/v3/product/{PRODUCT_ID}/` | brand, 4-level category, price breakdown, `like_count`, description, image URLs, current seller stats. **No dates.** |
@@ -65,9 +77,11 @@ makes the lean sold-list-only crawl fully labeled without the per-item detail ca
 > exact **sold date** is materialized. The method below is kept for reference;
 > anchors remain in `id_date_pairs.json`.
 >
-> **STATUS 2026-08-12 (same day):** dataset trimmed to sold dates ≥ 2020-01-01 —
-> 28,044 pre-2020 rows dropped from `observations_depop.jsonl` and the manifest
-> (backups: `*.pre2020_20260812`). Now 146,205 rows, 2020-01 … 2026-08.
+> **STATUS 2026-08-13:** the 2020-01-01 sold-date floor applied on 2026-08-12
+> (28,044 rows dropped) was **reverted the next day**; the pre-2020 rows are
+> back in `observations_depop.jsonl` and the manifest and are part of the
+> shipped dataset. `depop_harvest.py` no longer carries a floor by default
+> (`DEPOP_MIN_SOLD_TS` env var reinstates one for experiments).
 
 | Date | Availability | Source |
 |------|-------------|--------|
@@ -211,9 +225,9 @@ Notes:
 ## 8. Request budget & rate limits
 
 **Observed:** zero rate-limiting (no 429s) across many hundreds of Playwright/in-page
-requests during development. The only block is the TLS-fingerprint **403 on plain curl**
-(connection-time bot detection) — solved by Playwright. Sustained single-IP volume at
-full-crawl scale is **not yet stress-tested**.
+requests during development, and **zero blocks across both full multi-day harvests**
+(174k items). The only block is the TLS-fingerprint **403 on plain curl**
+(connection-time bot detection) — solved by Playwright.
 
 **Key lever — most features need NO per-item call.** The sold-list item object already
 carries `brand_id, category_id, pricing (full), description, sizes, pictures, has_video,
@@ -244,8 +258,8 @@ sample/skip, never per-slug at scale.
 
 ## 9. Storage & footprint
 
-**Format:** one row per sold item. Recommend **DuckDB** (already in repo as `sizeo.duckdb`)
-— columnar, fast for analytics, single file. Alternative: Parquet/JSONL shards. Keep the
+**Format:** one row per sold item. Shipped as JSONL (`dataset/out/observations_depop.jsonl`)
+plus a DuckDB mirror (`dataset/out/observations.duckdb`). Alternative: Parquet/JSONL shards. Keep the
 taxonomy maps and the calibration anchor set as separate small tables.
 
 **Footprint — metadata is cheap; images are the driver (~1000× larger):**
@@ -264,10 +278,14 @@ snapshot images for any subset you actually train on rather than relying on hotl
 
 ---
 
-## 10. Dependent variables (data supports; methodology TBD)
+## 10. Dependent variables (historical; superseded)
+
+> None of these were used. The study's dependent variable is the retail
+> gender-wall panel (PROJECT_REPORT.md §3), and Depop enters only as monthly
+> attribute shares of sold items. Kept for the record.
 
 The pipeline is DV-agnostic — it collects the raw material. Candidate targets and what
-each needs from the data (finalize during DV methodology work):
+each needs from the data:
 
 | Candidate DV | Requires | Precision / caveat |
 |--------------|----------|--------------------|
@@ -283,18 +301,17 @@ having sold* (price, what sold) work on the sold set alone.
 
 ---
 
-## 11. Build status & open items
+## 11. Build status (closed 2026-08-13)
 
 - ✅ **Settled/verified:** cursor=sold-date, numeric-ID crawl + rename recovery, endpoint
   set, no-live-date-field, global monotonic ID counter, anonymous access, taxonomy fetch,
   discovery mechanisms.
-- 🔧 **Resolves once data flows:** ID→date curve precision (currently ~20-anchor stub →
-  self-calibrates to ~days as `(id, sold_date)` volume grows).
-- ❓ **Genuine unknown — probe on first run:** sustained single-IP rate-limit ceiling.
-- 📌 **Decisions pending:** storage backend (recommend DuckDB) + how much disk to commit
-  (metadata cheap; images optional/subset); final dependent-variable definitions (§10).
-- **First build increment:** per-seller crawler emitting §6 rows into storage, taxonomy
-  join + stub curve wired in; the gentle rate-limit probe *is* that first run.
+- ✅ **Built and run:** `dataset/depop_harvest.py` (two full harvests, zero blocks),
+  `dataset/join_depop_gender.py` (gender + garment type from the category tree),
+  `dataset/join_depop_dates.py`, image pull, semantics pass. See `dataset/RUNBOOK.md`.
+- ✅ **Rate limit:** never hit; sustained single-worker 2.5 s pacing is fine.
+- ❌ **Retired:** ID→date creation curve (§3), active-listing negatives, per-item detail
+  calls, all §10 DVs.
 
 ---
 
@@ -317,7 +334,11 @@ having sold* (price, what sold) work on the sold set alone.
   2015→2026; leave-one-out interpolation ~2–25d in dense 2020+ regions.
 
 ## Artifacts (this folder)
-`extract_sellers.py` (parse pages → seller/product), `match_sellers.py` (username→live),
-`probe_sold.py` (sold pagination + dates), `verify_wayback.py` / `verify2.py`
-(ground-truth date checks), `product_detail_sample.json` (full detail example),
-`sellers.json`, `match_results.json`, `id_date_pairs.json`, `sold_jasmine_eye_jewels.json`.
+`extract_sellers.py` (parse archived pages → seller/product; one-shot, its
+input pages were deleted 2026-08-17), `sellers.json` (the 197 seed sellers the harvest
+consumes), `match_results.json` and `verify_candidates.json` (username→live-id
+verification), `product_detail_sample.json` (one full detail example),
+`id_date_pairs.json` (anchors for the retired creation-date curve, kept as evidence).
+The one-off probes named in the Evidence log (`match_sellers.py`, `probe_sold.py`,
+`verify_wayback.py`, `verify2.py`, `sold_jasmine_eye_jewels.json`) live in
+`_archive/depop_gen1/seller_match/`.

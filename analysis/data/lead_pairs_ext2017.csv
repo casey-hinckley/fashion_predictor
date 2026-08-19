@@ -1,24 +1,24 @@
 category,term,gender,direction,depop_start,depop_end,retail_start,retail_end,gap,gap_full,gap_base,onset_uncertain,still_growing,depop_floor,retail_floor,cum_area
-fabric,corduroy,mens,up,2020-12,2024-11,2023-09,2026-08,33,,33,False,True,1.05,0.69,303.6
-pattern,plaid,womens,down,2020-08,2022-04,2023-03,2025-01,31,,31,False,False,1.13,0.89,84.1
-era_style,y2k,mens,up,2022-12,2026-07,2025-05,2026-08,29,,29,False,True,1.02,0.63,232.4
-rise,high rise,womens,down,2021-11,2023-05,2024-02,2026-08,27,,27,False,True,3.55,3.07,506.7
-pattern,a solid color,womens,up,2021-01,2024-03,2023-01,2024-07,24,,24,False,False,3.04,3.86,598.1
-detail,patchwork,mens,down,2021-08,2024-10,2023-07,2024-09,23,,23,False,False,0.58,0.58,68.1
-era_style,90s,mens,down,2020-02,2026-07,2021-12,2023-12,22,,22,False,True,2.09,1.23,733.9
-silhouette,slim,womens,down,2021-11,2025-05,2023-09,2026-08,22,,22,False,True,1.26,1.22,253.0
-silhouette,bootcut,womens,up,2022-08,2026-03,2024-06,2026-08,22,,22,False,True,2.5,1.54,484.6
-silhouette,cargo,mens,up,2021-09,2025-07,2023-01,2024-11,16,,16,False,False,3.11,2.38,585.4
-era_style,minimal,mens,up,2021-08,2024-01,2022-11,2026-08,15,,15,False,True,0.31,2.5,509.3
-pattern,a solid color,mens,up,2021-09,2023-12,2022-11,2025-08,14,,14,False,False,2.8,3.91,656.4
-silhouette,skinny,mens,down,2021-03,2026-07,2022-04,2026-08,13,,13,False,True,1.03,3.08,835.5
-fabric,wool,mens,up,2024-05,2025-07,2025-05,2026-08,12,,12,False,True,0.46,0.37,30.0
-silhouette,straight,mens,up,2022-10,2024-03,2023-08,2026-08,10,,10,False,True,1.33,0.84,178.7
-era_style,90s,womens,down,2021-09,2026-07,2021-12,2024-08,3,,3,False,True,2.02,2.55,808.8
-silhouette,skinny,womens,down,2022-10,2024-07,2023-01,2026-08,3,,3,False,True,3.25,4.32,962.3
-silhouette,slim,mens,down,2024-01,2026-07,2023-10,2026-08,-3,,-3,False,True,0.94,2.33,366.2
-era_style,y2k,womens,up,2023-01,2024-04,2022-10,2026-08,-3,,-3,False,True,2.61,1.66,461.4
-silhouette,baggy,mens,up,2025-03,2026-07,2024-10,2026-08,-5,,-5,False,True,2.81,2.79,342.1
-fabric,linen,mens,up,2024-09,2026-07,2023-12,2025-09,-9,,-9,False,True,0.3,0.81,91.5
-rise,mid rise,mens,down,2025-04,2026-07,2024-07,2026-08,-9,,-9,False,True,1.15,2.61,228.8
-rise,low rise,womens,up,2024-08,2026-07,2023-01,2026-08,-19,,-19,False,True,3.18,1.48,654.7
+fabric,corduroy,mens,up,2020-12,2024-11,2023-10,2026-08,34,,34,False,True,1.05,0.93,298.9
+pattern,plaid,womens,down,2020-08,2022-04,2023-03,2025-01,31,,31,False,False,1.13,0.91,84.1
+era_style,y2k,mens,up,2022-12,2026-07,2025-06,2026-08,30,,30,False,True,1.02,0.64,232.3
+rise,high rise,womens,down,2021-11,2023-05,2024-02,2026-08,27,,27,False,True,3.55,3.14,506.5
+pattern,a solid color,womens,up,2021-01,2024-03,2023-01,2024-07,24,,24,False,False,3.04,3.96,597.6
+silhouette,slim,womens,down,2021-11,2025-05,2023-09,2026-08,22,,22,False,True,1.26,1.22,253.2
+silhouette,bootcut,womens,up,2022-08,2026-03,2024-06,2026-08,22,,22,False,True,2.5,1.52,484.7
+era_style,90s,mens,down,2020-02,2026-07,2021-12,2023-12,22,,22,False,True,2.09,1.16,733.1
+detail,patchwork,mens,down,2021-08,2024-10,2023-06,2024-09,22,,22,False,False,0.58,0.54,68.1
+silhouette,skinny,mens,down,2021-03,2026-07,2022-12,2026-08,21,,21,False,True,1.03,3.07,808.2
+silhouette,cargo,mens,up,2021-09,2025-07,2023-01,2024-10,16,,16,False,False,3.11,2.46,582.8
+pattern,a solid color,mens,up,2021-09,2023-12,2022-12,2025-07,15,,15,False,False,2.8,4.91,635.7
+era_style,minimal,mens,up,2021-08,2024-01,2022-11,2026-08,15,,15,False,True,0.31,2.5,501.0
+silhouette,straight,mens,up,2022-10,2024-03,2023-08,2026-08,10,,10,False,True,1.33,0.86,180.2
+silhouette,skinny,womens,down,2022-10,2024-07,2023-01,2026-08,3,,3,False,True,3.25,4.35,962.6
+era_style,90s,womens,down,2021-09,2026-07,2021-12,2024-08,3,,3,False,True,2.02,2.5,808.6
+era_style,y2k,womens,up,2023-01,2024-04,2022-10,2026-08,-3,,-3,False,True,2.61,1.64,461.8
+silhouette,slim,mens,down,2024-01,2026-07,2023-10,2026-08,-3,,-3,False,True,0.94,2.55,369.8
+silhouette,baggy,mens,up,2025-03,2026-07,2024-10,2026-08,-5,,-5,False,True,2.81,3.32,341.9
+fabric,linen,mens,up,2024-09,2026-07,2024-01,2025-08,-8,,-8,False,True,0.3,0.86,89.2
+rise,mid rise,mens,down,2025-04,2026-07,2024-07,2026-08,-9,,-9,False,True,1.15,2.58,220.0
+fabric,wool,mens,up,2024-05,2025-07,2022-10,2025-01,-19,,-19,False,False,0.46,0.41,53.0
+rise,low rise,womens,up,2024-08,2026-07,2023-01,2026-08,-19,,-19,False,True,3.18,1.42,656.4

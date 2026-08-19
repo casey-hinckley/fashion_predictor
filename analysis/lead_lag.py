@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Basic cross-venue lead-lag over certified trend episodes.
 
-Input: analysis/data/trend_episodes_20260813.csv (dual-profile union from
+Input: analysis/data/trend_episodes_20260813_ext2017.csv (from
 trend_episodes.py). Pairs depop/retail episodes within the same
 (category, term, gender, direction) key when their spans overlap or sit
 within MAX_SPAN_GAP months of each other (greedy nearest-start match).
@@ -20,8 +20,12 @@ Honesty notes baked in:
   - profile sensitivity: gaps recomputed from full-profile-only and
     baseline-profile-only starts where both sides carry them
 
-Output: analysis/data/lead_pairs_20260813.csv, analysis/figs/lead_gaps.png
+Output: analysis/data/lead_pairs_ext2017.csv, analysis/figs/lead_gaps_ext2017.png
+        EPISODES_FRAME=window2020 -> analysis/data/lead_pairs_20260813.csv
+        (n=28, median +10.5, the report's matched-window headline frame) and
+        analysis/figs/lead_gaps.png.
 Run: .venv-vision/bin/python analysis/lead_lag.py
+     EPISODES_FRAME=window2020 .venv-vision/bin/python analysis/lead_lag.py
 """
 import math
 import os
@@ -30,11 +34,21 @@ import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-# 2026-08-13 ext2017: single per-venue-baseline episode table (depop series
-# start 2017). Prior 2020-window outputs kept under the old names.
-EPS_CSV = os.path.join(HERE, "data", "trend_episodes_20260813_ext2017.csv")
-OUT_CSV = os.path.join(HERE, "data", "lead_pairs_ext2017.csv")
-OUT_PNG = os.path.join(HERE, "figs", "lead_gaps_ext2017.png")
+# Frame follows trend_episodes.py (EPISODES_FRAME, default ext2017):
+#   ext2017    -> lead_pairs_ext2017.csv (23 pairs, extended frame)
+#   window2020 -> lead_pairs_20260813.csv (28 pairs, matched-window
+#                 certified-start frame: the +10.5 / 19-9 headline)
+FRAME = os.environ.get("EPISODES_FRAME", "ext2017")
+if FRAME == "ext2017":
+    EPS_CSV = os.path.join(HERE, "data", "trend_episodes_20260813_ext2017.csv")
+    OUT_CSV = os.path.join(HERE, "data", "lead_pairs_ext2017.csv")
+    OUT_PNG = os.path.join(HERE, "figs", "lead_gaps_ext2017.png")
+elif FRAME == "window2020":
+    EPS_CSV = os.path.join(HERE, "data", "trend_episodes_20260813.csv")
+    OUT_CSV = os.path.join(HERE, "data", "lead_pairs_20260813.csv")
+    OUT_PNG = os.path.join(HERE, "figs", "lead_gaps.png")
+else:
+    raise SystemExit(f"unknown EPISODES_FRAME={FRAME!r} (ext2017 | window2020)")
 
 MAX_SPAN_GAP = 12  # months between spans for a non-overlapping match
 KEY = ["category", "term", "gender", "direction"]

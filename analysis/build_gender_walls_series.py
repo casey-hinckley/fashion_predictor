@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Build monthly attribute-share series from the gender-wall harvest (DV-1
-revival) for the gender-walls dashboard.
+"""Build monthly attribute-share series from the gender-wall harvest: the
+head of the analysis chain (feeds trend_episodes.py) and the gender-walls
+dashboard.
 
 Sample = products on each retailer's mens/womens "featured" wall that month
 (Wayback captures, <=2 per month, deduped by image within retailer-gender-
 month). Shares are SOFT (mean softmax probability per term) over CV-covered
-wall members, same aggregation the catalog-vs-depop dashboard serves.
+wall members.
 
 Series per term x gender:
   panel      equal-retailer mean of within-wall share, >= MIN_RETAILERS cells
@@ -20,10 +21,13 @@ Guards:
   - panel value needs >= MIN_RETAILERS voting cells
   - ungated categories (pattern/fabric/era_style) computed over clothing only;
     gated categories filter themselves (vector is null off-gate)
-  - category universe = consistency-gated banks from common.py (no color,
-    no fit/hem_length/closure/neckline/top_length/sleeve_length)
+  - category universe = the 8 consistency-gated categories (see
+    analysis/cv_consistency.py; no color, no fit/hem_length/closure/
+    neckline/top_length/sleeve_length)
 
-Output: analysis/data/gender_walls_20260812.json
+Output: analysis/data/gender_walls_20260813.json (116 months, 2017-01 on).
+        The earlier 2020-start build (gender_walls_20260812.json) is kept
+        because the shipped dashboard HTML inlines it.
 Run: .venv-vision/bin/python analysis/build_gender_walls_series.py
 """
 import glob
@@ -131,8 +135,9 @@ out = {"months": months, "retailers": retailers, "categories": {}, "meta": {
     "pattern_excludes": sorted(NON_CLOTHING),
     "notes": {
         "zara_womens": "archived wall is new-in, not featured",
-        "coverage": "ANF/Hollister/H&M image recovery pending; cells below "
-                    "MIN_K are null, not zero"}}}
+        "coverage": "wall images frozen at the 2026-08-13 CV pass (39,863 "
+                    "unique images); cells below MIN_K are null, not zero",
+        "freepeople": "wall tiles are skeletons in most eras (thin coverage)"}}}
 
 for c in CATS:
     terms = list(BANK["categories"][c]["terms"])

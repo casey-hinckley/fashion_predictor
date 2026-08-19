@@ -4,7 +4,12 @@ import os
 import re
 import sys
 
-PAGES = "/Users/casey/Documents/Quantworks/fashion_predictor/depop/pages"
+# One-shot. Its input (30k archived product pages, originally depop/pages/, then
+# _archive/depop_gen1/pages/) was deleted from disk on 2026-08-17; the outputs
+# sellers.json and id_date_pairs.json are what the harvest consumes. To re-run,
+# re-crawl the pages via CDX into the path below (or override PAGES).
+PAGES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..",
+                     "_archive", "depop_gen1", "pages")
 
 NEXT_RE = re.compile(
     r'<script id="__NEXT_DATA__" type="application/json"[^>]*>(.*?)</script>',

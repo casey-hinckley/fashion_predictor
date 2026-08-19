@@ -2,8 +2,8 @@
 # fashion_predictor .gitignore
 #
 # This repo tracks code, documentation, dashboards, figures, and small derived
-# artifacts. It deliberately excludes the ~59 GB of raw images, caches, and
-# bulk data that the pipeline produces. Those live only on the local disk.
+# artifacts. It deliberately excludes the raw images, caches, and bulk data
+# that the pipeline produces (tens of GB). Those live only on the local disk.
 # ---------------------------------------------------------------------------
 
 # --- Python -----------------------------------------------------------------
@@ -22,7 +22,7 @@ env/
 .DS_Store
 *.swp
 
-# --- Raw images (the big one: ~28 GB) ---------------------------------------
+# --- Raw images ---------------------------------------------------------------
 dataset/images/
 vision_data/images/
 dependent variables/retail_bestsellers/capture_samples/
@@ -36,18 +36,16 @@ dependent variables/retail_bestsellers/gender_capture_samples/
 # Page screenshots from archived probe runs
 _archive/**/images/
 
-# Review report image panels (contact sheets of listing photos)
-vision_data/reports/*/images/
-vision_data/reports/*/panels/
+# Review report image panels (contact sheets of listing photos), now under
+# the archived geometry branch
+_archive/vision_geometry/vision_data/reports/*/images/
+_archive/vision_geometry/vision_data/reports/*/panels/
 
 # Keep charts / figures, which are PNGs we generate
 !analysis/figs/**/*.png
-!vision_data/reports/*.png
+!_archive/vision_geometry/vision_data/reports/*.png
 
-# Oversized intermediate JSON (24 MB gap-event dump, regenerable)
-analysis/data/_gap_events.json
-
-# --- Model weights and embedding caches (~15 GB) ----------------------------
+# --- Model weights and embedding caches --------------------------------------
 vision_data/cache/
 vision_data/models/
 *.pt
@@ -57,7 +55,7 @@ vision_data/models/
 *.bin
 
 # --- Bulk derived data ------------------------------------------------------
-# Parquet row shards (~3.3 GB)
+# Parquet row shards
 vision_data/rows/
 *.parquet
 
@@ -76,10 +74,9 @@ dependent variables/retail_bestsellers/out/
 dataset/out/
 
 # --- Archived raw captures --------------------------------------------------
-# 30k raw HTML pages from the gen1 Depop crawl (~6 GB); the crawler code that
-# produced them is kept.
-_archive/depop_gen1/pages/
+_archive/depop_gen1/pages/          # deleted 2026-08-17; rule kept for a re-crawl
 _archive/depop_cleanup_20260812/
+_archive/run_logs_20260817/
 
 # --- Secrets / session state ------------------------------------------------
 # Browser cookie jars captured during scraping sessions

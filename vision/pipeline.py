@@ -1,5 +1,14 @@
-"""Per-product orchestration: route every image, run semantics on the
-selected image per branch, run the matching geometry branch, emit §4 rows.
+"""Per-product orchestration.
+
+LIVE PATH (2026-08): `_semantics_only_row` — SigLIP embedding + per-category
+softmax vectors, no routing, no geometry. This is what sem_gender_loop.py and
+dataset/sem_pre2020_pass.py call.
+
+RETIRED PATH: `process_product` (route every image, run the flat-lay or
+on-model geometry branch, emit §4 rows). Its geometry modules were archived
+to _archive/vision_geometry/ on 2026-08-17, so process_product will raise on
+its lazy imports; the module-level imports below are kept only so the live
+path and cached fingerprints stay stable.
 
 A product can legitimately yield BOTH a flat_lay row and an on_model row
 (Depop products routinely mix modes across their photos — never assume the

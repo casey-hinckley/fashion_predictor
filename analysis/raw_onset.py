@@ -14,6 +14,14 @@ Decision rule, part 1 (13 audited surviving pairs, X=20): raw median
 >= +15 -> ext re-dating vindicated; <= +12 -> ordering headline reverts to
 the 2020-window +10.5 / p=0.027; in (12, 15) -> intermediate, reported.
 
+MATCHED WINDOW (added 2026-08-13 after the first run, formalized 2026-08-17):
+searching depop's full 2017+ history while retail can only be searched from
+2020 floors every gap by depop's head start (the unmatched null itself sat
+at +35). The decision rule is therefore applied to the onsets found with
+BOTH venues restricted to MATCH_FROM (2020-01) onward, identical rule. The
+unmatched numbers are still printed, labelled, for the record; they must
+not be quoted as a lead.
+
 Part 2: identical raw dating applied inside the pair_null permutation
 (retail side dated on the SOURCE series its episode-set came from). If the
 null depop-first share recenters to ~50%, the real raw-dated sign count
@@ -44,6 +52,7 @@ MONTHS = GW["months"]
 MIDX = {m: i for i, m in enumerate(MONTHS)}
 X_MAIN, X_SENS = 0.20, (0.10, 0.30)
 SUSTAIN = 3
+MATCH_FROM = os.environ.get("ONSET_MATCH_FROM", "2020-01")  # matched-window start
 N_PERM = 1000
 MAX_SPAN_GAP = 12
 
@@ -91,22 +100,40 @@ def raw_onset(sm, direction, x):
 ONSET_CACHE = {}
 
 
-def onset(cat, term, gender, venue, direction, x):
-    key = (cat, term, gender, venue, direction, x)
+def onset(cat, term, gender, venue, direction, x, frm=None):
+    """frm: month string; months before it are masked out BEFORE smoothing
+    so both venues are searched on the same window."""
+    key = (cat, term, gender, venue, direction, x, frm)
     if key not in ONSET_CACHE:
-        ONSET_CACHE[key] = raw_onset(smooth3(series(cat, term, gender, venue)),
-                                     direction, x)
+        arr = series(cat, term, gender, venue).copy()
+        if frm is not None:
+            arr[:MIDX[frm]] = np.nan
+        ONSET_CACHE[key] = raw_onset(smooth3(arr), direction, x)
     return ONSET_CACHE[key]
 
 
 def part1():
     ok = AUDIT[AUDIT.verdict == "OK"]
     print(f"PART 1 — raw-level onset re-dating, {len(ok)} surviving pairs")
+    for frm, label in ((None, "UNMATCHED window (depop searched from 2017, "
+                              "retail from 2020) — NOT a comparable lead, "
+                              "for the record only"),
+                       (MATCH_FROM, f"MATCHED window (both venues from "
+                                    f"{MATCH_FROM}) — the frame the decision "
+                                    "rule is applied to")):
+        _part1_frame(ok, frm, label)
+    return ok
+
+
+def _part1_frame(ok, frm, label):
+    print(f"\n  [{label}]")
     for x in (X_MAIN, *X_SENS):
         rows = []
         for p in ok.itertuples():
-            od = onset(p.category, p.term, p.gender, "depop", p.direction, x)
-            orr = onset(p.category, p.term, p.gender, "retail", p.direction, x)
+            od = onset(p.category, p.term, p.gender, "depop", p.direction, x,
+                       frm)
+            orr = onset(p.category, p.term, p.gender, "retail", p.direction, x,
+                        frm)
             rows.append((p.term, p.gender, p.direction, p.gap,
                          None if od is None or orr is None else orr - od))
         gaps = [r[4] for r in rows if r[4] is not None]
@@ -124,11 +151,16 @@ def part1():
                 print(f"  {t:>15s} {gd[0].upper():>2s} {d:>4s} {pg:>+8d} "
                       f"{'--' if rg is None else f'{rg:+d}':>5s}")
             med = float(np.median(g))
-            verdict = ("ext re-dating VINDICATED" if med >= 15 else
-                       "REVERT ordering headline to 2020-window +10.5/p=.027"
-                       if med <= 12 else "INTERMEDIATE — report both frames")
-            print(f"  DECISION (pre-registered): median {med:+.1f} -> {verdict}")
-    return ok
+            if frm is None:
+                print(f"  (unmatched median {med:+.1f}: window artifact, "
+                      "no decision taken here)")
+            else:
+                verdict = ("ext re-dating VINDICATED" if med >= 15 else
+                           "REVERT ordering headline to 2020-window "
+                           "+10.5/p=.027" if med <= 12
+                           else "INTERMEDIATE — report both frames")
+                print(f"  DECISION (pre-registered rule, matched window): "
+                      f"median {med:+.1f} -> {verdict}")
 
 
 def part2(ok):
