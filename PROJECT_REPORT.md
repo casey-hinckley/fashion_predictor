@@ -336,19 +336,38 @@ the gap and (retail floor - depop floor) is **-0.17**, near zero.
 ### 7.2 Symmetric audit
 
 `analysis/audit_pairs.py` applies the same criteria to every pair, in both
-directions, against raw yearly levels rather than the detector's output. Three
-verdicts remove a pair:
+directions, against raw yearly levels rather than the detector's output. It
+distinguishes two failure modes, which are handled differently:
 
-- **NOISE**: one side's episode is a sub-1pp wiggle on a tiny base.
-- **EDGE**: the follower was already at or near its episode level at its window
-  edge, so its real move predates the observable window and the certified
-  episode is a later leg.
-- **LAG**: a side was demonstrably elevated in raw levels well before its
-  certified start, because floor flicker delayed certification.
+- **NOISE** (removed): one side's "episode" is a sub-1pp wiggle on a tiny
+  base. Not a real move, so there is no co-movement to keep. 3 pairs.
+- **CENSORED** (kept, gap treated as a bound): the co-movement is real, but
+  one side's true onset is not observable, so the gap is not a measurement.
+  When the *follower* was already partway through its move at the window
+  edge, the true gap is smaller than measured (an upper bound; 3 pairs).
+  When the *leader's* onset predates the window, or its certification was
+  demonstrably delayed relative to raw levels (a floor-flickering slow
+  climb, or a second wave that must clear a high first-wave norm before
+  certifying, as with mens baggy: elevated 2020-21, back below its 2017-19
+  norm by 2022, second wave from late 2024), the true gap is larger than
+  measured (a lower bound; 4 pairs). A bound carries no usable sign or
+  magnitude, so censored pairs are excluded from the medians and sign tests,
+  which is numerically identical to removing them, but they remain in the
+  pair table as real, bounded co-movements. The audit checks raw levels for
+  a return to baseline before calling an early elevation a continuation: a
+  series that was elevated, fell back to its norm, and rose again is a new
+  episode, not a censored one.
 
-13 of 23 pairs survive (3 noise, 6 window-edge, 1 certification-lag). The audit
-is symmetric by construction: it removed both thesis-friendly pairs (womens high
-rise, +27) and thesis-hostile ones (womens low rise, -19; mens baggy, -5).
+13 of 23 pairs carry measurable gaps; 7 are timing-censored (3 bounded above,
+4 below); 3 are removed as noise. The audit is symmetric by construction: the
+censored set contains both thesis-friendly gaps (womens high rise, +27) and
+thesis-hostile ones (womens low rise, -19; mens baggy, -5). Taking all 20
+real pairs at face value instead (bounds included as point values) gives
+median +15.5, 14 resale-first / 6 retail-first (sign p = 0.12): the direction
+is unchanged, so the censoring sharpens the estimate rather than creating
+it, though the significance of the extended-frame sign count does rest on
+using only the measurable gaps. The headline ordering test (Section 8.2)
+uses the matched-window frame and is untouched by the audit either way.
 
 ### 7.3 Null models
 
@@ -415,9 +434,22 @@ move and sustains for 3 months. No seasonal machinery, identical on both venues.
 
 ---
 
-## 8. Results
+## 8. Results: two claims
 
-### 8.1 Co-occurrence is established
+The hypothesis separates into two claims with different evidentiary bases,
+and every pair contributes to exactly the claims its evidence supports:
+
+- **Claim 1 (co-occurrence)**: the same attributes move on both venues more
+  than chance explains. Evidence: the permutation test over the full pairing
+  output, plus the 20 audited real pairs, *including* the seven
+  timing-censored ones — a censored pair is a real co-movement whose relative
+  timing happens to be unmeasurable, which weakens nothing about claim 1.
+- **Claim 2 (timing)**: when the venues co-move, resale moves first. Evidence:
+  the matched-window ordering test and the 13 pairs with measurable gaps
+  *only*. Censored pairs enter claim 2 solely as directional bounds; they
+  carry no sign or magnitude and sit outside every median and sign test.
+
+### 8.1 Claim 1: the venues co-move (co-occurrence is established)
 
 | Statistic | Real | Null mean | Null 5th-95th | p |
 |---|---|---|---|---|
@@ -426,16 +458,25 @@ move and sustains for 3 months. No seasonal machinery, identical on both venues.
 
 The two venues move together on the same attributes more often, and more
 substantially, than reshuffled episode sets do. Resale and retail trend
-histories are not independent.
+histories are not independent. The permutation statistic is computed on the
+full pairing output on both the real and the shuffled side, so it needs no
+audit: the min-area score is what discounts a noise-grade match (Section
+7.3), and censored timing is irrelevant to whether a co-movement exists.
 
-### 8.2 Resale leads retail by roughly 10 months
+After the audit, the co-movement inventory behind this claim is **20 real
+pairs**: 13 with measurable timing (the table in Section 8.3) and 7 whose
+timing is censored. The censored seven belong to this claim and stop here;
+their bounds are listed in Section 8.3 for completeness but they contribute
+nothing to Claim 2.
+
+### 8.2 Claim 2: resale leads retail by roughly 10 months
 
 | Frame | n | Median gap | Depop-first / retail-first | p |
 |---|---|---|---|---|
 | Matched window, certified starts (headline) | 28 | **+10.5 mo** | 19 / 9 | **0.027** |
 | Matched window, profile-free raw onset | 13 | **+9 mo** | 8 / 4 | (no valid null) |
 | Extended frame, all pairs | 23 | +15 mo | 16 / 7 | 0.093 |
-| Extended frame, audited survivors | 13 | +22 mo | 11 / 2 | 0.022 |
+| Extended frame, measurable after audit | 13 | +22 mo | 11 / 2 | 0.022 |
 
 The headline is the matched-window certified-start frame at **+10.5 months,
 p = 0.027**, because it is the only frame whose permutation null is centered on
@@ -445,10 +486,16 @@ The extended-frame numbers are larger because the Depop series reaches three
 years further back, so a Depop onset can be dated in a period where retail
 simply has no data. **Venues must always be compared on a matched window.**
 
-### 8.3 The audited pairs
+Only measurable gaps enter these frames. The seven censored pairs are
+excluded by construction: a bound has no sign or size to contribute. The
+face-value sensitivity in Section 7.2 shows Claim 2's direction survives
+even without that exclusion; the estimates are quoted from the measurable
+set.
+
+### 8.3 The pairs behind each claim
 
 Positive = resale first. Direction "down" means the attribute is receding on
-both venues.
+both venues. The 13 measurable pairs (Claims 1 and 2):
 
 | Term | Gender | Direction | Depop start | Retail start | Gap |
 |---|---|---|---|---|---|
@@ -466,9 +513,22 @@ both venues.
 | linen | mens | up | 2024-09 | 2024-01 | -8 |
 | mid rise | mens | down | 2025-04 | 2024-07 | -9 |
 
-11 of 13 lead from resale. The two retail-first cases are at -8 and -9 months,
-while the resale-first side reaches +34: the magnitude is asymmetric as well as
-the sign.
+11 of the 13 measurable pairs lead from resale. The two retail-first cases are
+at -8 and -9 months, while the resale-first side reaches +34: the magnitude is
+asymmetric as well as the sign.
+
+The seven timing-censored pairs (Claim 1 only); their gaps are bounds, not
+measurements (Section 7.2):
+
+| Term | Gender | Direction | Gap bound | Censored side |
+|---|---|---|---|---|
+| high rise | womens | down | <= +27 | retail onset predates its certified start |
+| straight | mens | up | <= +10 | retail onset inside its own baseline window |
+| skinny | womens | down | <= +3 | retail onset predates its certified start |
+| y2k | womens | up | >= -3 | depop onset predates the 2017 window |
+| slim | mens | down | >= -3 | depop onset predates its certified start |
+| baggy | mens | up | >= -5 | depop second-wave certification floor-delayed |
+| low rise | womens | up | >= -19 | depop certification floor-delayed by years |
 
 ### 8.4 Episode inventory
 
@@ -548,8 +608,10 @@ have not had time to be followed), and the backtest is in-sample on the same
 - Timing comparisons of the same attribute across the two venues, on a matched
   window.
 - Direction and duration of an attribute's movement within a venue.
-- The co-occurrence claim, which is permutation-tested against a null that
-  preserves each venue's real episode structure.
+- Claim 1, co-occurrence, permutation-tested against a null that preserves
+  each venue's real episode structure; all real pairs, censored or not,
+  support it.
+- Claim 2, ordering, on the matched window and the measurable pairs only.
 - The confirmed-to-start reading (Section 8.5): how much of a lead remains
   once a Depop move has been sustained for a given number of months, for the
   moves that did reach retail.

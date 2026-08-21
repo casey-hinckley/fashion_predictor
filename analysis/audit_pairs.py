@@ -102,39 +102,54 @@ def main():
 
 
 # ---------------------------------------------------------------------------
-# Verdicts from reading the evidence above, criteria applied to BOTH sides:
-#   NOISE      either side's episode has |mean_elev| < 1.0 and |peak| < 2.0
-#              (the knit-mens bar that killed a retail-first pair)
-#   EDGE       either side's move is substantially (>~30%) complete before
-#              the 2020 window edge or its certified start (left-censoring /
-#              late-leg certification; the y2k-W bar)
-#   ARTIFACT   certified episode with no corresponding raw-level move
-#              (level-below-norm era, not a decline; high-rise-M retail)
-# ext2017 verdicts, re-judged from scratch against the new evidence dump
-# (2020-window verdicts do not transfer). Same mechanical criteria, both
-# directions; LAG = leader's raw elevation visibly predates its certified
-# start by years (floor-flicker / slow-climb certification lag), so the gap
-# contradicts raw levels — the ext2017 sibling of EDGE.
+# Verdicts from reading the evidence above, criteria applied to BOTH sides.
+# Two kinds of verdict (reframed 2026-08-20; the old EDGE/LAG labels both
+# meant "gap untrustworthy" and were presented as removals):
+#   NOISE      REMOVED. One side's "episode" is a sub-1pp wiggle on a tiny
+#              base (|mean_elev| < 1.0, |peak| < 2.0): not a real move, so
+#              there is no co-movement to keep.
+#   CENSORED   KEPT as a real co-movement, but the GAP IS A BOUND, not a
+#              measurement: one side's true onset is not observable, because
+#              its move was already substantially (>~30%) underway at the
+#              2020 window edge, predates the 2017 window, or its certified
+#              start is demonstrably delayed relative to raw levels
+#              (floor-flicker on a slow climb, or a second wave that must
+#              clear a high earlier-wave norm before certifying).
+#              bound="upper": the FOLLOWER's true start is earlier, so the
+#              true gap <= measured. bound="lower": the LEADER-side onset is
+#              earlier/unobservable, so the true gap >= measured. Either way
+#              the pair carries no usable sign or magnitude, so censored
+#              pairs are excluded from medians and sign tests (numerically
+#              identical to the old removal) but reported as bounds.
+#   ARTIFACT   certified episode with no corresponding raw-level move.
+# Claim mapping (PROJECT_REPORT §8): OK pairs support Claim 1 (co-occurrence)
+# AND Claim 2 (timing); CENSORED pairs support Claim 1 only; NOISE supports
+# neither.
+# ext2017 verdicts, re-judged from scratch against the evidence dump
+# (2020-window verdicts do not transfer). Entries: (verdict, bound, reason).
 VERDICTS = {
-    ("high rise", "womens", "down"): ("EDGE", "retail fell 67->57 in 2020-23 before its certified 2024 start (~50% of move); venues declined ~in parallel from 2021"),
-    ("patchwork", "mens", "down"): ("NOISE", "retail side elev -0.8 peak -1.3 on ~1-2% base"),
-    ("minimal", "mens", "up"): ("NOISE", "depop side elev +0.8 peak +1.5 on 1-3% base"),
-    ("wool", "mens", "up"): ("NOISE", "retail side elev +0.9 peak +1.4, raw 2.6->4.2->3.2 wiggle"),
-    ("straight", "mens", "up"): ("EDGE", "retail climbed 4.5->6.7 in 2020-22 inside its own baseline window (~31% of move) before certified 2023-08 start; onset ambiguous"),
-    ("skinny", "womens", "down"): ("EDGE", "retail fell 40->29 in 2020-22 (35% of move) before certified 2023-01 start"),
-    ("slim", "mens", "down"): ("EDGE", "depop declined steadily from 2020 (4.6->3.4 by 2023) before its certified 2024-01 start; -3 gap contradicts raw timeline"),
-    ("y2k", "womens", "up"): ("EDGE", "depop climbed 29->40.7 through 2017-2020 and sat ~2-3x retail's level all window; certified 2023 episode is a later wave"),
-    ("baggy", "mens", "up"): ("EDGE", "depop at ~30% in 2017-19 vs retail 6.5 in 2020; resale elevation predates even the 2017 window"),
-    ("low rise", "womens", "up"): ("LAG", "depop at 24.2% in 2022 vs 16.8% pre-covid norm (4x retail's level at retail's certified start) but floor-flicker delayed certification to 2024-08; -19 contradicts raw levels"),
+    ("high rise", "womens", "down"): ("CENSORED", "upper", "retail (follower) fell 67->57 in 2020-23 before its certified 2024 start (~50% of move); venues declined ~in parallel from 2021, so the true gap is <= +27 and likely near 0"),
+    ("patchwork", "mens", "down"): ("NOISE", "", "retail side elev -0.8 peak -1.3 on ~1-2% base"),
+    ("minimal", "mens", "up"): ("NOISE", "", "depop side elev +0.8 peak +1.5 on 1-3% base"),
+    ("wool", "mens", "up"): ("NOISE", "", "retail side elev +0.9 peak +1.4, raw 2.6->4.2->3.2 wiggle"),
+    ("straight", "mens", "up"): ("CENSORED", "upper", "retail (follower) climbed 4.5->6.7 in 2020-22 inside its own baseline window (~31% of move) before certified 2023-08 start; true gap <= +10"),
+    ("skinny", "womens", "down"): ("CENSORED", "upper", "retail (follower) fell 40->29 in 2020-22 (35% of move) before certified 2023-01 start; true gap <= +3"),
+    ("slim", "mens", "down"): ("CENSORED", "lower", "depop declined steadily from 2020 (4.6->3.4 by 2023) before its certified 2024-01 start; true depop onset earlier, so true gap >= -3"),
+    ("y2k", "womens", "up"): ("CENSORED", "lower", "depop climbed 29->40.7 through 2017-2020 (never returning to its 2017 level); its onset predates the window, so true gap >= -3"),
+    ("baggy", "mens", "up"): ("CENSORED", "lower", "two-wave: depop's 2020-21 elevation fell BELOW its 2017-19 norm in 2022 (trough 19% vs 30%), then a real second wave built from late 2024; certifying it requires clearing the high first-wave norm, so the certified 2025-03 start is floor-delayed vs the raw turn — true gap >= -5"),
+    ("low rise", "womens", "up"): ("CENSORED", "lower", "depop at 24.2% in 2022 vs 16.8% pre-covid norm (elevated years before certification) but floor-flicker delayed certification to 2024-08; true depop onset earlier, so true gap >= -19"),
 }
 
 
 def recompute():
     pr = PAIRS[~PAIRS.onset_uncertain].copy()
-    pr["verdict"] = [VERDICTS.get((p.term, p.gender, p.direction),
-                                  ("OK", ""))[0] for p in pr.itertuples()]
-    pr["reason"] = [VERDICTS.get((p.term, p.gender, p.direction),
-                                 ("OK", ""))[1] for p in pr.itertuples()]
+    _dflt = ("OK", "", "")
+    pr["verdict"] = [VERDICTS.get((p.term, p.gender, p.direction), _dflt)[0]
+                     for p in pr.itertuples()]
+    pr["bound"] = [VERDICTS.get((p.term, p.gender, p.direction), _dflt)[1]
+                   for p in pr.itertuples()]
+    pr["reason"] = [VERDICTS.get((p.term, p.gender, p.direction), _dflt)[2]
+                    for p in pr.itertuples()]
     ei = EPS.set_index(["category", "term", "gender", "direction",
                         "venue", "start"])
     pr["dep_profile"] = [ei.loc[(p.category, p.term, p.gender, p.direction,
@@ -163,21 +178,27 @@ def recompute():
               f"range [{g.min():+d}, {g.max():+d}] depop-first {pos}/"
               f"retail-first {neg} sign p={p:.3f}")
 
-    print(f"\nAFTER SYMMETRIC AUDIT: {len(ok)}/{len(pr)} pairs survive "
-          f"({(pr.verdict == 'NOISE').sum()} noise, "
-          f"{(pr.verdict == 'EDGE').sum()} window-edge, "
-          f"{(pr.verdict == 'LAG').sum()} certification-lag, "
-          f"{(pr.verdict == 'ARTIFACT').sum()} artifact)")
-    stat(ok, "survivors            ")
+    cen = pr[pr.verdict == "CENSORED"]
+    print(f"\nAFTER SYMMETRIC AUDIT: {len(ok)}/{len(pr)} pairs with "
+          f"measurable gaps; {len(cen)} timing-censored "
+          f"({(cen.bound == 'upper').sum()} bounded above, "
+          f"{(cen.bound == 'lower').sum()} bounded below), "
+          f"{(pr.verdict == 'NOISE').sum()} removed as noise, "
+          f"{(pr.verdict == 'ARTIFACT').sum()} artifact")
+    stat(ok, "measurable           ")
     stat(ok[ok.direction == "up"], "climbs               ")
     stat(ok[ok.direction == "down"], "declines             ")
-    print("\nsurviving pairs:")
+    print("\nmeasurable pairs:")
     print(ok[["term", "gender", "direction", "gap", "dep_profile",
               "ret_profile", "still_growing"]]
           .sort_values("gap", ascending=False).to_string(index=False))
-    print("\nkilled pairs:")
-    print(pr[pr.verdict != "OK"][["term", "gender", "direction", "gap",
-                                  "verdict", "reason"]]
+    print("\ncensored pairs (gap is a bound: upper = true gap <= shown, "
+          "lower = true gap >= shown):")
+    print(cen[["term", "gender", "direction", "gap", "bound", "reason"]]
+          .sort_values("gap", ascending=False).to_string(index=False))
+    print("\nremoved pairs:")
+    print(pr[pr.verdict == "NOISE"][["term", "gender", "direction", "gap",
+                                     "reason"]]
           .sort_values("gap", ascending=False).to_string(index=False))
 
 
