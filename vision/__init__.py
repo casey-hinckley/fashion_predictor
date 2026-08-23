@@ -1,7 +1,9 @@
-"""Garment-attribute CV pipeline (Depop flat-lay branch + retailer on-model branch).
+"""Garment-attribute CV measurement: FashionSigLIP semantics-only pipeline.
 
-Every stage is a plain function, independently runnable, and caches its output
-to disk keyed by image hash — see vision/README.md for the stage map.
+Every stage is a plain function, independently runnable, and caches its
+output to disk keyed by image hash. See vision/README.md for the live path
+and the vocabulary; the retired geometry branch is in
+_archive/vision_geometry/.
 """
 
-__all__ = ["config", "cache", "reasons", "maskops", "geometry_common"]
+__all__ = ["cache", "config", "pipeline", "reasons", "schema", "semantics"]

@@ -1,15 +1,18 @@
-# vision/ — attribute measurement (FashionSigLIP semantics)
+# vision/ : attribute measurement (FashionSigLIP semantics)
 
 Turns a product image into a row of garment-attribute probabilities, with an
-identical schema for Depop sold items and retail wall images so the two venues
-can be compared as monthly shares. What ships is the **semantics-only path**:
-one FashionSigLIP pass per image, no pose, no masks, no geometry.
+identical schema for Depop sold items and retail wall images, so the two
+venues can be compared as monthly shares. Both venues are read by the same
+model with the same vocabulary: nothing in the study depends on how a seller
+or a retailer described a product.
 
-The geometry branch this package originally grew around (flat-lay and
-on-model width profiles for a baggy-denim score, plus the `patterns/`
-polka-dot sibling) was retired in August 2026 and lives in
-`_archive/vision_geometry/`. See PROJECT_REPORT.md §4 for why the semantic
-measurement is the one the analysis uses.
+What ships is the **semantics-only path**: one pass of
+`Marqo/marqo-fashionSigLIP` (via `open_clip`) per unique image, no pose, no
+masks, no geometry. The package originally also carried a geometry branch
+(flat-lay and on-model width profiles for a pants-bagginess score); it was
+retired in August 2026 because the semantic measurement is what the analysis
+uses, and it now lives in `_archive/vision_geometry/` (see
+`_archive/README.md` for what it was and why it was dropped).
 
 ## Live path
 
@@ -33,6 +36,17 @@ image path
        schema.attach_semantics / finalize_row -> parquet row
 ```
 
+Two design points matter downstream:
+
+- **The full probability vector and the full embedding are stored on every
+  row**, so the target term, the threshold and the aggregation are all
+  re-tunable from stored data; nothing downstream ever needs the model
+  again.
+- **Garment-type gating**: a category is only scored where it makes sense
+  (silhouette on pants and shorts, wash on jeans, collar on jackets, coats
+  and shirts). Inapplicable categories are present-but-null on the row, so
+  "not applicable" is distinguishable from "not computed".
+
 Callers:
 
 | Entry point | Images | Rows |
@@ -42,20 +56,34 @@ Callers:
 | the original Depop pass (same function) | Depop images | `vision_data/rows/sem_pass/`, `vision_data/rows/full_run/` |
 
 `analysis/build_gender_walls_series.py` reads those parquet trees and turns
-them into soft shares (mean softmax probability per term), so nothing
-downstream ever needs the model again: target term, threshold and
-aggregation are all re-tunable from stored vectors.
+them into soft shares (mean softmax probability per term); see
+`analysis/README.md`.
 
 ## Vocabulary
 
 `configs/term_banks_v1.json`, `vocab_version` v3: 16 categories, each with an
 `applies_to` gate (`all` or a list of garment types). The analysis uses 8 of
-them (pattern, fabric, era_style, silhouette, detail, rise, wash_texture,
-collar; 61 terms). Color is excluded by design (colorway is arbitrary), and
-six more are excluded by the within-product consistency gate in
-`analysis/cv_consistency.py` (top-1 kappa < 0.40: fit, hem_length, closure,
-neckline, top_length, sleeve_length). `garment_type` is used only for
-resolution and gating, never as a series.
+them, 61 terms:
+
+| Category | Scored on | Terms |
+|---|---|---|
+| pattern | all clothing | a solid color, stripes, plaid, a floral print, polka dots, a graphic print, camouflage, an animal print, colorblocking, tie-dye, paisley |
+| fabric | all clothing | denim, cotton, knit fabric, leather, fleece, silk, linen, corduroy, nylon, wool, velvet |
+| era_style | all clothing | y2k, 90s, vintage, workwear, minimal, streetwear |
+| silhouette | jeans, trousers, shorts, leggings | skinny, slim, straight, bootcut, flared, wide leg, baggy, relaxed, barrel, cargo |
+| detail | jeans, trousers, shorts, skirt | cargo pockets, carpenter loops, embroidered, patchwork, plain, pleated |
+| rise | jeans, trousers, shorts, skirt | low rise, mid rise, high rise |
+| wash_texture | jeans | light wash, medium wash, dark wash, black, raw, acid wash, stone wash, distressed, ripped, clean |
+| collar | jacket, coat, shirt | collared shirt, lapel collar, hooded top, collarless top |
+
+The other 8 categories are excluded on stated grounds. **Color** is excluded
+by design: many products are offered in several colorways and the
+photographed one is arbitrary. Six categories are excluded by the
+within-product consistency gate in `analysis/cv_consistency.py` (top-1
+agreement across multiple photos of the same item, measured as kappa, below
+0.40): fit 0.19, hem_length 0.19, closure 0.24, neckline 0.25, top_length
+0.25, sleeve_length 0.38. `garment_type` is used only for resolution and
+gating, never as a series.
 
 Do not edit the term list in place: `analysis/build_gender_walls_series.py`
 asserts that the stored vector order matches the bank order per category
@@ -63,19 +91,23 @@ before aggregating, and every cached row carries the vector in bank order.
 
 ## Modules
 
-| Module | Role on the live path |
+| Module | Role |
 |---|---|
-| `config.py` | paths, model ids, `SEMANTICS` params, `PIPELINE_VERSION`, params fingerprints (fingerprint changes invalidate caches, so treat edits here as re-inference) |
+| `config.py` | paths, model ids, `SEMANTICS` params, `PIPELINE_VERSION`, params fingerprints (a fingerprint change invalidates caches, so treat edits here as re-inference) |
 | `cache.py` | disk cache keyed `(stage, image_hash, params_fp)` under `vision_data/cache/<stage>/`; the live stages are `siglip_embed` and `siglip_text` |
 | `semantics.py` | model load (`open_clip`, MPS), embedding, softmax classification, garment-type resolution |
-| `schema.py` | row construction and parquet writing |
-| `pipeline.py` | `_semantics_only_row` (live). `process_product` is the retired geometry orchestration and will fail on its lazy imports now that those modules are archived |
+| `schema.py` | row construction and parquet writing. The geometry columns in `base_row` stay even though nothing fills them: every existing row carries them and the parquet schema must not fork |
+| `pipeline.py` | `_semantics_only_row`, the single live entry point |
 | `reasons.py` | reason-code constants (only `UNUSABLE_PRESENTATION` reaches live rows) |
-| `routing.py`, `pose.py`, `landmarks.py`, `maskops.py`, `monitor.py`, `geometry_common.py` | imported at module level by `pipeline.py` but never called on the live path; kept so imports and cache fingerprints stay stable. Their heavy dependencies (rtmlib, mediapipe) load lazily and are never touched by the semantics pass |
+
+The retired geometry orchestration (`process_product`, image routing, both
+geometry branches, `attach_geometry`) is preserved verbatim in
+`_archive/vision_geometry/vision/pipeline_geometry_retired.py` alongside the
+modules it calls. Cache fingerprints hash config values only, so the move
+does not invalidate any cache.
 
 ## Environment
 
-`.venv-vision/` (not committed). `requirements.txt` still lists the geometry
-stack; the semantics path needs only `numpy pillow pandas pyarrow torch
-open_clip_torch` (plus `scipy`, which `maskops` imports at module load).
-Runs on Apple MPS at roughly 30 images/s.
+`.venv-vision/` (not committed, pinned in `requirements.txt`): numpy,
+pillow, pandas, pyarrow, torch, open_clip_torch, matplotlib for the analysis
+figures. Runs on Apple MPS at roughly 30 images/s.

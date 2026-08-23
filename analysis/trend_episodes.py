@@ -39,12 +39,12 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Two frames, selected by EPISODES_FRAME (default ext2017):
-#   ext2017    (shipped episode table, PROJECT_REPORT §6): series from
+#   ext2017    (shipped episode table, analysis/README.md §3): series from
 #              gender_walls_20260813.json (2017-01..2026-08), per-venue
 #              baseline (depop 2017-19, retail 2020-22); the baseline profile
 #              passes calibration alone -> single-profile rule, 154 episodes.
 #   window2020 (the matched-window frame behind the ordering headline,
-#              PROJECT_REPORT §8.2): series from gender_walls_20260812.json
+#              analysis/README.md §5, §8): series from gender_walls_20260812.json
 #              (2020-01..2026-08), symmetric 2020-22 baseline on both venues;
 #              neither single profile passes calibration there, so the
 #              script falls back to the dual-profile UNION -> 180 episodes

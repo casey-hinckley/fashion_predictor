@@ -122,7 +122,7 @@ def main():
 #              pairs are excluded from medians and sign tests (numerically
 #              identical to the old removal) but reported as bounds.
 #   ARTIFACT   certified episode with no corresponding raw-level move.
-# Claim mapping (PROJECT_REPORT §8): OK pairs support Claim 1 (co-occurrence)
+# Claim mapping (analysis/README.md §6-§8): OK pairs support Claim 1 (co-occurrence)
 # AND Claim 2 (timing); CENSORED pairs support Claim 1 only; NOISE supports
 # neither.
 # ext2017 verdicts, re-judged from scratch against the evidence dump

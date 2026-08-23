@@ -25,8 +25,8 @@ env/
 # --- Raw images ---------------------------------------------------------------
 dataset/images/
 vision_data/images/
-dependent variables/retail_bestsellers/capture_samples/
 dependent variables/retail_bestsellers/gender_capture_samples/
+_archive/bestseller_panel_v1/dependent_variables/retail_bestsellers/capture_samples/
 *.jpg
 *.jpeg
 *.webp

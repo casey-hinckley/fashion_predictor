@@ -1,6 +1,6 @@
 # Live path (FashionSigLIP semantics-only pass, see vision/README.md)
 numpy
-scipy              # imported by maskops at module load; no live logic uses it
+# scipy was only imported by the retired maskops module; no longer needed
 pillow
 pandas
 pyarrow            # parquet output

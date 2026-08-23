@@ -13,7 +13,7 @@ import json
 
 import numpy as np
 
-from . import config, geometry_common
+from . import config
 
 GEOM_NAN_FIELDS = ("lr_disagreement", "hip_width_raw_px", "thigh_hip_ratio",
                    "knee_hip_ratio", "hem_hip_ratio", "hem_knee_ratio",
@@ -74,23 +74,10 @@ def attach_semantics(row, embedding, sem, garment_type_resolved):
     return row
 
 
-def attach_geometry(row, geom, scale_ref):
-    """geom = output of flat_lay_geometry / on_model_geometry."""
-    row["geometry_valid"] = bool(geom.get("ok"))
-    row["reject_reason"] = geom.get("reject_reason")
-    row["scale_ref"] = scale_ref
-    if geom.get("width_profile") is not None:
-        prof = np.asarray(geom["width_profile"], dtype=np.float32)
-        row["width_profile"] = prof
-        row["bagginess_score"] = geometry_common.bagginess_score(prof)
-    for f in ("lr_disagreement", "hip_width_px", "thigh_hip_ratio",
-              "knee_hip_ratio", "hem_hip_ratio", "hem_knee_ratio", "rise"):
-        if f in geom and geom[f] is not None:
-            row["hip_width_raw_px" if f == "hip_width_px" else f] = geom[f]
-    for f in ("t_hem", "parse_confidence"):
-        if geom.get(f) is not None:
-            row[f] = geom[f]
-    return row
+# attach_geometry (the retired geometry branch's row filler) moved to
+# _archive/vision_geometry/vision/pipeline_geometry_retired.py 2026-08-21.
+# The geometry columns in base_row stay: every live row already carries them
+# (geometry_valid=False, NaN ratios), and the parquet schema must not fork.
 
 
 def finalize_row(row, model_versions):

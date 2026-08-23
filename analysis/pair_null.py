@@ -29,9 +29,10 @@ MAX_SPAN_GAP = 12
 mi = lambda ym: (int(ym[:4]) - 2020) * 12 + int(ym[5:7]) - 1  # noqa: E731
 
 # Frame follows trend_episodes.py (EPISODES_FRAME env, default ext2017).
-# ext2017 -> co-occurrence stats of PROJECT_REPORT §8.1 (score p=.038, count
-# p=.013; ordering null NOT centered there). window2020 -> the matched-window
-# ordering test of §8.2 (null centered on 0; median +10.5, p=.027).
+# ext2017 -> co-occurrence stats of analysis/README.md §7 (score p=.033, count
+# p=.012; ordering null NOT centered there). window2020 -> the matched-window
+# ordering test of analysis/README.md §8 (null centered on 0; median +10.5,
+# p=.027).
 eps = pd.read_csv(te.OUT_CSV)
 print(f"frame={te.FRAME}: episodes from {os.path.basename(te.OUT_CSV)}")
 series = te.load_series()

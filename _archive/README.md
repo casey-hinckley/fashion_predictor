@@ -11,8 +11,12 @@ restore any path. Two passes:
   leftovers, see its own README.
 - **2026-08-17** (`docs/`, `bestseller_panel_v1/`, `shopify_shelf_flow/`,
   `vision_geometry/`, `superseded_20260817/`, `run_logs_20260817/`): the
-  three retired branches that PROJECT_REPORT.md deliberately excludes, plus
+  three retired branches the final report deliberately excludes, plus
   stale docs and superseded scripts. Details in the second half of this file.
+- **2026-08-21** (additions to `docs/` and `vision_geometry/`): the in-repo
+  methods report and the old Depop design doc, superseded when the
+  documentation was distributed into per-directory markdown files; and the
+  last unused vision modules. Details at the end of this file.
 
 ## Contents & original locations
 
@@ -71,7 +75,11 @@ The first dependent variable: mixed-gender bestseller walls of 19 retailers,
 | `analysis/data/attr_shares_20260806.json`, `pattern_shares_20260805.json`, `clock_data.json`; `analysis/dashboards/pattern_dashboard.html`, `clock_dashboard.html` | their series and dashboards |
 
 Kept live because the gender-wall parsers import it: `dependent variables/
-retail_bestsellers/parsers.py` (+ `test_parsers.py`, `capture_samples/`).
+retail_bestsellers/parsers.py`. Its own test harness (`test_parsers.py` +
+`capture_samples/`) followed the branch here on 2026-08-21: it scores
+bestseller-era samples and reads `wave2_check_results.csv`, which this pass
+had already archived, so it no longer ran. The live parser fixtures are
+`test_gender_parsers.py` + `gender_capture_samples/`.
 
 ### shopify_shelf_flow/  — the trendy-store shelf/flow DV (DV-2, 2026-08-07 to 08-10)
 Live `products.json` catalogs plus Wayback-archived product sitemaps for ~23
@@ -97,7 +105,7 @@ the `patterns/` polka-dot sibling (never produced rows). Retired because the
 semantic FashionSigLIP measurement is what the analysis uses (PROJECT_REPORT §4).
 | archived path | note |
 |---|---|
-| `vision/{analysis,cli,cut_calibration,cut_clusters,depop_geometry,depop_mask,overlay,retail_geometry,retail_parse,retail_select,validate_retail}.py`, `vision/tests/`, `vision/patterns/`, `vision/configs/{cut_archetypes,cut_calibration}.json` | the branch. `vision/pipeline.process_product` still references these lazily and will fail; `_semantics_only_row` (live) does not. |
+| `vision/{analysis,cli,cut_calibration,cut_clusters,depop_geometry,depop_mask,overlay,retail_geometry,retail_parse,retail_select,validate_retail}.py`, `vision/tests/`, `vision/patterns/`, `vision/configs/{cut_archetypes,cut_calibration}.json` | the branch. The orchestration that called it (`process_product` and friends) was removed from `vision/pipeline.py` on 2026-08-21 and preserved here as `pipeline_geometry_retired.py` (see the 2026-08-21 pass below). |
 | `vision_data/reports/` | geometry-era plots, CSVs and hand-review HTML sheets (framework/label/waist-down reviews) |
 | `dataset/refresh_depop_garment_types.py` | one-off garment-type repair that ran `process_product`; its effect is already in the rows (it made `vision_data/rows/_backup_pre_listed_types/`) |
 | `analysis/_cycle_analysis_v1_deprecated.py`, `analysis/data/baggy_data.json`, `human_labels_131112926.json`, `analysis/dashboards/baggy_dashboard.html` | baggy-trend cycle analysis and dashboard |
@@ -118,10 +126,42 @@ parquet files under `vision_data/rows/` were **deleted from disk on 2026-08-17**
 Git-ignored. Moved out of `dataset/` and `dependent variables/retail_bestsellers/`
 so that the status files left in place are only those of the live chain.
 
+## 2026-08-21 pass: documentation restructure + last vision ballast
+
+Context: the project's methods documentation was moved out of a single root
+report file and into per-directory markdown files (root `README.md` is the
+map), so that the repo documents exactly what the final report used and the
+report links to the repo for specifics.
+
+### docs/ additions
+| archived path | was | why |
+|---|---|---|
+| `docs/PROJECT_REPORT_20260820.md` | `../PROJECT_REPORT.md` | The in-repo methods report (last updated 2026-08-20). Superseded by the distributed docs: root `README.md` (design and map), `depop/seller_match/PIPELINE.md` (IV), `dependent variables/retail_bestsellers/README.md` (DV), `vision/README.md` (measurement), `analysis/README.md` (detector, pairing, audit, nulls, backtest, results). All of its content was carried over; nothing was dropped. |
+| `docs/DEPOP_SOLD_PIPELINE_DESIGN.md` | `../depop/seller_match/PIPELINE.md` | The full Depop design doc. Most of its sections describe capabilities that were designed but never used (the product-id creation-date curve, active-listing negatives, per-item detail calls, stratified seller discovery, Depop-side candidate DVs, request budgets). The new PIPELINE.md at the same path covers only the shipped mechanism and links here for the rest. |
+
+### vision_geometry/ additions
+The 2026-08-17 pass archived the geometry branch but left six helper modules
+in `vision/` because `vision/pipeline.py` still imported them at module
+level. On 2026-08-21 the live pipeline was trimmed to the semantics-only
+path, so the helpers moved here too, none of them called on the live path:
+| archived path | note |
+|---|---|
+| `vision_geometry/vision/{routing,pose,landmarks,maskops,monitor,geometry_common}.py` | image-mode routing, pose estimation, landmark math, mask operations, geometry-event logging, width-profile math |
+| `vision_geometry/vision/pipeline_geometry_retired.py` | verbatim copy of the retired functions removed from `vision/pipeline.py` (`process_product`, `run_manifest`, both geometry branches, `model_versions`) and `schema.attach_geometry`. Reference only; resurrecting it means restoring the sibling modules to `vision/`. |
+
+Cache fingerprints were verified unchanged by the trim (they hash config
+values only; `vision/config.py` was not touched): params `789d3732dfae`,
+`siglip_embed` `3058ed7a7aa3`, `siglip_text` `6f3551b3f02d` before and
+after.
+
+### bestseller_panel_v1/ additions
+| archived path | note |
+|---|---|
+| `bestseller_panel_v1/dependent_variables/retail_bestsellers/test_parsers.py`, `capture_samples/` (git-ignored) | the v1 panel's parser test harness and bestseller-era fixtures. Broken since 2026-08-17 (reads the archived `wave2_check_results.csv`) and exercises only the retired panel's parsing; the live fixtures are `test_gender_parsers.py` + `gender_capture_samples/`. `parsers.py` itself stays live (imported by `gender_parsers.py`). |
+
 ## Deferred code tidy-ups (still not done, low value)
 - `parsers.py`: unreachable `parse_generic` branches shadowed by REGISTRY.
 - `dataset/common.py` / `parsers.py`: legacy `Pacer.failed()/ok()` API.
-- `vision/pipeline.py`: `process_product` and the module-level imports of the
-  ballast modules (`routing`, `pose`, `landmarks`, `maskops`, `monitor`,
-  `geometry_common`) could be dropped once nobody needs cache-fingerprint
-  stability; `vision/schema.py` still carries `GEOM_NAN_FIELDS`.
+- `vision/schema.py` still carries `GEOM_NAN_FIELDS` and the geometry
+  columns in `base_row`; deliberate, the parquet schema of already-written
+  rows must not fork.

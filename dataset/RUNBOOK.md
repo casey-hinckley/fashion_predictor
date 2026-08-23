@@ -1,9 +1,14 @@
 # Runbook: the live pipeline
 
 How to (re)run every stage of the resale-to-retail trend lead study, in
-order. What each stage is and why it exists is in
-[../PROJECT_REPORT.md](../PROJECT_REPORT.md); this file is only the operational
-side: which script, from where, what it reads and writes, how to watch it.
+order. What each stage is and why it exists is in the per-directory docs
+([../README.md](../README.md) is the map:
+[../depop/seller_match/PIPELINE.md](../depop/seller_match/PIPELINE.md),
+[../dependent variables/retail_bestsellers/README.md](../dependent%20variables/retail_bestsellers/README.md),
+[../vision/README.md](../vision/README.md),
+[../analysis/README.md](../analysis/README.md)); this file is only the
+operational side: which script, from where, what it reads and writes, how to
+watch it.
 
 Everything runs from the repo root. Two interpreters are in play:
 
@@ -55,7 +60,8 @@ protects still exists with a plausible row count.
 
 Checks after 1a: `wc -l dataset/out/observations_depop.jsonl` should be
 about 174k; the per-seller log line prints each seller's sold-date span, and
-the year histogram in PROJECT_REPORT §2.4 is the reference distribution.
+the by-year table in `depop/seller_match/PIPELINE.md` is the reference
+distribution.
 
 Sold dates are exact at every 100-item page boundary and interpolated between
 (bracket stored as `bracket_low/high`, `date_precision` = `exact` |
@@ -81,8 +87,9 @@ parallel, keep 4-5 s between requests, back off 120 s on a connection refusal.
 | 2f | `sem_gender_loop.py` | images on disk + `gender_walls_products.jsonl` | `vision_data/rows/gender_sem/shard_*.parquet`, `out/gender_sem_errors.jsonl`, status `gender_sem_status.txt` | Semantics-only SigLIP pass, one row per unique image. Loops while 2d is running; exits after a final pass once `gender_images_status.txt` says complete. 39,863 rows as of 2026-08-13; the image map agrees exactly (39,865 ok = 39,863 rows + 2 non-image files logged in `gender_sem_errors.jsonl`). |
 
 `parsers.py` (the hardened card machinery from the original wall parsers) is
-imported by `gender_parsers.py`; keep both. `test_parsers.py` +
-`capture_samples/` are its fixtures.
+imported by `gender_parsers.py`; keep both. `test_gender_parsers.py` +
+the git-ignored `gender_capture_samples/` (from `fetch_gender_samples.py`)
+are the parser fixtures.
 
 ---
 
@@ -100,23 +107,24 @@ the top of each script.
 | 3d | `lead_lag.py` | the episodes CSV | `data/lead_pairs_ext2017.csv`, `figs/lead_gaps_ext2017.png` |
 | 3e | `audit_pairs.py` | episodes, pairs, series | `data/pair_audit_20260813.csv` |
 | 3f | `pair_null.py` | episodes (imports `trend_episodes`) | stdout: co-occurrence permutation null |
-| 3g | `raw_onset.py` | series, episodes, audit, and `data/trend_episodes_20260813.csv` | stdout: profile-free onset dating on the unmatched frame (for the record) and on the matched window (both venues from 2020-01, `ONSET_MATCH_FROM`; this is the report's "+9 mo, 8/4" row), raw-dated null, decomposition |
-| 3h | `trigger_backtest.py` | series, episodes, pairs, audit | `data/trigger_backtest_20260819.csv`, `data/trigger_fires_20260819.csv`, `figs/trigger_frontier.png`: the confirmed-to-start lead (report §8.5): causal trigger on the Depop series swept over confirmation length k, lead remaining to the retail start, and precision (share of fires on moves retail followed) |
+| 3g | `raw_onset.py` | series, episodes, audit, and `data/trend_episodes_20260813.csv` | stdout: profile-free onset dating on the unmatched frame (for the record; never quotable) and on the matched window (both venues from 2020-01, `ONSET_MATCH_FROM`; the corroboration row quoted in the report), raw-dated null, decomposition |
+| 3h | `trigger_backtest.py` | series, episodes, pairs, audit | `data/trigger_backtest_20260819.csv`, `data/trigger_fires_20260819.csv`, `figs/trigger_frontier.png`: the confirmed-to-start lead (analysis/README.md §9): causal trigger on the Depop series swept over confirmation length k, lead remaining to the retail start, and precision (share of fires on moves retail followed) |
 
 **Two frames, one switch.** `trend_episodes.py`, `lead_lag.py` and
 `pair_null.py` read `EPISODES_FRAME` (default `ext2017`):
 
 | `EPISODES_FRAME` | Series | Baseline | Rule | Episodes | Pairs | Used for |
 |---|---|---|---|---|---|---|
-| `ext2017` | `gender_walls_20260813.json` (2017-01 on) | depop 2017-22 / retail 2020-22 | single baseline profile | 154 (`trend_episodes_20260813_ext2017.csv`) | 23 (`lead_pairs_ext2017.csv`) | report §6, §7, §8.1 co-occurrence (score p=.038, count p=.013), audit |
-| `window2020` | `gender_walls_20260812.json` (2020-01 on) | 2020-22 both venues | dual-profile union (neither single profile passes calibration) | 180 (`trend_episodes_20260813.csv`) | 28 (`lead_pairs_20260813.csv`) | report §8.2 ordering headline: median +10.5, 19/9, permutation p=.027 (the only frame whose null is centred) |
+| `ext2017` | `gender_walls_20260813.json` (2017-01 on) | depop 2017-19 / retail 2020-22 | single baseline profile | 153 (`trend_episodes_20260813_ext2017.csv`) | 23 (`lead_pairs_ext2017.csv`) | claim 1 co-occurrence (score p=.033, count p=.012), the audit, the episode inventory (analysis/README.md §3, §6, §7) |
+| `window2020` | `gender_walls_20260812.json` (2020-01 on) | 2020-22 both venues | dual-profile union (neither single profile passes calibration) | 180 (`trend_episodes_20260813.csv`) | 28 (`lead_pairs_20260813.csv`) | claim 2 ordering headline (median +10.5, 19/9, permutation p=.027), the only frame whose null is centred (analysis/README.md §5, §8) |
 
 Both frames were regenerated on 2026-08-17. The window2020 files matched the
 frozen ones byte-for-byte. The ext2017 series was then rebuilt on all 39,863
 CV rows (the shipped 08-13 build had missed one 413-row shard written that
-night) and the chain rerun; PROJECT_REPORT.md carries the resulting numbers
-(153 episodes, 23 pairs, 13 survivors, co-occurrence p=.033/.012, extended
-frame +15, matched raw onset +9). The headline frame was unaffected. `raw_onset.py` reads both episode tables (the 2020-window one
+night) and the chain rerun on 2026-08-18 (153 episodes, 23 pairs, 13
+measurable after audit, co-occurrence p=.033/.012, matched raw onset +9).
+The headline frame was unaffected.
+`raw_onset.py` reads both episode tables (the 2020-window one
 as `OLD`) and needs no switch. `gender_walls_20260812.json` is the
 2020-start build of the series builder; regenerating it would mean setting
 `START = "2020-01"` and the old output name in `build_gender_walls_series.py`,

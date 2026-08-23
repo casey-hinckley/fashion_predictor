@@ -11,7 +11,10 @@ where available with an embedded-JSON pass (Shopify analytics meta, Gymshark
 prefetch hits, Nike __NEXT_DATA__, ...) joined on the product URL slug.
 JSON supplies clean titles/prices; DOM supplies rank order and image URLs.
 
-Developed against capture_samples/*.html — run test_parsers.py after edits.
+Developed against bestseller-era capture samples (now in
+_archive/bestseller_panel_v1/ with their test_parsers.py harness). After
+edits, run test_gender_parsers.py: every gender parser goes through this
+machinery.
 """
 
 import html as html_mod

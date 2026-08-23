@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Confirmed-to-start lead: real-time trigger backtest (PROJECT_REPORT §8.5).
+"""Confirmed-to-start lead: real-time trigger backtest (analysis/README.md §9).
 
 Question: the certified Depop episode starts are retrospective (the detector
 needs a K=15-month run plus a month of centered smoothing before it will call

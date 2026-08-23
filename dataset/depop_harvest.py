@@ -12,7 +12,7 @@ Rows whose bracket sits inside one calendar month are month-safe regardless.
 
 Date floor: OFF by default. The 2020-01-01 floor applied 2026-08-12 was
 reverted 2026-08-13 (pre-2020 rows are part of the shipped dataset, see
-PROJECT_REPORT.md §2). To reinstate a floor for an experiment set
+depop/seller_match/PIPELINE.md). To reinstate a floor for an experiment set
 DEPOP_MIN_SOLD_TS=<epoch seconds>; rows sold before it are skipped and a
 seller's pagination stops once the cursor crosses it (the list is
 date-descending).
